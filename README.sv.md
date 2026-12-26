@@ -1,0 +1,41 @@
+[简体中文](README.md) · [English](README.en.md) · [한국어](README.ko.md) · [日本語](README.ja.md) · [Русский](README.ru.md) · [Español](README.es.md) · [Français](README.fr.md) · [Deutsch](README.de.md) · [Português](README.pt.md) · [Italiano](README.it.md) · [हिन्दी](README.hi.md) · [বাংলা](README.bn.md) · [Bahasa Indonesia](README.id.md) · [اردو](README.ur.md) · [Nigerian Pidgin](README.pcm.md) · [مصرى](README.ar.md) · [मराठी](README.mr.md) · [Tiếng Việt](README.vi.md) · [తెలుగు](README.te.md) · [Kiswahili](README.sw.md) · [Hausa](README.ha.md) · [Türkçe](README.tr.md) · [لہندا پنجابی](README.pa.md) · [தமிழ்](README.ta.md) · [粵語](README.yue.md) · [吳語](README.wuu.md) · [فارسی (ایران)](README.fa.md) · [ไทย](README.th.md) · [ગુજરાતી](README.gu.md) · [ಕನ್ನಡ](README.kn.md) · [Nederlands](README.nl.md) · [Polski](README.pl.md) · [Українська](README.uk.md) · [Čeština](README.cs.md) · **Svenska** · [Dansk](README.da.md) · [Suomi](README.fi.md) · [Norsk bokmål](README.nb.md) · [Ελληνικά](README.el.md) · [עברית](README.he.md) · [Română](README.ro.md) · [Magyar](README.hu.md) · [Български](README.bg.md) · [Bahasa Melayu](README.ms.md) · [Filipino](README.tl.md) · [မြန်မာဘာသာ](README.my.md) · [ភាសាខ្មែរ](README.km.md) · [नेपाली](README.ne.md) · [മലയാളം](README.ml.md) · [Azərbaycan](README.az.md) · [Oʻzbekcha](README.uz.md) · [繁體中文](README.zh-TW.md)
+
+# PreciseTimer
+
+En filfria, portabel millisekundstoppur utan beroenden för Windows. Den 11 KB stora exe-filen startas med dubbelklick och behöver bara den inbyggda .NET Framework 4.x.
+
+## Huvudfunktioner
+
+- Millisekundvisning (HH:MM:SS.mmm) driven av Stopwatch / QueryPerformanceCounter, uppdateras var 8 ms
+- Start / Pausa / Återuppta utan förlust av ackumulerad tid
+- Varvregistrering med både deltid och totaltid, senaste varvet överst
+- Återställning under paus; automatisk sparning till timer-data.json vid åtgärder och avstängning
+
+## Snabbstart
+
+Ladda ned `PreciseTimer.exe` från [Releases](https://github.com/ZTOLH/precise-timer/releases) och dubbelklicka.
+Bygg från källkoden med Windows inbyggda C#-kompilator (ingen SDK behövs):
+```powershell
+git clone https://github.com/ZTOLH/precise-timer.git
+cd precise-timer
+powershell -ExecutionPolicy Bypass -File .\build.ps1
+```
+Kör beteendekontroller: `powershell -ExecutionPolicy Bypass -File .\validate.ps1` (skriver ut `ALL_CHECKS_PASSED`).
+
+## Systemkrav
+
+Windows 10 / 11 (32/64-bitar) med .NET Framework 4.x (ingår sedan Windows 10 1803).
+
+## Anteckningar
+
+- Varvdata sparas i `timer-data.json` bredvid exe-filen; undvik skrivskyddade mappar som `C:\Program Files`.
+- Klockan går inte medan fönstret är stängt; vid omöppning återställs senast förflutna tid i pausat läge.
+
+## Licens och erkännanden
+
+[MIT](LICENSE) © ZTOLH
+
+---
+
+Alla detaljer, skärmbilder och tekniska anteckningar finns i [Fullständig kinesisk dokumentation](README.md)
+
