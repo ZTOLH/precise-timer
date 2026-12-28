@@ -2,34 +2,34 @@
 
 # PreciseTimer
 
-Jam stop siji file, portabel, milidetik nol-pendensi kanggo Windows. 11 KB exe mlaku kanthi klik kaping pindho lan mung mbutuhake.NET Framework 4.x sing dibangun ing.
+A siji-file, hotspot, nul-ketergantungan millisecond stopwatch kanggo Windows.
 
 ## Fitur
 
-- Tampilan millisecond (HH:MM:SS.mmm) sing dioperasikake dening Stopwatch / QueryPerformanceCounter, dianyari saben 8 ms
-- Miwiti / ngaso / miwiti tanpa kelangan wektu
-- Rekaman babak nuduhake loro wektu dibagi lan total wektu, babak paling anyar ing ndhuwur
-- Reset nalika dihentikan; otomatis nyimpen kanggo timer-data.json ing tumindak lan metu
+- Tampilan millisecond (HH: MM: SS.mmm) didhukung dening Stopwatch / QueryPerformanceCounter, dianyari saben 8 ms
+- Miwiti / ngaso / nerusake tanpa mundhut wektu akumulasi
+- Rekaman puteran nuduhake wektu pamisah lan total, puteran paling anyar ing ndhuwur
+- Reset nalika ngaso; otomatis nyimpen kanggo timer-data.json ing tumindak lan metu
 
 ## Wiwit cepet
 
-Download `PreciseTimer.exe` saka [Rilis](https://github.com/ZTOLH/precise-timer/releases) lan klik pindho.
-Gawe saka sumber nggunakake kompilator C # Windows sing dibangun (ora dibutuhake SDK):
+Download `PreciseTimer.exe` saka [Releases] ((https://github.com/ZTOLH/precise-timer/releases) lan klik kaping pindho.
+Mbangun saka sumber nggunakake dibangun ing Windows C # compiler (ora SDK dibutuhake):
 ```powershell
 git clone https://github.com/ZTOLH/precise-timer.git
 cd precise-timer
 powershell -ExecutionPolicy Bypass -File .\build.ps1
 ```
-Bukak cek prilaku: `powershell -ExecutionPolicy Bypass -File.\validate.ps1` (cetakan `ALL_CHECKS_PASSED`).
+Mbukak mriksa prilaku: `powershell -ExecutionPolicy Bypass -File.\validate.ps1` (nyithak `ALL_CHECKS_PASSED`).
 
 ## Syarat
 
-Windows 10 / 11 (32/64-bit) kanthi.NET Framework 4.x (kalebu wiwit Windows 10 1803).
+Windows 10 / 11 (32/64-bit) karo.NET Framework 4.x (kalebu wiwit Windows 10 1803).
 
 ## Cathetan
 
-- Data lap disimpen ing `timer-data.json` ing jejere exe; aja folder mung maca kayata `C:\Program Files`.
-- Jam ora mlaku nalika jendhela ditutup; mbukak maneh mulihake wektu pungkasan ing negara mandheg.
+- Data lap disimpen ing `timer-data.json` ing jejere exe; ngindhari folder sing mung diwaca kayata `C:\Program Files`.
+- Jam ora mlaku nalika jendhela ditutup; mbukak maneh mulihake wektu pungkasan ing negara sing mandheg.
 
 ## Lisensi & Kredit
 

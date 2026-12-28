@@ -1,39 +1,39 @@
 [简体中文](../../../README.md) · [English](../en/README.md) · [한국어](../ko/README.md) · [日本語](../ja/README.md) · [Русский](../ru/README.md) · [Español](../es/README.md) · [Français](../fr/README.md) · [Deutsch](../de/README.md) · [Português](../pt/README.md) · [Italiano](../it/README.md) · [全部 149 种语言 →](../LANGUAGES.md)
 
-# درست وقت
+# صحيح ٽائمر
 
-ونڊوز لاءِ هڪ واحد فائل ، پورٽيبل ، صفر انحصار واري ملين سيڪنڊن جي اسٽاپ واچ. 11 KB exe ڊبل ڪلڪ سان هلندي آهي ۽ صرف ان ۾ تعمير ٿيل.NET Framework 4.x جي ضرورت هوندي آهي.
+ونڊوز لاءِ هڪ واحد فائل ، پورٽيبل ، صفر انحصار ملسي سيڪنڊ اسٽاپ واچ. 11 KB exe ڊبل ڪلڪ تي هلندو آهي ۽ صرف بلٽ ان.NET فريم ورڪ 4.x جي ضرورت هوندي آهي.
 
 ## خاصيتون
 
-- ملين سيڪنڊن ڊسپلي (HH:MM:SS.mmm) اسٽاپ واچ / ڪوري پرفارمنس ڪائونٽر سان هلندڙ ، هر 8 ms تي تازه ڪاري ڪئي وئي
-- شروع / Pause / ٻيهر شروع ڪرڻ جي وقت جو ڪو به نقصان نه
-- ٽرپ رڪارڊ ٻنهي جي تقسيم وقت ۽ ڪل وقت ڏيکاري، مٿي تي تازو دور
-- جڏهن ته روڪي رھيو آھي ري سيٽ؛ timer-data. json تي خودڪار بچائي ۽ عملن تي exit
+- ملين سيڪنڊ ڊسپلي (HH: MM: SS. mmm) اسٽاپ واچ / QueryPerformanceCounter سان طاقتور ، هر 8ms کي تازو ڪيو ويو
+- شروع / رڪاوٽ / گڏيل وقت جي نقصان کان سواء جاري
+- lap recording ڏيکاري ٿي ٻئي وقت ۽ مجموعي وقت ، سڀ کان نئون دور مٿي
+- ريسٽ جڏهن روڪيو ويو؛ خودڪار طريقي سان ٽائمر-ڊيٽا. json تي عمل ۽ نڪرڻ تي محفوظ ڪندو آهي
 
 ## جلدي شروع
 
-[Releases](https://github.com/ZTOLH/precise-timer/releases کان `PreciseTimer.exe` ڊائون لوڊ ڪريو ۽ ان تي ٻه ڀيرا ڪلڪ ڪريو.
-تعمير ڪريو ماخذ کان استعمال ڪندي Windows C # ڪمپيلر (ڪو ايس ڊي ڪي جي ضرورت ناهي):
+`PreciseTimer.exe` کي ڊائونلوڊ ڪريو [Releases](https://github.com/ZTOLH/precise-timer/releases) ۽ ان تي ڊبل ڪلڪ ڪريو.
+بلٽ ان ونڊوز سي # ڪمپائلر استعمال ڪندي ماخذ کان تعمير ڪريو (ڪو SDK گهربل ناهي):
 ```powershell
 git clone https://github.com/ZTOLH/precise-timer.git
 cd precise-timer
 powershell -ExecutionPolicy Bypass -File .\build.ps1
 ```
-رويي جي چڪاس کي هلائي: `powershell -ExecutionPolicy Bypass -File.\validate.ps1` (پرنٽ `ALL_CHECKS_PASSED`).
+رويي جي چڪاس هلايو: `powershell -ExecutionPolicy Bypass -File.\validate.ps1` (پرنٽ `ALL_CHECKS_PASSED`).
 
 ## ضرورتون
 
-ونڊوز 10 / 11 (32/64-bit) سان گڏ. اين ٽي فريم ورڪ 4.x (Windows 10 1803 کان شامل).
+ونڊوز 10 / 11 (32/64-bit) سان. NET فريم ورڪ 4.x (ونڊوز 10 1803 کان شامل).
 
 ## نوٽ
 
-- Lap ڊيٽا exe جي ڀرسان `timer-data.json` ۾ محفوظ آهي؛ صرف پڙهڻ واري فولڊر کان پاسو ڪريو جهڙوڪ `C:\Program Files`.
-- جڏهن ته ونڊو بند آهي، ڪلاڪ نه هلندو آهي؛ ٻيهر کولڻ سان آخري وقت ختم ٿي ويو آهي.
+- Lap ڊيٽا `timer-data.json` ۾ محفوظ ٿيل آهي exe جي اڳيان؛ صرف پڙهڻ وارا فولڊر کان بچو جهڙوڪ `C:\Program Files`.
+- جڏهن ونڊو بند آهي ته ڪلاڪ نه هلندو آهي؛ ٻيهر کولڻ آخري وقت کي روڪي واري حالت ۾ بحال ڪري ٿو.
 
 ## لائسنس ۽ ڪريڊٽ
 
-[MIT](../../../LICENSE) © ZTOLH
+[MIT] ((LICENSE) © زولھ
 
 ---
 

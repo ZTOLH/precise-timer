@@ -2,34 +2,34 @@
 
 # PreciseTimer
 
-Hiji-file, portabel, nol-dependence millisecond stopwatch pikeun Windows. 11 KB exe ngajalankeun dina klik ganda sarta ngan merlukeun diwangun-di.NET Framework 4.x.
+Hiji-file, portabel, nol-dependensi millisecond stopwatch pikeun Windows. The 11 KB exe ngalir dina ganda-klik jeung ngan perlu diwangun-di.NET kerangka 4.x.
 
 ## Fitur-fitur
 
-- tampilan millisecond (HH:MM:SS.mmm) Powered by Stopwatch / QueryPerformanceCounter, refreshed unggal 8 ms
-- Dimimitian / Pause / Ngabalikan tanpa kaleungitan waktos anu akumulasi
-- Rekaman lap némbongkeun duanana waktu dibagi jeung total waktu, lap panganyarna di luhur
-- Reset bari di pause; otomatis nyimpen ka timer-data.json dina tindakan jeung kaluar
+- Tampilan milidetik (HH:MM:SS.mmm) didukung ku Stopwatch / QueryPerformanceCounter, diresmikeun unggal 8 ms
+- Mimitian / pause / neruskeun tanpa leungitna accumulated waktu
+- Rékaman lap némbongkeun duanana waktu dibagi jeung total waktu, lap panganyarna di luhur
+- Reset bari paused; otomatis nyimpen ka timer-data.json dina lampah jeung kaluar
 
 ## Mimiti Gancang
 
-Unduh `PreciseTimer.exe` ti [Rilis](https://github.com/ZTOLH/precise-timer/releases) jeung klik ganda.
-Ngawangun ti sumber ngagunakeun built-in Windows C # compiler (no SDK diperlukeun):
+Ngundeur `PreciseTimer.exe` ti [Releases](https://github.com/ZTOLH/precise-timer/releases) jeung klik dua kali eta.
+Ngawangun tina sumber ngagunakeun diwangun-di Windows C # compiler (no SDK diperlukeun):
 ```powershell
 git clone https://github.com/ZTOLH/precise-timer.git
 cd precise-timer
 powershell -ExecutionPolicy Bypass -File .\build.ps1
 ```
-Ngajalankeun cek paripolah: `powershell -ExecutionPolicy Bypass -File.\validate.ps1` (cetakan `ALL_CHECKS_PASSED`).
+Ngajalankeun pariksa paripolah: `powershell -ExecutionPolicy Bypass -File.\validate.ps1` (nyitak `ALL_CHECKS_PASSED`).
 
 ## Syarat
 
-Windows 10 / 11 (32/64-bit) kalawan.NET Framework 4.x (dibales ti Windows 10 1803).
+Windows 10 / 11 (32/64-bit) kalawan.NET Framework 4.x (kaasup saprak Windows 10 1803).
 
 ## Catetan
 
-- Data lap disimpen dina `timer-data.json` gigireun exe; ulah folder-only maca kayaning `C:\Program Files`.
-- Jam teu ngajalankeun bari jandela ditutup; muka deui mulihkeun waktu panungtungan di kaayaan pause.
+- Data lap disimpen dina `timer-data.json` di gigireun exe; hindarkeun read-only folder saperti `C:\Program Files`.
+- Jam teu ngajalankeun bari jandela ditutup; muka deui mulihkeun waktu nu kaliwat panungtungan dina kaayaan jeda.
 
 ## Lisénsi & Kredit
 
