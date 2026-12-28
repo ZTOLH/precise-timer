@@ -1,35 +1,35 @@
 [简体中文](../../../README.md) · [English](../en/README.md) · [한국어](../ko/README.md) · [日本語](../ja/README.md) · [Русский](../ru/README.md) · [Español](../es/README.md) · [Français](../fr/README.md) · [Deutsch](../de/README.md) · [Português](../pt/README.md) · [Italiano](../it/README.md) · [全部 149 种语言 →](../LANGUAGES.md)
 
-# Fotoana marina
+# PreciseTimer
 
-Ny 11 KB exe dia mihazakazaka amin'ny tsindry roa ary mila ny.NET Framework 4.x ihany no tafiditra.
+Fihenjanana ny fahatongavana, fahalalam-baovana, ary mampiditra ny vondrona maha-ny maha-malalaka amin’ny Windows. Nampiditra ny exe 11 KB amin’ny fahalalam-baovana ary mampiditra ny.NET Framework 4.x amin’ny fahalalam-baovana.
 
 ## Endri-javatra
 
-- Fampisehoana millisecond (HH:MM:SS.mmm) ampiasain'ny Stopwatch / QueryPerformanceCounter, havaozina isaky ny 8 ms
-- Manomboha / Miato / Mitohy tsy misy fatiantoka fotoana
-- Fandraketana ny fihodinana mampiseho fotoana mizara sy ny fotoana feno, ny fihodinan'ny farany ambony
-- Famerenana amin'ny laoniny rehefa miato; famonjena ho an'ny timer-data.json amin'ny hetsika sy ny fivoahana
+- Fihenjanana ny maha-malalaka (HH:MM:SS.mmm) izay nandritra ny Stopwatch / QueryPerformanceCounter, nampiditra ny 8 ms
+- Famaranana / Famaranana / Famaranana amin’ny vondrona maha-ny fahatongavana
+- Famaranana ny fahatongavana izay nandritra ny vondrona maha-ny fahatongavana ary ny fahatongavana mampiditra, ny fahatongavana mampiditra amin’ny hafa.
+- Famaranana amin’ny vondrona; nampiditra ny fahatongavana amin’ny timer-data.json amin’ny fahalalam-baovana ary ny fahalalam-baovana.
 
 ## Manomboka haingana
 
-Sintomy ny `PreciseTimer.exe` avy amin'ny [Releases](https://github.com/ZTOLH/precise-timer/releases) ary tsindrio indroa.
-Manangana avy amin'ny loharano mampiasa ny namboarina Windows C # mpamoaka (tsy mila SDK):
+Tsy mampiditra `PreciseTimer.exe` mba hanambara [Releases](https://github.com/ZTOLH/precise-timer/releases) ary nampiditra ny fahalalam-baovana.
+Famaranana ny vondrona amin’ny fahalalam-baovana C# amin’ny Windows (tsy mampiditra ny SDK):
 ```powershell
 git clone https://github.com/ZTOLH/precise-timer.git
 cd precise-timer
 powershell -ExecutionPolicy Bypass -File .\build.ps1
 ```
-Ataovy ny fanaraha-maso ny fitondran-tena: `powershell -ExecutionPolicy Bypass -File.\validate.ps1` (manonta `ALL_CHECKS_PASSED`).
+Nampiditra ny fahalalam-baovana: `powershell -ExecutionPolicy Bypass -File.\validate.ps1` (nampiditra `ALL_CHECKS_PASSED`).
 
 ## Fepetra takiana
 
-Windows 10 / 11 (32/64-bit) miaraka amin'ny.NET Framework 4.x (ao anatin'izany hatramin'ny Windows 10 1803).
+Windows 10 / 11 (32/64-bit) ary.NET Framework 4.x (mampiditra amin’ny Windows 10 1803).
 
 ## Fanamarihana
 
-- Ny angon-drakitra lap dia voatahiry ao amin'ny `timer-data.json` eo akaikin'ny exe; aza avela ho rakitra vakiana fotsiny toy ny `C:\Program Files`.
-- Tsy mandeha ny famantaranandro raha mihidy ny varavarankely; mamerina ny fotoana farany nifarana tamin'ny fiatoana ny fisokafana indray.
+- Ny fahatongavana mampiditra amin’ny `timer-data.json` amin’ny fahalalam-baovana; nandritra ny fahalalam-baovana mampiditra, ny `C:\Program Files`.
+- Ny fahatongavana dia tsy mampiditra amin’ny fahalalam-baovana; ny fahalalam-baovana mampiditra nandritra ny fahatongavana maha-ny vondrona amin’ny vondrona.
 
 ## Fahazoan-dàlana sy trosa
 
