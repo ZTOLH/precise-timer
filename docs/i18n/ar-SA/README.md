@@ -1,35 +1,35 @@
 [简体中文](../../../README.md) · [English](../en/README.md) · [한국어](../ko/README.md) · [日本語](../ja/README.md) · [Русский](../ru/README.md) · [Español](../es/README.md) · [Français](../fr/README.md) · [Deutsch](../de/README.md) · [Português](../pt/README.md) · [Italiano](../it/README.md) · [全部 149 种语言 →](../LANGUAGES.md)
 
-# توقيت دقيق
+# PreciseTimer
 
-ملف واحد ، محمولة ، ساعة توقيت ملي ثانية لا تعتمد على صفر لنظام التشغيل ويندوز. يشتغل 11 كيلو بايت في النسخة المزدوجة ولا يحتاج إلا إلى.NET Framework 4.x المدمج.
+مُقاييس دقيق، ملف واحد، مُحمول، بدون اعتماد على مكتبات، لقياس الوقت بالملي ثانية على ويندوز. يُمكن تشغيل الملف ببساطة عن طريق النقر المزدوج، ويحتاج فقط إلى الإطار.NET 4.x المدمج.
 
 ## الميزات
 
-- عرض ملي ثانية (HH:MM:SS.mmm) مدعوم من ساعة توقف / QueryPerformanceCounter ، يتم تحديثه كل 8 ms
-- بدء / إيقاف / استئناف دون فقدان الوقت المتراكم
-- تسجيل الجولة يظهر كل من وقت الانقسام والوقت الإجمالي ، أحدث جولة في الأعلى
-- إعادة تعيين أثناء التوقف عن العمل؛ يحفظ تلقائيا إلى timer-data.json على الإجراءات والخروج
+- عرض بالملي ثانية (HH:MM:SS.mmm) مبني على Stopwatch / QueryPerformanceCounter، يتم التحديث كل 8 مللي ثانية
+- بدء / توقف / استئناف بدون فقدان الوقت المُجمّع
+- تسجيل أوقات الفترات يُظهر وقت الفاصل ووقت الإجمالي، مع الأحدث في الأعلى
+- إعادة التعيين أثناء التوقف؛ يتم حفظ التسجيل تلقائيًا في ملف timer-data.json عند إجراء أي تصرف أو خروج البرنامج
 
 ## البدء السريع
 
-قم بتنزيل `PreciseTimer.exe` من [Releases](https://github.com/ZTOLH/precise-timer/releases) ثم انقر عليه مرتين.
-بناء من المصدر باستخدام المترجم C # المدمج في Windows (لا يتطلب SDK):
+احصل على `PreciseTimer.exe` من [الإصدارات](https://github.com/ZTOLH/precise-timer/releases) ثم أعد النقر عليه.
+بناء من المصدر باستخدام مُترجم C# المدمج لـ ويندوز (لا حاجة إلى SDK):
 ```powershell
 git clone https://github.com/ZTOLH/precise-timer.git
 cd precise-timer
 powershell -ExecutionPolicy Bypass -File .\build.ps1
 ```
-قم بإجراء فحص السلوك: `powershell -ExecutionPolicy Bypass -File.\validate.ps1` (طبعات `ALL_CHECKS_PASSED`).
+تشغيل التحقق من السلوك: `powershell -ExecutionPolicy Bypass -File.\validate.ps1` (يُطبّق `ALL_CHECKS_PASSED`).
 
 ## المتطلبات
 
-ويندوز 10 / 11 (32/64 بت) مع.NET Framework 4.x (تتضمن منذ ويندوز10 1803).
+ويندوز 10 / 11 (32/64 بت) مع إطار.NET 4.x (مُدمج منذ ويندوز 10 1803).
 
 ## ملاحظات
 
-- يتم تخزين بيانات الجولة في `timer-data.json` بجانب exe؛ تجنب مجلدات القراءة فقط مثل `C:\Program Files`.
-- لا تعمل الساعة أثناء إغلاق النافذة ؛ إعادة فتحها تستعيد آخر وقت مضى في حالة التوقف.
+- يتم تخزين بيانات الفترات في `timer-data.json` بجانب الملف التنفيذي؛ تجنّب المجلدات غير القابلة للقراءة مثل `C:\Program Files`.
+- لا يعمل التوقيت عندما يكون النافذة مغلقة؛ عند إعادة فتح النافذة يُعاد الوقت المُمرّر في حالة التوقف.
 
 ## الترخيصات والإئتمانات
 
