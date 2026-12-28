@@ -1,39 +1,39 @@
 [简体中文](../../../README.md) · [English](../en/README.md) · [한국어](../ko/README.md) · [日本語](../ja/README.md) · [Русский](../ru/README.md) · [Español](../es/README.md) · [Français](../fr/README.md) · [Deutsch](../de/README.md) · [Português](../pt/README.md) · [Italiano](../it/README.md) · [全部 149 种语言 →](../LANGUAGES.md)
 
-# Àkókò Tí Ó Ṣe Pàtàkì
+# Àkókò tí ó ṣe pàtó
 
-Oju-iwe kan, ti o ni gbigbe, ti ko ni igbẹkẹle milliseconds fun Windows. 11 KB exe n ṣiṣẹ lori tẹ lẹmeji ati pe o nilo nikan.NET Framework 4.x ti a fi sinu.
+A-kan faili, portable, zero-dependence millisecond stopwatch fun Windows. Awọn 11 KB exe nṣiṣẹ lori double-tẹ ati ki o nikan nilo awọn itumọ ti.NET Framework 4.x.
 
 ## Àwọn Àmì
 
-- Ifihan milimita (HH:MM:SS.mmm) ti o ni agbara nipasẹ Stopwatch / QueryPerformanceCounter, ti a ṣe imudojuiwọn ni gbogbo 8 ms
-- Ṣiṣeto / Pause / Bẹrẹ̀ láìní ìparun àkókò tí ó ti ń pọ̀
-- Àkọsílẹ̀ ìyípadà tó fi àkókò pín-in àti àkókò àpapọ̀ hàn, ìyípadà tuntun ló wà ní òkè
-- Ṣeto pada nigba ti paused; Auto-fipamọ si timer-data.json lori awọn iṣe ati jade kuro
+- Àfihàn millisecond (HH:MM:SS.mmm) tí ó ní ètò ìṣó dídákẹ́ / QueryPerformanceCounter, tí a máa ń sọ di titun ní gbogbo 8 ms
+- Bẹrẹ / Duro / Tún bẹrẹ pẹlu ko si pipadanu akoko ti o ṣajọ
+- Àkọsílẹ̀ ìyí tí ó ń fi àkókò àti iye ìgbà hàn, ìyí tuntun lókè
+- Ṣiṣatunṣe nigba ti a da duro; fipamọ-ara si timer-data.json lori awọn iṣe ati jade
 
 ## Ẹsẹ̀kẹsẹ̀ Yí Iṣẹ́ Dání
 
-Ṣe ìlépa `PreciseTimer.exe` láti [Releases](https://github.com/ZTOLH/precise-timer/releases) kí o sì tẹ̀ lé e.
-Ṣiṣẹ lati orisun nipa lilo agbekalẹ Windows C # compiler (ko si SDK nilo):
+Ṣe igbasilẹ `PreciseTimer.exe` lati [Releases] ((https://github.com/ZTOLH/precise-timer/releases) ki o tẹ ẹ lẹẹmeji.
+Ṣẹda lati orisun nipa lilo Windows C# compiler ti a ṣe sinu (ko si SDK ti o nilo):
 ```powershell
 git clone https://github.com/ZTOLH/precise-timer.git
 cd precise-timer
 powershell -ExecutionPolicy Bypass -File .\build.ps1
 ```
-Ṣiṣẹ awọn iṣayẹwo ihuwasi: `powershell -ExecutionPolicy Bypass -File.\validate.ps1` (ti o tẹ `ALL_CHECKS_PASSED`).
+Ṣiṣe awọn ayẹwo ihuwasi: `powershell -ExecutionPolicy Bypass -File.\validate.ps1` (awọn titẹ sita `ALL_CHECKS_PASSED`).
 
 ## Àwọn Ohun Tí A Nílò
 
-Windows 10 / 11 (32/64-bit) pẹlu.NET Framework 4.x (ti a ti fi sinu lati Windows 10 1803).
+Windows 10 / 11 (32/64-bit) pẹlu.NET Framework 4.x (ti o wa lati igba ti Windows 10 1803).
 
 ## Àwọn àlàyé
 
-- A máa ń fi àwọn ìsọfúnni tó wà nínú àtẹ̀sílẹ̀ náà pa mọ́ sínú `timer-data.json` lẹ́gbẹ̀ẹ́ exe; má ṣe lo àwọn fọ́tò tí a lè kà nìkan bí `C:\Program Files`.
-- Àwòrán náà kò lè ṣiṣẹ́ nígbà tí wọ́n bá ti pa wénìfẹ̀ẹ́; téèyàn bá tún ṣí i, ó máa ń jẹ́ kó rí ìgbà tó kọjá lọ́nà tó dúró.
+- Awọn data lap ti wa ni fipamọ ni `timer-data.json` lẹgbẹẹ exe; yago fun awọn folda kika nikan bii `C:\Program Files`.
+- Aago náà kì í ṣiṣẹ nígbà tí fèrèsé bá ti pa; ṣíṣí i padà máa ń dá àkókò tó kọjá padà ní ipò ìdákẹ́lẹ̀.
 
 ## Ètò àti Àǹfààní
 
-[ÀWỌN](../../../LICENSE) © ZTOLH
+[MIT]{LICENSE} © ZTOLH
 
 ---
 

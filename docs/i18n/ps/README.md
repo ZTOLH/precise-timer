@@ -1,39 +1,39 @@
 [简体中文](../../../README.md) · [English](../en/README.md) · [한국어](../ko/README.md) · [日本語](../ja/README.md) · [Русский](../ru/README.md) · [Español](../es/README.md) · [Français](../fr/README.md) · [Deutsch](../de/README.md) · [Português](../pt/README.md) · [Italiano](../it/README.md) · [全部 149 种语言 →](../LANGUAGES.md)
 
-# ټاکل شوی مهال
+# تایمر دقیق
 
-د وینډوز لپاره یو واحد فایل، وړیا، صفر-اعتماد ملی ثانیه سټاپ واچ. د 11 KB exe په دوه ځله کلیک کوي او یوازې د جوړ شوي NET چوکاټ 4.x ته اړتیا لري.
+یک واحد فایل، قابل حمل، صفر وابستگی میلی ثانیه ای برای ویندوز. 11 KB exe با دو کلیک اجرا می شود و فقط به.NET Framework 4.x داخلی نیاز دارد.
 
 ## ځانګړتياوې
 
-- د ملی ثانیو ښودنه (HH: MM: SS.mmm) د Stopwatch / QueryPerformanceCounter لخوا ځواکمن ، هر 8 ms تازه شوی
-- پیل / توقف / د جمع شوي وخت له لاسه ورکولو پرته دوام ورکړئ
-- د پړاو ثبت چې دواړه وخت او ټول وخت ښيي، په سر کې نوی پړاوه
-- بیا تنظیم کړئ پداسې حال کې چې وقف شوی؛ د عملونو او وتلو لپاره timer-data.json ته اتومات ساتي
+- نمایش میلی ثانیه ای (HH:MM:SS.mmm) با استفاده از Stopwatch / QueryPerformanceCounter ، هر 8 ms تجدید می شود
+- شروع / توقف / ادامه بدون از دست دادن زمان جمع شده
+- ضبط دور که هر دو زمان تقسیم و کل زمان را نشان می دهد، آخرین دور در بالا
+- در حالی که متوقف شده است را دوباره تنظیم کنید؛ به طور خودکار به timer-data.json بر روی اقدامات و خروج ذخیره می شود
 
 ## چټک پېل
 
-له [پرېښودو] (https://github.com/ZTOLH/precise-timer/releases) `PreciseTimer.exe` ډاونلوډ او دوه ځله کلیک وکړئ.
-د سرچینې څخه جوړ کړئ چې په وینډوز کې C # کمپایلر کاروي (نه SDK اړتیا):
+`PreciseTimer.exe` را از [Releases] ((https://github.com/ZTOLH/precise-timer/releases) دانلود کنید و دو بار روی آن کلیک کنید.
+ساخت از منبع با استفاده از کامپایلر C# ویندوز داخلی (بدون SDK مورد نیاز):
 ```powershell
 git clone https://github.com/ZTOLH/precise-timer.git
 cd precise-timer
 powershell -ExecutionPolicy Bypass -File .\build.ps1
 ```
-چلند چکونه: `powershell -ExecutionPolicy Bypass -File.\validate.ps1` (پرینټونه `ALL_CHECKS_PASSED`).
+بررسی های رفتاری را اجرا کنید: `powershell -ExecutionPolicy Bypass -File.\validate.ps1` (`ALL_CHECKS_PASSED` چاپ می کند).
 
 ## اړتياوې
 
-د وینډوز 10 / 11 (32/64-bit) سره. د NET چوکاټ 4.x (د Windows 1803 څخه شامل شوي).
+ویندوز 10 / 11 (32/64 بیتی) با.NET Framework 4.x (از ویندوز 10 1803 شامل شده است).
 
 ## يادښتونه
 
-- د پړاو معلومات په `timer-data.json` ته د exe سره ساتل کیږي؛ لکه `C:\Program Files` یوازې-د لوست پوښۍ مخنیوی.
-- .کله چې کړکۍ بنده وي، ګړيال نه چليږي؛ بيا پرانيستل په ځنډول شوي حالت کې تېر شوی وروستي وخت بيازېرمل کيږي
+- داده های لپ در `timer-data.json` در کنار exe ذخیره می شوند؛ از پوشه های فقط برای خواندن مانند `C:\Program Files` اجتناب کنید.
+- وقتی پنجره بسته است ساعت کار نمی کند؛ باز کردن دوباره آخرین زمان گذرا را در حالت توقف بازیابی می کند.
 
 ## منښتليک او شکريه
 
-© ZTOLH [MIT](../../../LICENSE)
+[MIT](../../../LICENSE) © ZTOLH
 
 ---
 

@@ -2,38 +2,38 @@
 
 # Isikhathi Esinembile
 
-I-multi-click ye-11 KB exe isebenza ngokuchofoza kabili futhi idinga kuphela i-.NET Framework 4.x eyakhelwe ngaphakathi.
+I-exe ye-11 KB isebenza ngokuchofoza kabili futhi idinga kuphela i-.NET Framework 4.x eyakhelwe ngaphakathi.
 
 ## Izici
 
-- Isikrini semizuzwana eminingana (HH:MM:SS.mmm) esisebenza nge-Stopwatch / QueryPerformanceCounter, esivuselelwa njalo ngama-8 ms
-- Qala / Misa / Qalisa ngaphandle kokulahlekelwa isikhathi esiqongelelwe
-- Ukuqoshwa komjikelezo okubonisa isikhathi esihlukanisiwe nesikhathi esiphelele, umjikelezo omusha kakhulu phezulu
-- Setha kabusha ngenkathi imisiwe; ugcine ngokuzenzakalela ku-timer-data.json ezenzweni nasekuphume
+- Isibonisi se-millisecond (HH:MM:SS.mmm) esisebenza nge-Stopwatch / QueryPerformanceCounter, esivuselelwa njalo ngemizuzwana engu-8
+- Qala / Misa okwesikhashana / Qhubeka ngaphandle kokulahlekelwa isikhathi esiqoqiwe
+- Ukuqoshwa kwe-lap okubonisa isikhathi sokuhlukaniswa nesikhathi esiphelele, i-lap yakamuva phezulu
+- Setha kabusha ngenkathi umisiwe; igcina ngokuzenzakalelayo ku-timer-data.json ngezenzo kanye nokuphuma
 
 ## Qala Ngokushesha
 
-Landa i-`PreciseTimer.exe` ku- [Releases](https://github.com/ZTOLH/precise-timer/releases) bese uchofoza kabili.
+Landa i-`PreciseTimer.exe` kusuka ku- [Releases] ((https://github.com/ZTOLH/precise-timer/releases) bese uchofoza kabili.
 Yakha kusuka emthonjeni usebenzisa i-Windows C # compiler eyakhelwe ngaphakathi (akukho SDK edingekayo):
 ```powershell
 git clone https://github.com/ZTOLH/precise-timer.git
 cd precise-timer
 powershell -ExecutionPolicy Bypass -File .\build.ps1
 ```
-Qalisa ukuhlolwa kokuziphatha: `powershell -ExecutionPolicy Bypass -File.\validate.ps1` (phrinta i-`ALL_CHECKS_PASSED`).
+Yenza ukuhlola ukuziphatha: `powershell -ExecutionPolicy Bypass -File.\validate.ps1` (iphrinta i-`ALL_CHECKS_PASSED`).
 
 ## Izidingo
 
-I-Windows 10 / 11 (32/64-bit) ene-.NET Framework 4.x (ehlanganisiwe kusukela ku-Windows 10 1803).
+I-Windows 10 / 11 (32/64-bit) ene.NET Framework 4.x (efakiwe kusukela ku-Windows 10 1803).
 
 ## Amanothi
 
-- Idatha ye-lap igcinwa ku-`timer-data.json` eduze kwe-exe; gwema amafolda afundwa kuphela njenge-`C:\Program Files`.
-- Iwashi aliqhubeki uma iwindi livaliwe; ukuvula kabusha kubuyisela isikhathi esedlule esimweni sokuphumula.
+- Idatha ye-lap igcinwa ku-`timer-data.json` eduze kwe-exe; gwema amafolda okufundwa kuphela njenge-`C:\Program Files`.
+- Iwashi alisebenzi uma iwindi livaliwe; ukulivula kabusha kubuyisela isikhathi esedlule esimweni sokumiswa.
 
 ## Amalayisense Nezikweletu
 
-[MIT](../../../LICENSE) © ZTOLH
+[MIT] ((LICENSE) © ZTOLH
 
 ---
 

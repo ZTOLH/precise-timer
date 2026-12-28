@@ -1,26 +1,26 @@
 [简体中文](../../../README.md) · [English](../en/README.md) · [한국어](../ko/README.md) · [日本語](../ja/README.md) · [Русский](../ru/README.md) · [Español](../es/README.md) · [Français](../fr/README.md) · [Deutsch](../de/README.md) · [Português](../pt/README.md) · [Italiano](../it/README.md) · [全部 149 种语言 →](../LANGUAGES.md)
 
-# Oge A Na - eji Akpaaka
+# Nkọwapụta oge
 
-Otu faịlụ, portable, efu-adabere millisecond stopwatch maka Windows. The 11 KB exe na-agba ọsọ na abụọ click na naanị mkpa wuru na.NET Framework 4.x.
+Otu faịlụ, obere, zero-dependence millisecond stopwatch maka Windows. 11 KB exe na-agba ọsọ na okpukpu abụọ ma chọọ naanị.NET Framework 4.x wuru n'ime.
 
 ## Ihe Ndị Dị Mkpa
 
-- Mmiri nke abụọ ngosi (HH:MM:SS.mmm) kwadoro site Stopwatch / QueryPerformanceCounter, emelitere ọ bụla 8 ms
-- Malite / Pause / malitegharịa na-enweghị ọnwụ nke akwakọba oge
-- Ihe ndekọ nke agba na-egosi ma oge a kewara ekewa na oge zuru ezu, agba ọhụrụ n'elu
-- Tọgharịa mgbe kwụsịrị; akpaaka na-azọpụta ka timer-data.json na omume na ịpụ
+- Ngosipụta millisecond (HH: MM: SS.mmm) kwadoro site na Stopwatch / QueryPerformanceCounter, emelitere kwa 8 ms
+- Malite / kwụsịtụ / maliteghachi na-enweghị ọnwụ nke akwakọba oge
+- Ndekọ okirikiri na-egosi ma oge nkewa na oge zuru ezu, ọhụụ kachasị ọhụrụ n'elu
+- Tọgharia mgbe a kwụsịtụrụ; na-echekwa onwe ya na timer-data.json na omume na ọpụpụ
 
 ## Malite Ngwa ngwa
 
-Download `PreciseTimer.exe` si [Releases](https://github.com/ZTOLH/precise-timer/releases) na abụọ pịa ya.
-Wụpụta site na isi iyi site na iji ihe nchịkọta Windows C # wuru (ọ dịghị SDK achọrọ):
+Budata `PreciseTimer.exe` site na [Releases] ((https://github.com/ZTOLH/precise-timer/releases) wee pịa ya ugboro abụọ.
+Mepụta site na isi iyi iji Windows C # compiler wuru (enweghị SDK achọrọ):
 ```powershell
 git clone https://github.com/ZTOLH/precise-timer.git
 cd precise-timer
 powershell -ExecutionPolicy Bypass -File .\build.ps1
 ```
-Gbaa mbọ hụ na ị na-eme ihe ziri ezi: `powershell -ExecutionPolicy Bypass -File.\validate.ps1` (ebipụta `ALL_CHECKS_PASSED`).
+Gbaa nyocha omume: `powershell -ExecutionPolicy Bypass -File.\validate.ps1` (bipụta `ALL_CHECKS_PASSED`).
 
 ## Ihe Ndị A Chọrọ
 
@@ -28,8 +28,8 @@ Windows 10 / 11 (32/64-bit) na.NET Framework 4.x (gụnyere kemgbe Windows 10 18
 
 ## Ihe odide
 
-- Lap data na-echekwa na `timer-data.json` n'akụkụ exe; zere naanị-agụ nchekwa dị ka `C:\Program Files`.
-- Oge elekere anaghị agba ọsọ mgbe e mechiri windo; imeghachi ya na-eme ka oge ikpeazụ a kwụsịrị ịkwụsịtụ laghachi.
+- A na-echekwa data lap na `timer-data.json` n'akụkụ exe; zere nchekwa naanị agụ dị ka `C:\Program Files`.
+- Elekere anaghị agba ọsọ mgbe windo mechiri emechi; imeghe ọzọ weghachite oge ikpeazụ agafeela na steeti kwụsịtụrụ.
 
 ## Akwụkwọ ikike & Ebe E Si Nweta
 

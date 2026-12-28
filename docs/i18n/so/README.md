@@ -2,34 +2,34 @@
 
 # Waqtiga saxda ah
 
-Saacadda joojinta ee hal fayl, qaadi karo oo aan lahayn wax ku xiranida milliseconds ee Windows. 11 KB exe waxay ku shaqeysaa laba-gujinta waxayna u baahan tahay kaliya.NET Framework 4.x.
+Hal-fayl, la qaadan karo, milisegond oo aan ku tiirsaneyn Windows. 11 KB exe wuxuu ku shaqeeyaa labo jeer oo kaliya wuxuu u baahan yahay.NET Framework 4.x.
 
 ## Muuqaalada
 
-- Muuqaalka millisecond (HH:MM:SS.mmm) oo ay ku shaqeeyaan Stopwatch / QueryPerformanceCounter, oo la cusbooneysiiyo 8 ms kasta
-- Bilow / Jooji / Dib u bilaabid waqti aan lumin
-- Diiwaangelinta wareega oo muujineysa waqti kala go'an iyo waqtiga guud, wareegga ugu dambeeyay ee kor ku xusan
-- Dib u dejinta inta lagu jiro joojinta; si otomaatig ah u badbaadiyaa timer-data.json ee ficillada iyo bixitaanka
+- Muujinta milisegondka (HH: MM: SS.mmm) oo ay ku shaqeeyaan saacadda Stopwatch / QueryPerformanceCounter, cusbooneysiinta 8 ms kasta
+- Bilow / hakin / dib u bilaabid iyada oo aan lumin waqtiga la ururiyey
+- Diiwaanka wareega oo muujinaya waqtiga kala qeybsan iyo waqtiga guud, wareegga ugu dambeeya dusha sare
+- Dib u bilaabida xiligii la joojinayey; si toos ah ugu kaydinta timer-data.json ficillada iyo ka bixitaanka
 
 ## Bilowga degdegga ah
 
-Download `PreciseTimer.exe` ka [Releases](https://github.com/ZTOLH/precise-timer/releases) oo riix double.
-Ka dhiso isha adoo adeegsanaya Windows C # compiler-ka (ma baahna SDK):
+Ka soo degso `PreciseTimer.exe` bogga [Releases](https://github.com/ZTOLH/precise-timer/releases) kadibna laba jeer guji.
+Ka dhis ilkaha adoo isticmaalaya Windows C# compiler-ka la dhisay (looma baahna SDK):
 ```powershell
 git clone https://github.com/ZTOLH/precise-timer.git
 cd precise-timer
 powershell -ExecutionPolicy Bypass -File .\build.ps1
 ```
-Samee baaritaano habdhaqan: `powershell -ExecutionPolicy Bypass -File.\validate.ps1` (daabacaadda `ALL_CHECKS_PASSED`).
+Samee baaritaanka habdhaqanka: `powershell -ExecutionPolicy Bypass -File.\validate.ps1` (daabacaadda `ALL_CHECKS_PASSED`).
 
 ## Shuruudaha
 
-Windows 10 / 11 (32/64-bit) oo leh.NET Framework 4.x (oo laga soo bilaabo Windows 10 1803).
+Windows 10 / 11 (32/64-bit) oo leh.NET Framework 4.x (oo lagu daray tan iyo Windows 10 1803).
 
 ## Xogta
 
-- Macluumaadka lap waxaa lagu keydiyaa `timer-data.json` oo ku xigta exe; ka fogow faylasha akhriska kaliya sida `C:\Program Files`.
-- Saacaddu ma shaqeyso inta daaqadda la xiray; dib u furitaanka ayaa soo celineysa waqtiga ugu dambeeyay ee ku dhacay xaalad joojin ah.
+- Xogta wareega waxaa lagu kaydiyaa `timer-data.json` oo ku xigta exe; iska ilaali faylalka akhriska kaliya sida `C:\Program Files`.
+- Saacaddu ma socoto inta daaqadda la xiray; dib u furida waxay soo celineysaa waqtigii ugu dambeeyay ee dhacay xaalad hakad ah.
 
 ## Liisanka & Lacagta
 

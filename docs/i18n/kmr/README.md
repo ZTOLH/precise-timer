@@ -2,25 +2,25 @@
 
 # PreciseTimer
 
-A yek file, portable, ziro-dependence millisecond stopwatch ji bo Windows. The 11 KB exe bi double click dimeşe û tenê pêwîstî bi avakirina.NET Framework 4.x e.
+A yek-file, portable, zero-dependence milisecond stopwatch bo Windows. The 11 KB exe bi du caran-click dimeşîne û tenê pêdiviya.NET Framework 4.x ava-in.
 
 ## Taybetî
 
-- Dîmenê millisecond (HH:MM:SS.mmm) bi hêza Stopwatch / QueryPerformanceCounter, her 8 ms nûkirin
-- Destpêk / Pause / Resume bêyî ku ji dema komkirinê winda
-- Di dîmenê de her du demên parvekirin û dema giştî, di top de girav herî nû
-- Reset dema rawestandinê; Auto-saves to timer-data.json li ser çalakiyên û derketina
+- Millisecond display (HH: MM: SS.mmm) bi hêza Stopwatch / QueryPerformanceCounter, her 8 ms nûjen kirin
+- Destpêk / Pause / Resume bi tu windabûna ji dema komkirî
+- Tomarkirinê Lap nîşan dide hem demên parvekirî û hemî dem, lap herî nû li jor
+- Reset dema ku rawestand; auto-saves to timer-data.json li ser çalakiyên û derketina
 
 ## Destpêkirina Zû
 
-`PreciseTimer.exe` ji [Releases](https://github.com/ZTOLH/precise-timer/releases) download û du qatî li wê.
-Ji çavkaniyê bi bikaranîna têkildarî Windows C # compiler ava bike (ne pêwîst SDK):
+`PreciseTimer.exe` ji [Releases] ((https://github.com/ZTOLH/precise-timer/releases) dakêşin û du caran klîk bikin.
+Ji çavkaniyê bi bikaranîna Windows C # compilerê ava kirin (tu SDK ne hewce ye):
 ```powershell
 git clone https://github.com/ZTOLH/precise-timer.git
 cd precise-timer
 powershell -ExecutionPolicy Bypass -File .\build.ps1
 ```
-Çavdêriya tevgerê: `powershell -ExecutionPolicy Bypass -File.\validate.ps1` (bi çapkirinê `ALL_CHECKS_PASSED`).
+Kontrolên tevgerê pêk bînin: `powershell -ExecutionPolicy Bypass -File.\validate.ps1` (`ALL_CHECKS_PASSED` çap dike).
 
 ## Pêdiviyên
 
@@ -28,12 +28,12 @@ Windows 10 / 11 (32/64-bit) bi.NET Framework 4.x (ji Windows 10 1803 ve tê de).
 
 ## Notên
 
-- Detan lap di `timer-data.json` li nêzîkî exe de têne şandin; ji peldanka tenê-xwendinê yên wek `C:\Program Files` dûr bikevin.
-- Saet di dema ku pencereyê girtî ye de neqede; vekirina nû vegerîne demê dawî ya derbasbûyî di rewşa rawestandinê de.
+- Daneyên Lap li `timer-data.json` li kêleka exe têne veşartin; ji peldankên tenê-xwendinê yên wekî `C:\Program Files` dûr bikevin.
+- Dema ku pencere girtî ye, demjimêr naçe; vekirina nû dema dawîn ya derbasbûyî di rewşa rawestandinê de vedigerîne.
 
 ## License & Credits
 
-[MIT](../../../LICENSE) © ZTOLH
+[MIT] ((LICENSE) © ZTOLH
 
 ---
 
