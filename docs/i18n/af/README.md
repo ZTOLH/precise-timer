@@ -2,34 +2,34 @@
 
 # PreciseTimer
 
-'n Een-lêer, draagbare, nul afhanklikheid millisekondes stopwatch vir Windows. Die 11 KB exe loop op dubbel klik en benodig net die ingeboude.NET Framework 4.x.
+'n Eénbestandige, draagbare, nul-afhanklike miliseconde-stopwatch vir Windows. Die 11 KB exe word uitgevoer deur dubbelklik en vereis slegs die ingeboude.NET Framework 4.x.
 
 ## Kenmerke
 
-- Millisekondes skerm (HH:MM:SS.mmm) aangedryf deur Stopwatch / QueryPerformanceCounter, opgedateer elke 8 ms
-- Begin / Pause / Aanvang sonder verlies van tyd
-- Ronde opname wat beide gesplete tyd en totale tyd, die nuutste ronde aan die bokant
-- Herstel terwyl stilgehou; outomaties stoor om timer-data.json op aksies en uitset
+- Milisekonde weergawe (HH:MM:SS.mmm) met Stopwatch / QueryPerformanceCounter, hernewe elke 8 ms
+- Begin / Paas / Herstel sonder verlies van geaccumuleerde tyd
+- Lap-opslag wat beide deeltyd en totale tyd toon, met die nuutste lap op bovenkant
+- Herstel terwyl gepaas; self-saaf aan timer-data.json op handeling en verlaat
 
 ## Vinnige begin
 
-Laai `PreciseTimer.exe` af van [Releases](https://github.com/ZTOLH/precise-timer/releases) en dubbel klik dit.
-Bou vanaf die bron met behulp van die ingeboude Windows C # compiler (geen SDK vereis):
+Laai `PreciseTimer.exe` van [Releases](https://github.com/ZTOLH/precise-timer/releases) en dubbelklik daarop.
+Bou uit bronbestande met die ingeboude Windows C# kompilator (geen SDK vereist):
 ```powershell
 git clone https://github.com/ZTOLH/precise-timer.git
 cd precise-timer
 powershell -ExecutionPolicy Bypass -File .\build.ps1
 ```
-Uitvoer gedragskontroles: `powershell -ExecutionPolicy Bypass -File.\validate.ps1` (druk `ALL_CHECKS_PASSED`).
+Voer gedragingskontrole uit: `powershell -ExecutionPolicy Bypass -File.\validate.ps1` (print `ALL_CHECKS_PASSED`).
 
 ## Vereistes
 
-Windows 10 / 11 (32/64-bit) met.NET Framework 4.x (betrek sedert Windows 10 1803).
+Windows 10 / 11 (32/64-bit) met.NET Framework 4.x (ingesluit sinds Windows 10 1803).
 
 ## Notas
 
-- Lap data word in `timer-data.json` langs die exe gestoor; vermy lees-enkel vouers soos `C:\Program Files`.
-- Die klok loop nie terwyl die venster gesluit is nie; wanneer dit weer oopgemaak word, herstel dit die laaste tyd wat in 'n stilstand verbygegaan het.
+- Lap-gegevens is opgeslag in `timer-data.json` die exe; verminder lees-alleen mappes soos `C:\Program Files`.
+- Die klok loop nie wanneer die venster gesluit is nie; heropstarte herstel die vorige verloop tyd in paas posisie.
 
 ## Lisensie en krediete
 
