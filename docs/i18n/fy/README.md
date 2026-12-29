@@ -2,34 +2,34 @@
 
 # PreciseTimer
 
-In ien- triem, portable, nul ôfhinklikens millisekonde stopwatch foar Windows. De 11 KB exe draait op dûbelklikken en fereasket allinne de ynboude.NET Framework 4. x.
+Een eendrije, portabiel, zero-afhankelijk milliseconde-stopwatch foar Windows. De 11 KB exe werkt op dubbelklik en besjikte de inbouwde.NET Framework 4.x.
 
 ## Funksjes
 
-- Millisekonde werjefte (HH: MM: SS. mmm) troch Stopwatch / QueryPerformanceCounter, ferfarske elke 8 ms
-- Starte / Skoftsje / Werhelje sûnder ferlies fan ophelle tiid
-- Ronde- opname mei sawol de splittiid as de totale tiid, de nijste ronde boppeoan
-- Reset ûnder skoft; automatysk bewarret nei timer-data.json by aksjes en ôfsluten
+- Milliseconde weergif (HH:MM:SS.mmm) op grond vaan Stopwatch / QueryPerformanceCounter, verfrisje elke 8 ms
+- Start / Paas / Herstart zyn gein verlies vaan opgesjouwde tijde
+- Lap-opslag met beide split- en totale tijde, de nieuwste lap op boven
+- Reset wier paas; auto-slaat in timer-data.json op acties en uitgang
 
 ## Snelstart
 
-`PreciseTimer.exe` ynladen fan [Releases] (https://github.com/ZTOLH/precise-timer/releases) en dûbelklikje derop.
-Bouwe fanút boarne mei de ynboude Windows C#- kompiler (gjin SDK nedich):
+Neet `PreciseTimer.exe` vaan [Releases](https://github.com/ZTOLH/precise-timer/releases) en dubbelklik op ‘t.
+Biege vaan bruoke met de inbouwde Windows C# compiler (gein SDK nodig):
 ```powershell
 git clone https://github.com/ZTOLH/precise-timer.git
 cd precise-timer
 powershell -ExecutionPolicy Bypass -File .\build.ps1
 ```
-De stêd hat in eigen postkoade: ZG (Zgorzelec).
+Loep gedragingscontroles: `powershell -ExecutionPolicy Bypass -File.\validate.ps1` (printe `ALL_CHECKS_PASSED`).
 
 ## Fersiken
 
-Windows 10 (32-bit) en Windows 8.1 (64-bit), dy't yn juny 2017 útkaam, binne de lêste ferzjes fan it systeem.
+Windows 10 / 11 (32/64-bit) me.NET Framework 4.x (inbegrepen sje de Windows 10 1803).
 
 ## Notysje
 
-- De stêd leit oan de rivier de Oder, en is it sintrum fan in grut tal bedriuwen.
-- De klok draait net as it finster sluten is; troch opnij te iepenjen wurdt de lêste tiid weromsetten dy' t ferrûn wie doe' t it finsters stil stie.
+- Lapdata is opgezette in `timer-data.json` nei de exe; vermyt lees-alleen mappes zoe `C:\Program Files`.
+- De klok werkt neet wier de venster sliep; heropend herstelt de laaste verlopte tijde in paasstaat.
 
 ## Lisinsje en tankbewiis
 
