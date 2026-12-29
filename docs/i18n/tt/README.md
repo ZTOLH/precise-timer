@@ -1,35 +1,35 @@
 [简体中文](../../../README.md) · [English](../en/README.md) · [한국어](../ko/README.md) · [日本語](../ja/README.md) · [Русский](../ru/README.md) · [Español](../es/README.md) · [Français](../fr/README.md) · [Deutsch](../de/README.md) · [Português](../pt/README.md) · [Italiano](../it/README.md) · [全部 149 种语言 →](../LANGUAGES.md)
 
-# Вакыт төгәл
+# PreciseTimer
 
-Windows өчен бер файллы, портатив, нуль бәйлелек миллисекундлы тоткарлау сәгать. 11 KB exe ике тапкыр басыгыз һәм бары тик встроенный.NET Framework 4.x кирәк.
+Windows өчен төгәл файл, портатив, нуль үзенә үзенә күрсәтмәккә булган миллисекунд таймер. 11 KB exe дәвамында үзенең җылындыруында һәм.NET Framework 4.x үзенә күрсәтмәккә булган.
 
 ## Функцияләр
 
-- Миллисекундлы дисплей (HH:MM:SS.mmm) Stopwatch / QueryPerformanceCounter белән эшли, һәр 8 мс саен яңартыла
-- Башлау / Тукталу / Бернинди дә вакыт югалтусыз дәвам итү
-- Ярышны яздыру, икесе дә бүленгән вакыт һәм гомуми вакыт күрсәтү. Иң соңгы ярыш иң югарыда
-- Тыныч вакытта яңадан кую; автомат рәвештә вакытлыча-мәгълүмат.jsonга хәрәкәтләр һәм чыгу турында саклый
+- Миллисекунд күрсәте (HH:MM:SS.mmm) Stopwatch / QueryPerformanceCounter аркылы, 8 мс күрсәтәләр
+- Башлану / Төшерү / Яңылтыу барлыгында күләмне үзенә саклай алган
+- Лап күрсәте үзенең үзенә төшерелгән ва икенсе күрсәтәләр, яңылтылган күрсәте төшерелгән
+- Төшерелгән күрсәтәләр булганда үзенең күрсәтелә, һәм үзенә күрсәтмәккә булган тәкъдим ителгән һәм чыгарылганда автоматик саклай
 
 ## Тиздән башлау
 
-`PreciseTimer.exe`ны [Releases](https://github.com/ZTOLH/precise-timer/releasesдан йөклә һәм ике тапкыр басыгыз.
-Чыганактан төзекләндерү Windows C# компиляторы ярдәмендә (SDK кирәкми):
+[Releases](https://github.com/ZTOLH/precise-timer/releases) аркылы `PreciseTimer.exe` лауын күчергә, һәм ул җылындыруында үзенең җылындыруында.
+Бер нәфис Windows C# компиляторы аркылы (SDK-ны күрсәтмәгә) исәләтә:
 ```powershell
 git clone https://github.com/ZTOLH/precise-timer.git
 cd precise-timer
 powershell -ExecutionPolicy Bypass -File .\build.ps1
 ```
-Хакыйкатьне тикшерү: `powershell -ExecutionPolicy Bypass -File.\validate.ps1` (`ALL_CHECKS_PASSED`)
+Төшенчәләрне үзенә күрсәтмәгә: `powershell -ExecutionPolicy Bypass -File.\validate.ps1` (`ALL_CHECKS_PASSED` ны күрсәтә).
 
 ## Таләпләр
 
-.NET Framework 4.x белән Windows 10 / 11 (32/64 бит) (Windows 10 1803 елдан индерелгән).
+Windows 10 / 11 (32/64-бит).NET Framework 4.x (Windows 10 1803 аркылы күрсәтелгән).
 
 ## Искәрмәләр
 
-- Lap мәгълүматлары exe янында `timer-data.json`да саклана; `C:\Program Files` кебек укырга гына мөмкин булган папкалардан сакланырга кирәк.
-- Тәрезә ябылганда сәгать эшләми; аны яңадан ачып, соңгы вакыт тукталган хәлдә кайта.
+- Лап мәгълүмәтләре exe янында `timer-data.json` дәвамында; `C:\Program Files` күрсәте һәм башка күрсәтмәләрне күрсәтмәгә.
+- Күрсәте җылындыру үзенең күрсәте булганда; җылындыру үзенең күрсәте булганда үзенең күрсәтелә.
 
 ## Лицензия һәм кредитлар
 
