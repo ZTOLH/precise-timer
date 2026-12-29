@@ -2,34 +2,34 @@
 
 # PreciseTimer
 
-Jednostavan, prenosiv sat za zaustavljanje sa nulom zavisnošću za Windows. 11 KB exe se radi na dvostruko klikanje i samo je potreban ugrađen.NET Framework 4.x.
+Jedinica datoteka, portabilna, bez ovisnosti o bibliotekama za mjerenje milisekundi za Windows. Izvršni program od 11 KB pokreće se na dvostruki klik i samo zahtijeva ugrađeni.NET Framework 4.x.
 
 ## Karakteristike
 
-- Milisekundni ekran (HH:MM:SS.mmm) sa Stopwatch / QueryPerformanceCounter, osvežava se svakih 8 ms
-- Početak / Pauza / Nastavljanje bez gubitka napunjenog vremena
-- Prikaz krugova koji prikazuje i raspodjeljeno vreme i ukupno vrijeme, najnoviji krug na vrhu
-- Nastavljanje dok je pauz; automatsko spašavanje na timer-data.json na akcijama i izlazu
+- Prikaz u milisekundama (HH:MM:SS.mmm) osnovan na Stopwatch / QueryPerformanceCounter, ažuriran svakih 8 ms
+- Pokretanje / pauza / nastavak bez gubitka akumulirane vremenske vrijednosti
+- Snimanje pojedinačnih vremenskih intervala koji prikazuje i vrijeme razmaka, i ukupno vrijeme, najnoviji interval na vrhu
+- Poništavanje dok je pauziran; automatsko sačuvanje u datoteku timer-data.json pri svakom djelovanju i izlasku
 
 ## Brz početak
 
-Priključite `PreciseTimer.exe` sa [Releases](https://github.com/ZTOLH/precise-timer/releases) i dvostruko kliknite na njega.
-Izgradite iz izvora koristeći ugrađeni Windows C# kompijer (nije potrebno SDK):
+Preuzmite `PreciseTimer.exe` s [Ispuštanja](https://github.com/ZTOLH/precise-timer/releases) i dvostruki klik na njega.
+Izradite iz izvornog koda koristeći ugrađen kompajler C# za Windows (bez potrebe za SDK):
 ```powershell
 git clone https://github.com/ZTOLH/precise-timer.git
 cd precise-timer
 powershell -ExecutionPolicy Bypass -File .\build.ps1
 ```
-Izvodite provere ponašanja: `powershell -ExecutionPolicy Bypass -File.\validate.ps1` (izbriše `ALL_CHECKS_PASSED`).
+Pokrenite provjere ponašanja: `powershell -ExecutionPolicy Bypass -File.\validate.ps1` (ispisuje `ALL_CHECKS_PASSED`).
 
 ## Zahtjevi
 
-Windows 10 / 11 (32/64-bit) sa.NET Framework 4.x (uključen od Windows 10 1803).
+Windows 10 / 11 (32/64-bit) s.NET Framework 4.x (uključen od Windows 10 1803).
 
 ## Uznake
 
-- Datoteke za lap se čuvaju u `timer-data.json` pored exe-a; izbjegavajte datoteke samo za čitanje kao što je `C:\Program Files`.
-- Sat ne radi dok je prozor zatvoren; ponovno otvaranje vraća poslednji prošao vreme u stanju pauze.
+- Podaci o pojedinačnim vremenskim intervalima se čuvaju u `timer-data.json` pored izvršnog programa; izbjegavajte čitane mapes kao što je `C:\Program Files`.
+- Sat ne radi dok je prozor zatvoren; ponovno otvaranje vodi do vraćanja prethodno izračunatog vremenskog intervala u stanju pauze.
 
 ## Licencje i krediti
 
