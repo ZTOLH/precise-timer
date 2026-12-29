@@ -1,35 +1,35 @@
 [简体中文](../../../README.md) · [English](../en/README.md) · [한국어](../ko/README.md) · [日本語](../ja/README.md) · [Русский](../ru/README.md) · [Español](../es/README.md) · [Français](../fr/README.md) · [Deutsch](../de/README.md) · [Português](../pt/README.md) · [Italiano](../it/README.md) · [全部 149 种语言 →](../LANGUAGES.md)
 
-# PreciseTimer
+# PrecīsaCikls
 
-Vienkārtas failā, portāls, nolēmuma milisekundas stopwatch Windows. 11 KB exe darbojas ar divreizēju klikšanu un tikai nepieciešams īpatsvars.NET Framework 4.x.
+Viens faila, portālais, bez atkarībām milisekundes mērītājs Windows sistēmā. 11 KB.exe tiek pārveidots uz dubults nospiediena un nepieciešams tikai iekļautais.NET Framework 4.x.
 
 ## Īpaši
 
-- Millisekundas ekrāns (HH:MM:SS.mmm) ar Stopwatch / QueryPerformanceCounter palīdzību, atjaunināts katru 8 ms
-- Sākums / Pauza / Atkārtošana bez uzkrāto laika zaudējumiem
-- Rapa ieraksts, kurā parādīts gan sadalījums un kopējais laiks, jaunākais ropas virsotnē
-- Atkārtošana pauzā; automātiski saglabā timer-data.json uz darījumiem un izlidošanas
+- Milisekundu displejs (HH:MM:SS.mmm), veidots ar Stopwatch / QueryPerformanceCounter, atjaunojams katru 8 ms
+- Sākt / Pārtraukt / Turpināt bez zaudējuma akumulētā laika
+- Lap sniekošanas datu uzrakstīšana ar abiem saskaitītajiem laika intervāliem un kopējo laiku, jaunākā lap uz augšu
+- Atiestatīšana pārtraukšanas laikā; automātiski saglabā tiek ierakstīts datu failā timer-data.json uz darbību un izietu
 
 ## Spiediet ātri
 
-Izņem `PreciseTimer.exe` no [Releases](https://github.com/ZTOLH/precise-timer/releases) un dvēseli klikšķiniet.
-Izveido no avots ar īstermiņa Windows C# kompileru (neizmantotas SDK):
+Lejupielādēt `PreciseTimer.exe` no [Izdevumi](https://github.com/ZTOLH/precise-timer/releases) un dubults nospiediet to.
+Izmantojiet iekļauto Windows C# kompilatoru (nevajadzīgs SDK):
 ```powershell
 git clone https://github.com/ZTOLH/precise-timer.git
 cd precise-timer
 powershell -ExecutionPolicy Bypass -File .\build.ps1
 ```
-Izvadīt uzvedību pārbaudes: `powershell -ExecutionPolicy Bypass -File.\validate.ps1` (izdrukā `ALL_CHECKS_PASSED`).
+Pārbaudiet darbību: `powershell -ExecutionPolicy Bypass -File.\validate.ps1` (izdrukā `ALL_CHECKS_PASSED`).
 
 ## Prasības
 
-Windows 10 / 11 (32/64 bit) ar.NET Framework 4.x (apvienota kopš Windows 10 1803).
+Windows 10 / 11 (32/64 bit) ar.NET Framework 4.x (iekļauts no Windows 10 1803).
 
 ## Piezīmes
 
-- Lap datus glabā `timer-data.json` blakus exe; izvairīties no tikai lasāmajiem failām, piemēram, `C:\Program Files`.
-- Tas ir, ja jūs esat uzrakstījis šo rakstu.
+- Lap datu saglabā tiek uzrakstīts `timer-data.json` pārējā vietā.exe; izvairīties no nesakarīgu kārtu, piemēram `C:\Program Files`.
+- Cikls nepieciešams, kad loga ir aizvērts; atvēršanas atjauno uzrāda pēdējo izgājumu pašreizējā stāvoklī.
 
 ## Licences & Kredīti
 
