@@ -1,35 +1,35 @@
 [简体中文](../../../README.md) · [English](../en/README.md) · [한국어](../ko/README.md) · [日本語](../ja/README.md) · [Русский](../ru/README.md) · [Español](../es/README.md) · [Français](../fr/README.md) · [Deutsch](../de/README.md) · [Português](../pt/README.md) · [Italiano](../it/README.md) · [全部 149 种语言 →](../LANGUAGES.md)
 
-# PreciseTimer
+# Tîmwr PreciseTimer
 
-Gwirio o ddwy fflam, gweithredu, a chyfrif ar gyfer ymddangos millisecond i Windows. Mae'r exe 11 KB yn gweithredu ar gyfer ddechrau a dyma'n cynnig y.NET Framework 4.x.
+Mae'r 11 KB exe yn rhedeg ar dwbl-clicio ac dim ond angen y.NET Framework 4.x wedi'i adeiladu.
 
 ## Mae'r nodweddion
 
-- Ymddangos millisecond (HH:MM:SS.mmm) gan ymddangos / QueryPerformanceCounter, a gweithredu ar gyfer 8 ms
-- Ddechrau / Ddod ymddangos / Ddod ymddangos yn ddiweddar o ddynngadwyr
-- Gwirio ymddangos sydd wedi bod yn ymddangos a'r cyfrif, gyda'r ymddangos newydd ar y ddechrau
-- Ddod ymddangos yn ymddangos; gweithredu i ddod ymddangos i timer-data.json ar gyfer ymddangos a ddechrau
+- Dangosydd millisecondau (HH:MM:SS.mmm) wedi'i bweru gan Stopwatch / QueryPerformanceCounter, yn cael ei adnewyddu bob 8 ms
+- Dechreuwch / Arhoswch / Ailddechrau heb golli amser grynodedig
+- Cofnodi'r rownd sy'n dangos yr amser rhannol a'r amser cyfanswm, y rownd diweddaraf ar ben
+- Adnewyddu tra'n stopio; yn cadw i timer-data.json ar weithredoedd ac allan
 
 ## Dechreuad cyflym
 
-Gwnewch `PreciseTimer.exe` o [Releases](https://github.com/ZTOLH/precise-timer/releases) ac ddechrau i'w gweithredu.
-Gweithredu o'r ffordd gyda'r gweithredu C# ar gyfer Windows (nac yn cynnig SDK):
+Llwytho i lawr `PreciseTimer.exe` o [Releases] ((https://github.com/ZTOLH/precise-timer/releases) a chlicwch ddwywaith arno.
+Adeiladu o ffynhonnell gan ddefnyddio'r cyfieithydd Windows C# a adeiledir (dim angen SDK):
 ```powershell
 git clone https://github.com/ZTOLH/precise-timer.git
 cd precise-timer
 powershell -ExecutionPolicy Bypass -File .\build.ps1
 ```
-Gweithredu ymddangos: `powershell -ExecutionPolicy Bypass -File.\validate.ps1` (gweithredu `ALL_CHECKS_PASSED`).
+Rhedeg gwiriadau ymddygiad: `powershell -ExecutionPolicy Bypass -File.\validate.ps1` (printio `ALL_CHECKS_PASSED`).
 
 ## Gofynion
 
-Windows 10 / 11 (32/64-bit) gyda.NET Framework 4.x (cynnig ar gyfer Windows 10 1803).
+Windows 10 / 11 (32/64-bit) gyda.NET Framework 4.x (yn cael ei gynnwys ers Windows 10 1803).
 
 ## Nodynnau
 
-- Mae'r data ymddangos yn gweithredu i `timer-data.json` yn y ddechrau i'r exe; dyma'n gweithredu i gynnig ymddangos ar gyfer ymddangos.
-- Mae'r gweithredu yn gweithredu yn y ddechrau; ymddangos y gweithredu yn y ddechrau yn cynnig y gweithredu.
+- Mae data lap yn cael ei storio yn `timer-data.json` ger y exe; osgoi ffolderau darllen yn unig fel `C:\Program Files`.
+- Nid yw'r cloc yn rhedeg tra bod y ffenestr wedi'i chau; mae ailagor yn adfer yr amser diwethaf a aeth heibio mewn cyflwr ar wahân.
 
 ## Cyfarwydded & Credyd
 
