@@ -1,39 +1,39 @@
 [简体中文](../../../README.md) · [English](../en/README.md) · [한국어](../ko/README.md) · [日本語](../ja/README.md) · [Русский](../ru/README.md) · [Español](../es/README.md) · [Français](../fr/README.md) · [Deutsch](../de/README.md) · [Português](../pt/README.md) · [Italiano](../it/README.md) · [全部 149 种语言 →](../LANGUAGES.md)
 
-# PrèciseTimer
+# Precizator
 
-Un cronometre de blocatge d'un fichièr, portable e de dependéncia zèro per Windows.
+Un cronometratge de milisegonda, portable e sens dependéncia per Windows.
 
 ## Caracteristicas
 
-- Displej de millisecondas (HH:MM:SS.mmm) alimentat per Stopwatch / QueryPerformanceCounter, actualizats cada 8 ms
-- Començament / Pausa / Reviure sens pèrda de temps acumulat
-- Recèrca de torn mostrant tant lo temps divisat coma lo temps total, lo darrièr torn en naut
-- Reset pendent pausa; salva automaticament a timer-data.json sus las accions e sortida
+- Display de milisegonda (HH:MM:SS.mmm) alimentat per Stopwatch / QueryPerformanceCounter, actualizat cada 8 ms
+- Començar / Pausar / Recaptar sens pèrda de temps acumulat
+- Registrament del torn mostrant lo temps total e lo temps divisat, lo darrièr torn en naut
+- Reset pendent una pausa; salva automaticament a timer-data.json sus las accions e sortida
 
 ## Començament rapid
 
-Descargar `PreciseTimer.exe` de [Reliases](https://github.com/ZTOLH/precise-timer/releases) e doblar clicatz sus el.
-Construir a partir de la font utilizant lo compilator C# de Windows integrat (sens SDK requisit):
+Descargar `PreciseTimer.exe` de [Releases] (((https://github.com/ZTOLH/precise-timer/releases) e clicatz dos còps.
+Construire a partir de la font utilizant lo compilador C# de Windows (sens SDK necessari):
 ```powershell
 git clone https://github.com/ZTOLH/precise-timer.git
 cd precise-timer
 powershell -ExecutionPolicy Bypass -File .\build.ps1
 ```
-Exercir de verificacions comportamentalas: `powershell -ExecutionPolicy Bypass -File.\validate.ps1` (impressions `ALL_CHECKS_PASSED`).
+Realizèt de verificacions comportamentalas: `powershell -ExecutionPolicy Bypass -File.\validate.ps1` (estampèt `ALL_CHECKS_PASSED`).
 
 ## Requèstas
 
-Windows 10 / 11 (32/64-bit) amb.NET Framework 4.x (inclusit dempuèi Windows 10 1803).
+Windows 10 / 11 (32/64 bits) amb.NET Framework 4.x (inclusit dempuèi Windows 10 1803).
 
 ## Notas
 
-- Las donadas de lap son amagadas en `timer-data.json` al costat de l'exe; evita las cartuchas solament legudas coma `C:\Program Files`.
-- L'orologio s'acòrda pas pendent que la finèla es tancada; se reobriguèt, tornèt a aver lo temps passat en pausa.
+- Las donadas de la rota son estadas gardadas dins `timer-data.json` a costat de l'exe; evitan los cartièrs de sola lectura coma `C:\Program Files`.
+- Lo relòtge fonciona pas quand la fenèstra es tancada; la reobertura torna l'ora passada en pausa.
 
 ## Licéncia e credits
 
-[MIT](../../../LICENSE) © ZTOLH
+[MIT]{\ LICENSE} © ZTOLH
 
 ---
 

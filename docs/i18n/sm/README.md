@@ -2,34 +2,34 @@
 
 # Taimi tonu
 
-O se tasi-file, feaveaʻi, zero-faʻalagolago millisecond stopwatch mo Windows. O le 11 KB exe tamoe i luga o le faalua kiliki ma e na o le fausiaina.NET Framework 4.x manaomia.
+O se faila e tasi, feaveaʻi, zero-faalagolago millisecond stopwatch mo Windows. O le 11 KB exe tamoe i luga o faalua-kiliki ma na manaomia ai le fausia-i.NET Framework 4.x.
 
 ## Vaega
 
-- Millisecond display (HH:MM:SS.mmm) afi e Stopwatch / QueryPerformanceCounter, faafouina i le 8 ms
-- Amata / Taofi / Toe amata e aunoa ma le faaumatia o taimi
-- Faamaumau lap faaalia uma vaevaega taimi ma le taimi atoa, lap fou i luga
-- Toe setiina ao taofia; otometi faasaoina i timer-data.json i gaoioiga ma galuega faatino
+- Faaali atu i le millisecond (HH: MM: SS.mmm) afi e Stopwatch / QueryPerformanceCounter, faafouina 8 ms uma
+- Amata / Taofi / Toe amata e aunoa ma le aveesea o le taimi faaputuputu
+- O le lap recording o loo faaalia ai taimi e vaeluaina ma le taimi atoa, o le lap fou i luga
+- Toe setiina ao taofia; otometi lava ona faasaoina i timer-data.json i luga o gaoioiga ma le ulufafo
 
 ## Amata vave
 
-Sii mai le `PreciseTimer.exe` mai [Faasaolotoga](https://github.com/ZTOLH/precise-timer/releases) ma kiliki faalua i ai.
-Fausia mai le punavai e faʻaaoga ai le fausia-i totonu Windows C # compiler (leai se SDK manaʻomia):
+Sii mai le `PreciseTimer.exe` mai le [Releases](https://github.com/ZTOLH/precise-timer/releases) ma faalua ona kiliki i ai.
+Fausia mai le punavai e faaaoga ai le fausia-i Pupuni C # compiler (e leai se SDK manaomia):
 ```powershell
 git clone https://github.com/ZTOLH/precise-timer.git
 cd precise-timer
 powershell -ExecutionPolicy Bypass -File .\build.ps1
 ```
-Faʻatino siaki amioga: `powershell -ExecutionPolicy Bypass -File.\validate.ps1` (lolomiina `ALL_CHECKS_PASSED`).
+Faʻatautaia amioga faʻamaonia: `powershell -ExecutionPolicy Bypass -File.\validate.ps1` (lolomiina `ALL_CHECKS_PASSED`).
 
 ## Manaoga
 
-Windows 10 / 11 (32/64-bit) ma.NET Framework 4.x (aofia talu mai le Windows 10 1803).
+Windows 10 / 11 (32/64-bit) ma le.NET Framework 4.x (ua aofia ai talu mai le Windows 10 1803).
 
 ## Faʻamatalaga
 
-- Lap faamatalaga o loo teuina i `timer-data.json` sosoo ai ma le exe; aloese mai faila e na o le faitauina e pei o `C:\Program Files`.
-- E lē tamoʻe le uati a o tapunia le faamalama; e toe tatala ai le taimi na mavae atu i se tulaga ua taofia.
+- Lap faamatalaga o loo teuina i `timer-data.json` sosoo ai ma le exe; aloese mai faitau-na faila e pei o `C:\Program Files`.
+- E lē o toe galue le uati pe a tapuni le faamalama; e toe tatala ai le taimi mulimuli na alu i le tulaga o le taofi.
 
 ## Laisene & Faaunetupe
 
