@@ -2,34 +2,34 @@
 
 # PreciseTimer
 
-Un reloxo portátil de un ficheiro, sen dependencias, para medir milisegundos no Windows. O exe de 11 KB execútese cando se dobra e só precisa do Framework.NET 4.x integrado.
+Un cronómetro de milisegundos, portátil e sen dependencia para Windows.
 
 ## Características
 
-- Mostraxe en milisegundos (HH:MM:SS.mmm) baseado en Stopwatch / QueryPerformanceCounter, actualizado cada 8 ms
-- Comezar / pausar / reaniciar sen perda do tempo acumulado
-- Registro de lapsos que mostra tanto o tempo de cada intervalo como o tempo total, o último lapo no tope
-- Reiniciar mentres está pausado; garda automaticamente nos datos do reloxo (timer-data.json) cando se realizan accións ou se sae
+- Emisor de milisegundos (HH:MM:SS.mmm) con Stopwatch / QueryPerformanceCounter, actualizado cada 8 ms
+- Inicio / Pausa / Reanudación sen perda de tempo acumulado
+- Gravación da volta mostrando tanto o tempo dividido como o tempo total, a volta máis recente na parte superior
+- Reiniciar mentres está en pausa; salva automaticamente a timer-data.json nas accións e saída
 
 ## Comezo rápido
 
-Descarga `PreciseTimer.exe` desde [Releases](https://github.com/ZTOLH/precise-timer/releases) e dobra-o.
-Compilar a partir da fonte usando o compilador C# integrado de Windows (non é necesario un SDK):
+Descarga `PreciseTimer.exe` de [Releases](https://github.com/ZTOLH/precise-timer/releases) e fai doble clic nel.
+Construír a partir do código fonte usando o compilador Windows C# incorporado (sen necesidade de SDK):
 ```powershell
 git clone https://github.com/ZTOLH/precise-timer.git
 cd precise-timer
 powershell -ExecutionPolicy Bypass -File .\build.ps1
 ```
-Executar checos de comportamento: `powershell -ExecutionPolicy Bypass -File.\validate.ps1` (imprime `ALL_CHECKS_PASSED`).
+Executar comprobacións de comportamento: `powershell -ExecutionPolicy Bypass -File.\validate.ps1` (imprime `ALL_CHECKS_PASSED`).
 
 ## Requisitos
 
-Windows 10 / 11 (32/64 bits) con Framework.NET 4.x (incluído desde Windows 10 1803).
+Windows 10 / 11 (32/64 bits) con.NET Framework 4.x (incluído desde Windows 10 1803).
 
 ## Notas
 
-- Os datos dos lapsos gardan en `timer-data.json` ao lado do exe; evita carpetas de só leitura como `C:\Program Files`.
-- O reloxo non funciona cando a xanela está fechada; ao abrir de novo, restaura o tempo transcurrido na situación pausada.
+- Os datos de lap son almacenados en `timer-data.json` ao lado do exe; evite carpetas de só lectura como `C:\Program Files`.
+- O reloxo non funciona mentres a fiestra está pechada; reabrir restablece o último tempo transcurrido en estado de pausa.
 
 ## Licencias e créditos
 

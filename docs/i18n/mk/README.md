@@ -1,39 +1,39 @@
 [简体中文](../../../README.md) · [English](../en/README.md) · [한국어](../ko/README.md) · [日本語](../ja/README.md) · [Русский](../ru/README.md) · [Español](../es/README.md) · [Français](../fr/README.md) · [Deutsch](../de/README.md) · [Português](../pt/README.md) · [Italiano](../it/README.md) · [全部 149 种语言 →](../LANGUAGES.md)
 
-# PreciseTimer
+# Прецизен тајмер
 
-Еднофилт, портабилен, без зависности милисекунден таймер за Windows. Извршува се во 11 KB exe и се започнува со двојно кликнување, а само за извршувањето на вградениот.NET Framework 4.x.
+Едно-файл, пренослив, нула зависност милисекунден стоп часовник за Windows.
 
 ## Карактеристики
 
-- Извршува се милисекундни показатели (HH:MM:SS.mmm) преку Stopwatch / QueryPerformanceCounter, обновува се секој 8 милисекунди
-- Започнување / паузирање / продолжување без загуба на накопираното време
-- Записување на лапови со појавување на сепарираниот временски период и целото време, новиот лап на врх
-- Поново наредување во паузата; автоматски се снимува во timer-data.json при дейност и при излез
+- Милисекунден дисплеј (HH: MM: SS.mmm) снабден со стоп часовник / QueryPerformanceCounter, обновува се на секои 8 ms
+- Почеток / пауза / продолжување без губење на акумулирано време
+- Запис на кругот покажува и поделено време и вкупно време, најново коло на врвот
+- Ресетира додека е паузирано; автоматски зачувува на timer-data.json на акции и излез
 
 ## Брзо започнете
 
-Скарни `PreciseTimer.exe` од [Релизите](https://github.com/ZTOLH/precise-timer/releases) и двојно кликни го.
-Изгради од изворни код преку вграденото C# компилатор на Windows (без потреба за SDK):
+Преземете го `PreciseTimer.exe` од [Releases] (((https://github.com/ZTOLH/precise-timer/releases) и двократно кликнете на него.
+Изградете од изворот со користење на вградениот Windows C # компилатор (не е потребен SDK):
 ```powershell
 git clone https://github.com/ZTOLH/precise-timer.git
 cd precise-timer
 powershell -ExecutionPolicy Bypass -File .\build.ps1
 ```
-Изврши проверки на поведението: `powershell -ExecutionPolicy Bypass -File.\validate.ps1` (из печати `ALL_CHECKS_PASSED`).
+Поставување на проверки на однесувањето: `powershell -ExecutionPolicy Bypass -File.\validate.ps1` (издава `ALL_CHECKS_PASSED`).
 
 ## Потреби
 
-Windows 10 / 11 (32/64 бита) со.NET Framework 4.x (вклучено од Windows 10 1803).
+Windows 10 / 11 (32/64-битни) со.NET Framework 4.x (вклучен од Windows 10 1803).
 
 ## Ноти
 
-- Податоците за лапови се снимуваат во `timer-data.json` до извршувањето на exe; избегнувајте читални фолдери како `C:\Program Files`.
-- Часот не работи кога прозорецот е затворен; отворање повторно врати последното прошло време во состојба на пауза.
+- Податоците за лап се складираат во `timer-data.json` покрај exe; избегнувајте папки само за читање како што е `C:\Program Files`.
+- Часовникот не работи додека прозорецот е затворен; повторно отворање го враќа последното поминато време во пауза.
 
 ## Лицензии и кредити
 
-[MIT](../../../LICENSE) © ZTOLH
+[MIT]{\ LICENSE} © ЗТОЛХ
 
 ---
 

@@ -2,25 +2,25 @@
 
 # Nguva Yakarurama
 
-Imwe-faira, inotakurika, zero-kuvimbika millisecond stopwatch yeWindows. Iyo 11 KB exe inomhanya nekudzvanya kaviri uye inongoda yakavakirwa-mukati.NET Framework 4.x.
+A-faira rimwe, inotakurika, zero-kuvimba millisecond stopwatch nokuda Windows. The 11 KB exe anomhanya pamusoro kaviri-tinya uye chete inoda pakuvara.NET Framework 4.x.
 
 ## Zvinhu
 
 - Millisecond kuratidza (HH: MM: SS.mmm) powered by Stopwatch / QueryPerformanceCounter, refreshed ose 8 ms
-- Kutanga / kumbomira / kutangazve pasina kurasikirwa nenguva yakaunganidzwa
+- Kutanga / Kumisa / Kuenderera pasina kurasikirwa nenguva yakaunganidzwa
 - Kurekodha kweraundi kunoratidza nguva yakakamurwa uye nguva yakazara, raundi richangobva kuitwa riri pamusoro
-- Reset paakamira; auto-anoponesa kuti timer-data.json pamusoro zviito uye mugumo
+- Reset apo paused; auto-anoponesa kuti timer-data.json pamusoro zviito uye mugumo
 
 ## Kutanga Nokukurumidza
 
-Dhawunirodha `PreciseTimer.exe` kubva pa [Releases] ((https://github.com/ZTOLH/precise-timer/releases) wobva wadzvanya kaviri.
-Kuvaka kubva kunobva uchishandisa yakavakirwa-muWindows C # compiler (hapana SDK inodiwa):
+Dhawunirodha `PreciseTimer.exe` kubva [Releases](https://github.com/ZTOLH/precise-timer/releases) uye tinya kaviri.
+Gadzira kubva kunobva uchishandisa yakavakirwa-muWindows C # compiler (hapana SDK inodiwa):
 ```powershell
 git clone https://github.com/ZTOLH/precise-timer.git
 cd precise-timer
 powershell -ExecutionPolicy Bypass -File .\build.ps1
 ```
-Mhanya maitiro ekuongorora: `powershell -ExecutionPolicy Bypass -File.\validate.ps1` (anodhinda `ALL_CHECKS_PASSED`).
+Mhanya maitiro ekuongorora: `powershell -ExecutionPolicy Bypass -File.\validate.ps1` (inodhinda `ALL_CHECKS_PASSED`).
 
 ## Zvinodikanwa
 
@@ -33,7 +33,7 @@ Windows 10 / 11 (32/64-bit) ine.NET Framework 4.x (inosanganisirwa kubva paWindo
 
 ## Zviremera & Credits
 
-[MIT] ((LICENSE) © ZTOLH
+[MIT]{LICENSE} © ZTOLH
 
 ---
 
