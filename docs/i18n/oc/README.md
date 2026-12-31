@@ -2,38 +2,38 @@
 
 # Precizator
 
-Un cronometratge de milisegonda, portable e sens dependéncia per Windows.
+Un fichièr unic, portable, cronometratge de milisegonda sens dependéncia per Windows.
 
 ## Caracteristicas
 
 - Display de milisegonda (HH:MM:SS.mmm) alimentat per Stopwatch / QueryPerformanceCounter, actualizat cada 8 ms
-- Començar / Pausar / Recaptar sens pèrda de temps acumulat
-- Registrament del torn mostrant lo temps total e lo temps divisat, lo darrièr torn en naut
+- Començar / Pausar / Continuar sens pèrda de temps acumulat
+- Enregistrament del torn mostrant lo temps total e lo temps divisat, lo darrièr torn en naut
 - Reset pendent una pausa; salva automaticament a timer-data.json sus las accions e sortida
 
 ## Començament rapid
 
-Descargar `PreciseTimer.exe` de [Releases] (((https://github.com/ZTOLH/precise-timer/releases) e clicatz dos còps.
-Construire a partir de la font utilizant lo compilador C# de Windows (sens SDK necessari):
+Descargar `PreciseTimer.exe` de [Releases](https://github.com/ZTOLH/precise-timer/releases) e clicatz dos còps dessus.
+Crear a partir de la font utilizant lo compilador C# de Windows (sens SDK necessari):
 ```powershell
 git clone https://github.com/ZTOLH/precise-timer.git
 cd precise-timer
 powershell -ExecutionPolicy Bypass -File .\build.ps1
 ```
-Realizèt de verificacions comportamentalas: `powershell -ExecutionPolicy Bypass -File.\validate.ps1` (estampèt `ALL_CHECKS_PASSED`).
+Executar de verificacions comportamentalas: `powershell -ExecutionPolicy Bypass -File.\validate.ps1` (estampa `ALL_CHECKS_PASSED`).
 
 ## Requèstas
 
-Windows 10 / 11 (32/64 bits) amb.NET Framework 4.x (inclusit dempuèi Windows 10 1803).
+Windows 10 / 11 (32/64-bit) amb.NET Framework 4.x (inclusit dempuèi Windows 10 1803).
 
 ## Notas
 
-- Las donadas de la rota son estadas gardadas dins `timer-data.json` a costat de l'exe; evitan los cartièrs de sola lectura coma `C:\Program Files`.
-- Lo relòtge fonciona pas quand la fenèstra es tancada; la reobertura torna l'ora passada en pausa.
+- Las donadas de virada son emmagazinadas dins `timer-data.json` a costat de l'exe; evitatz los dossièrs de sola lectura coma `C:\Program Files`.
+- Lo relòtge fonciona pas pendent que la fenèstra es tancada; reobrir torna l'ora passada en pausa.
 
 ## Licéncia e credits
 
-[MIT]{\ LICENSE} © ZTOLH
+[MIT] (LICENSE) © ZTOLH
 
 ---
 

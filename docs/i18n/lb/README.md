@@ -1,39 +1,39 @@
 [简体中文](../../../README.md) · [English](../en/README.md) · [한국어](../ko/README.md) · [日本語](../ja/README.md) · [Русский](../ru/README.md) · [Español](../es/README.md) · [Français](../fr/README.md) · [Deutsch](../de/README.md) · [Português](../pt/README.md) · [Italiano](../it/README.md) · [全部 149 种语言 →](../LANGUAGES.md)
 
-# PräzisTimer
+# PreciseTimer
 
-Eng eenzeg-Datei, portabel, null-ofhängeg Millisekonnen Stopwatch fir Windows. D'11 KB exe leeft op zweemol Klick a brauch nëmmen de gebaute.NET Framework 4.x.
+E einfach-Datei, portabel, zero-Ahängegkeet Millisekunden-Stoppuhr fir Windows. D'11 KB Exe läscht d'Wëssen a d'Klasse, an d'built-in.NET Framework 4.x ass benotzt.
 
 ## Features
 
-- Millisekunden-Display (HH:MM:SS.mmm) mat Stopwatch / QueryPerformanceCounter, erneiert all 8 ms
-- Start / Pause / Resume ouni Verloscht vun der accumuléierter Zäit
-- Ëmlafopname weist souwuel d'Split-Zäit wéi och d'Gesamtzäit, déi lescht Ronn uewen
-- Reset während Pauséiert; automatesch op timer-data.json op Aktiounen an Ausgang
+- Millisekunden-Dei (HH:MM:SS.mmm) baséiert op Stopwatch / QueryPerformanceCounter, aktualiséiert je 8 ms
+- Start / Pause / Wiederaufnahme, keng Verluss vun der akkumuléiert Zeit
+- Lap-Aufnahme, d'Zäit vun der Split- u. d'Gesamtzeit, neiteste Lap an der Ochse
+- Reset wärend Pause; automatisch gespäert an timer-data.json bei Aktionen an Austritt
 
 ## Schnell Start
 
-Download `PreciseTimer.exe` vun [Releases](https://github.com/ZTOLH/precise-timer/releases) an duebel klickt et.
-Bauen aus der Quell mat dem agebaute Windows C # Compiler (keen SDK erfuerderlech):
+Luedd `PreciseTimer.exe` vun [Releases](https://github.com/ZTOLH/precise-timer/releases) an d'Wëssen d'Exe.
+Baue vun der Quelle mat der built-in Windows C# Compiler (keen SDK benotzt):
 ```powershell
 git clone https://github.com/ZTOLH/precise-timer.git
 cd precise-timer
 powershell -ExecutionPolicy Bypass -File .\build.ps1
 ```
-Lafen Verhalenskontrollen: `powershell -ExecutionPolicy Bypass -File.\validate.ps1` (d'Dréckt `ALL_CHECKS_PASSED`).
+Auffäerung vun Verhalten: `powershell -ExecutionPolicy Bypass -File.\validate.ps1` (druckt `ALL_CHECKS_PASSED`).
 
 ## D'Erfuerderunge
 
-Windows 10 / 11 (32/64-Bit) mat.NET Framework 4.x (inkludéiert zënter Windows 10 1803).
+Windows 10 / 11 (32/64-bit) mat.NET Framework 4.x (inbäi seit Windows 10 1803).
 
 ## Notzen
 
-- Lap Daten ginn an `timer-data.json` nieft dem exe gespäichert; vermeide just-liesen-Ordner wéi `C:\Program Files`.
-- D'Auer leeft net wann d'Fënster zou ass; nei opmaachen restauréiert déi lescht vergaang Zäit am Paus Zoustand.
+- Lap-Datén sinn an `timer-data.json` gespäert, d'Exe; vermeide read-only Verzeichnisse wéi `C:\Program Files`.
+- D'Uhr läscht wärend der Fenster geschlossen; Wiederaufnahme réischt d'letze verstrichen Zeit an pausiertem Zustand.
 
 ## Lizenz & Kreditt
 
-[MIT] ((LICENSE) © ZTOLH
+[MIT](../../../LICENSE) © ZTOLH
 
 ---
 

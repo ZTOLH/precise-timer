@@ -1,39 +1,39 @@
 [简体中文](../../../README.md) · [English](../en/README.md) · [한국어](../ko/README.md) · [日本語](../ja/README.md) · [Русский](../ru/README.md) · [Español](../es/README.md) · [Français](../fr/README.md) · [Deutsch](../de/README.md) · [Português](../pt/README.md) · [Italiano](../it/README.md) · [全部 149 种语言 →](../LANGUAGES.md)
 
-# Gauna Dina
+# iTuvatuva ni Gauna
 
-E dua na file, portable, zero-dependence millisecond stopwatch me baleta na Windows. Na 11 KB exe e cicivaki ena double-click ka gadreva ga na tudei ni.NET Framework 4.x.
+E dua ga na faile, veikauyaki, zero-dependence millisecond stopwatch me baleta na katubaleka. Na 11 KB exe e cici ena ikarua ni kiliki ka gadreva walega na built-in.NET Framework 4.x.
 
 ## iTuvatuva
 
-- Na iyaloyalo ni millisecond (HH:MM:SS.mmm) e vakayagataki ena Stopwatch / QueryPerformanceCounter, e vakavoui tiko ga ena 8 ms
-- Tekivu / Vakadua / Tekivu ena sega ni yali na gauna
-- Na i volatukutuku ni veimacawa e vakaraitaka na gauna era wasea kina kei na gauna taucoko, na veimacawa vou duadua ena ulu
-- Vakalesui ni sa tu vakadua; maroroi vakaveitalia ena timer-data.json ena cakacaka kei na biubiu
+- Vakatakilakilataki ni millisecond (HH: MM: SS.mmm) powered by Stopwatch / QueryPerformanceCounter, vakavoui ena 8 ms
+- Tekivu / tu vakadua / tomani tale ena sega ni yali na gauna
+- Na katokatoni ni ilakolako e vakaraitaka ruarua na gauna ni wasewase kei na gauna taucoko, na ilakolako vou duadua ena dela
+- Vakalesui mai ena gauna ni tu vakadua; auto-save to timer-data.json on actions and exit
 
 ## Tekivu totolo
 
-Me download na `PreciseTimer.exe` mai [Releases](https://github.com/ZTOLH/precise-timer/releases) qai kiliki e rua.
-Tara mai na ivurevure ena kena vakayagataki na kompilai ni C# ni Windows (sega ni gadrevi e dua na SDK):
+Lavetaka na `PreciseTimer.exe` mai na [Releases] ((https://github.com/ZTOLH/precise-timer/releases) ka tabaka vakarua.
+Build from source using the built-in Windows C# compiler (sega ni gadrevi na SDK):
 ```powershell
 git clone https://github.com/ZTOLH/precise-timer.git
 cd precise-timer
 powershell -ExecutionPolicy Bypass -File .\build.ps1
 ```
-Vakaraitaka na ivakarau ni bula: `powershell -ExecutionPolicy Bypass -File.\validate.ps1` (Tikina e tabaki kina na `ALL_CHECKS_PASSED`).
+Cakava na vakadidike ni itovo: `powershell -ExecutionPolicy Bypass -File.\validate.ps1` (printing `ALL_CHECKS_PASSED`).
 
 ## Na ka e gadrevi
 
-Windows 10 / 11 (32/64-bit) kei na.NET Framework 4.x (ka okati mai na Windows 10 1803).
+Windows 10 / 11 (32/64-bit) vata kei na.NET Framework 4.x (sa okati ena gauna ni Windows 10 1803).
 
 ## iVakamacala
 
-- Na itukutuku ni lap e maroroi ena `timer-data.json` ena yasa ni exe; kua ni wilika ga na folders me vaka na `C:\Program Files`.
-- E sega ni cici na wati ena gauna e sogo kina na katubaleka; ni dolava tale, sa vakalesui mai na kena gauna e dau tu vakadua.
+- Na itukutuku ni lap e maroroi tu ena `timer-data.json` volekata na exe; levea na wiliwili walega-folders me vaka na `C:\Program Files`.
+- Ena sega ni cakacaka na kaloko ena gauna e sogo tu kina na katubaleka; na kena dolavi tale ena vakalesuya mai na iotioti ni gauna sa oti.
 
 ## Laivani & iTaukei
 
-[MIT](../../../LICENSE) © ZTOLH
+[MIT] ((LICENSE) © ZTOLH
 
 ---
 
