@@ -2,19 +2,19 @@
 
 # Chiqapa pacha
 
-Mä sapa archivo, portátil, cronómetro de milisegundos para Windows. 11 KB exe ukax mä doble click ukampikiw sarnaqi ukatx.NET Framework 4.x ukakiw munasi.
+Mä sapa archivor, portable, cero dependencia millisegundo cronómetro Windows ukataki. 11 KB exe ukax mä doble clic ukampikiw sarnaqi ukatx.NET Framework 4.x ukakiw wakisispa.
 
 ## Características
 
-- Millisegundo uñachayiri (HH:MM:SS.mmm) Stopwatch / QueryPerformanceCounter ukamp ch'amanchata, sapa 8 ms ukhaw machaqaraki
-- Qalltaña / T'aqaña / Jisk'achaña
-- Qilqix jaljtat pacha ukhamarak taqpach pachaw uñacht'ayata, qhipa kuti qillqt'atäki ukamp chika
-- Jisk'a wakichata wakichäwi:
+- Millisegundo uñachayiri (HH:MM:SS.mmm) ukampi ch'amanchata Stopwatch / QueryPerformanceCounter, sapa 8 ms machaqaru tukuyañataki
+- Qalltaña / Jist'aqaña / Mayampi luraña jan kuna pacha chhaqtañani
+- Lap grabación uka taypi pacha, ukhamarak tiempo total, lap qhipaxa nayraru
+- Pausa uksanx mayamp sayt ' ayma; pachamama-datas.json ukar imaña, lurawinaka ukat mistuñataki
 
 ## Inicio Rápido
 
-`PreciseTimer.exe` [Releases] ((https://github.com/ZTOLH/precise-timer/releases) uksat apaqasma, ukatx pä kutiw ch'iqintayasma.
-Qhipata wakichma Windows C# wakichäwimpi (janiw SDK wakiskanti):
+`PreciseTimer.exe` uksat apaqasma [Releases](https://github.com/ZTOLH/precise-timer/releases) ukatx pä kutiw ch'iqintayasma.
+Jani SDK wakichata Windows C# wakichäwimpi (jan kuna SDK wakichäwi wakisiri)
 ```powershell
 git clone https://github.com/ZTOLH/precise-timer.git
 cd precise-timer
@@ -28,8 +28,8 @@ Windows 10 / 11 (32/64-bit).NET Framework 4.x ukamp (Windows 10 1803 ukhatpach m
 
 ## Nota
 
-- Lap datax `timer-data.json` ukan imatawa, exe jak'ana; jan `C:\Program Files` ukjamak liyt'añatakik carpetanak utjpati.
-- Uka ventanax jist'antatäski ukjax janiw pachar puriykiti; wasitat jist'arasinxa, qhipa pachan pausa satäkis uka pachaw kutt'anxi.
+- Lap datax `timer-data.json` ukan imatawa, exe jak'ana; jan `C:\Program Files` ukjamak ullañatakik folderanak utjpati.
+- Uka ventana jist'antatäki ukjax janiw pacharux puriniti; wasitat jist'arasinx qhipa pachan pausa satak ukankxi.
 
 ## Licencia & Créditos
 

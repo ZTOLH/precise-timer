@@ -2,38 +2,38 @@
 
 # Jëfandikukat PreciseTimer
 
-Jëfandikukat bu am solo, portable, ak miliseconde bu amul ay dependance ci Windows. 11 KB exe bi di dox ci double-click te soxla rekk.NET Framework 4.x bu ñu tabax ci moom.
+Ab benn-fayil, bu ñu mën a yóbbu, ak milisecënd bu amul ay dependans ci Windows. 11 KB exe bi di dox ci ñaari klik te soxla rekk.NET Framework 4.x bu ñu tabax ci biir.
 
 ## Xët yi ci wàll gi
 
 - Wàllug miliseeku (HH:MM:SS.mmm) mu ngi ànd ak Stopwatch / QueryPerformanceCounter, di ko reewi ci 8ms
-- Jëfandikukat:
-- Jëfandikukat bu njëkk bi dafay wone jamonoy wàll ak jamonoy matukaay, ëllëg ci kaw
-- Jëfandikoowaat bu ñu ko tënk; di sàmm ci timer-data.json ci jëf ak génn
+- Tànn / tënk / tàmbli ak amul ñàkk ci jamono ji ñu denc
+- Jëfandikukat bu njëkk bi wone na jamonoy wàll ak jamonoy tukki, lëgg-lëgg bi ci kaw
+- Jëfandikoowaat bu ñu ko tënk; di sàmm ci timer-data.json bi jëf yi di génn
 
 ## Jëfandikukat bu mucc
 
-Download `PreciseTimer.exe` from [Releases](https://github.com/ZTOLH/precise-timer/releases) te nga boole ko ci ñaari klik.
-Jëfandikoo ko ci ndoxe bi, di jëfandikoo bindkat bu Windows C# (buñu soxla benn SDK):
+Download `PreciseTimer.exe` ci [Releases] ((https://github.com/ZTOLH/precise-timer/releases) te nga dawal ko ñaari yoon.
+Jëfandikoo ci ndoxe bi jëfandikoo na Windows C# (du soxlaatu SDK):
 ```powershell
 git clone https://github.com/ZTOLH/precise-timer.git
 cd precise-timer
 powershell -ExecutionPolicy Bypass -File .\build.ps1
 ```
-Jëfandikoo ay seetukaay yu jëm ci jëflante: `powershell -ExecutionPolicy Bypass -File.\validate.ps1` (jërëjëf `ALL_CHECKS_PASSED`).
+Jëfandikoo ay seetukaay ci jëfu: `powershell -ExecutionPolicy Bypass -File.\validate.ps1` (di bind `ALL_CHECKS_PASSED`).
 
 ## Yëfandikukat yi
 
-Windows 10 / 11 (32/64-bit) ak.NET Framework 4.x (jeem na ci Windows 10 1803).
+Windows 10 / 11 (32/64-bit) ak.NET Framework 4.x (mooy bokk ci Windows 10 1803).
 
 ## Xët yi ci wàll gi
 
-- Jëfandikoo nañu data yi ci `timer-data.json` bi jege exe bi; moytuleen ay folder yu ñu jàng rekk niki `C:\Program Files`.
-- Jamono ji du dox bu fenet bi tëj; ubbiwaat dafay delloo jamono ji mujj a wéy.
+- Xët yi ci wàll wi ñu ngi denc ci `timer-data.json`, ci wetu exe bi; moytuleen ay xët yu ñuy jàng rekk, niki `C:\Program Files`.
+- Jamono ji du dox bi nga tëj fenn bi; bu ñu ko ubbeewaat dina delloo jamono ju mujj a wéy ci wàllug paasa.
 
 ## Lisans ak cox-cox
 
-[MIT](../../../LICENSE) © ZTOLH
+[MIT]{\ LICENSE} © ZTOLH
 
 ---
 

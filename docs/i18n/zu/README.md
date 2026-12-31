@@ -1,39 +1,39 @@
 [简体中文](../../../README.md) · [English](../en/README.md) · [한국어](../ko/README.md) · [日本語](../ja/README.md) · [Русский](../ru/README.md) · [Español](../es/README.md) · [Français](../fr/README.md) · [Deutsch](../de/README.md) · [Português](../pt/README.md) · [Italiano](../it/README.md) · [全部 149 种语言 →](../LANGUAGES.md)
 
-# PreciseTimer
+# Isikhathi Esinembile
 
-Ukwenza kweni umthi, umthi, umthi kweni mokili ya millisecond kwa Windows. Ukuze amalisa kweni kweni kweni kweni kweni kweni kweni kweni kweni kweni kweni kweni kweni kweni kweni kweni kweni kweni kweni kweni kweni kweni kweni kweni kweni kweni kweni kweni kweni kweni kweni kweni kweni kweni kweni kweni kweni kweni kweni kweni kweni kweni kweni kweni kweni kweni kweni kweni kweni kweni kweni kweni kweni kweni kweni kweni kweni kweni kweni kweni kweni kweni kweni kweni kweni kweni kweni kweni kweni kweni kweni kweni kweni kweni kweni kweni kweni kweni kweni kweni kweni kweni kweni kweni kweni kweni kweni kweni kweni kweni kweni kweni kweni kweni kweni kweni kweni kweni kweni kweni kweni kweni kweni kweni kweni kweni kweni kweni kweni kweni kweni kweni kweni kweni kweni kweni kweni kweni kweni kweni kweni kweni kweni kweni kweni kweni kweni kweni kweni kweni kweni kweni kweni kweni kweni kweni kweni kweni kweni kweni kweni kweni kweni kweni kweni kweni kweni kweni kweni kweni kweni kweni kweni kweni kweni kweni kweni kweni kweni kweni kweni kweni kweni kweni kweni kweni kweni kweni kweni kweni kweni kweni kweni kweni kweni kweni kweni kweni kweni kweni kweni kweni kweni kweni kweni kweni kweni kweni kweni kweni kweni kweni kweni kweni kweni kweni kweni kweni kweni kweni kweni kweni kweni kweni kweni kweni kweni kweni kweni kweni kweni kweni kweni kweni kweni kweni kweni kweni kweni kweni kweni kweni kweni kweni kweni kweni kweni kweni kweni kweni kweni kweni kweni kweni kweni kweni kweni kweni kweni kweni kweni kweni kweni kweni kweni kweni kweni kweni kweni kweni kweni kweni kweni kweni kweni kweni kweni kweni kweni kweni kweni kweni kweni kweni kweni kweni kweni kweni kweni kweni kweni kweni kweni kweni kweni kweni kweni kweni kweni kweni kweni kweni kweni kweni kweni kweni kweni kweni kweni kweni kweni kweni kweni kweni kweni kweni kweni kweni kweni kweni kweni kweni kweni kweni kweni kweni kweni kweni kweni kweni kweni kweni kweni kweni kweni kweni kweni kweni kweni kweni kweni kweni kweni kweni kweni kweni kweni kweni kweni kweni kweni kweni kweni kweni kweni kweni kweni kweni kweni kweni kweni kweni kweni kweni kweni kweni kweni kweni kweni kweni kweni kweni kweni kweni kweni kweni kweni kweni kweni kweni kweni kweni kweni kweni kweni kweni kweni kweni kweni kweni kweni kweni kweni kweni kweni kweni kweni kweni kweni kweni kweni kweni kweni kweni kweni k
+I-exe ye-11 KB isebenza ngokuchofoza kabili futhi idinga kuphela i-.NET Framework 4.x eyakhelwe ngaphakathi.
 
 ## Izici
 
-- Ukwenza wokuphela (HH:MM:SS.mmm) ukwenza kweni Stopwatch / QueryPerformanceCounter, umsebenzi kweni 8 ms
-- Ukuthi wana kweni / Ukuthi wana kweni / Ukuthi wana kweni kweni kwa ngumza kwenza kwa moko kwenza kwenza
-- Iwakho ya lap olu-ukwazi wokuphela kakhulu kwenzi kakhulu, kakhulu kwenzi kakhulu kwenzi kakhulu
-- Ukuthi wokuphela; wokuphela kwenze kwenze kwenze kwenze kwenze kwenze kwenze kwenze kwenze kwenze kwenze kwenze kwenze kwenze kwenze kwenze kwenze kwenze kwenze kwenze kwenze kwenze kwenze kwenze kwenze kwenze kwenze kwenze kwenze kwenze kwenze kwenze kwenze kwenze kwenze kwenze kwenze kwenze kwenze kwenze kwenze kwenze kwenze kwenze kwenze kwenze kwenze kwenze kwenze kwenze kwenze kwenze kwenze kwenze kwenze kwenze kwenze kwenze kwenze kwenze kwenze kwenze kwenze kwenze kwenze kwenze kwenze kwenze kwenze kwenze kwenze kwenze kwenze kwenze kwenze kwenze kwenze kwenze kwenze kwenze kwenze kwenze kwenze kwenze kwenze kwenze kwenze kwenze kwenze kwenze kwenze kwenze kwenze kwenze kwenze kwenze kwenze kwenze kwenze kwenze kwenze kwenze kwenze kwenze kwenze kwenze kwenze kwenze kwenze kwenze kwenze kwenze kwenze kwenze kwenze kwenze kwenze kwenze kwenze kwenze kwenze kwenze kwenze kwenze kwenze kwenze kwenze kwenze kwenze kwenze kwenze kwenze kwenze kwenze kwenze kwenze kwenze kwenze kwenze kwenze kwenze kwenze kwenze kwenze kwenze kwenze kwenze kwenze kwenze kwenze kwenze kwenze kwenze kwenze kwenze kwenze kwenze kwenze kwenze kwenze kwenze kwenze kwenze kwenze kwenze k
+- Isibonisi se-millisecond (HH:MM:SS.mmm) esisebenza nge-Stopwatch / QueryPerformanceCounter, esivuselelwa njalo ngemizuzwana engu-8
+- Qala / Misa okwesikhashana / Qhubeka ngaphandle kokulahlekelwa isikhathi esiqoqiwe
+- Ukuqoshwa kwe-lap okubonisa isikhathi sokuhlukaniswa nesikhathi esiphelele, i-lap yakamuva phezulu
+- Setha kabusha ngenkathi umisiwe; igcina ngokuzenzakalelayo ku-timer-data.json ngezenzo kanye nokuphuma
 
 ## Qala Ngokushesha
 
-Isipha `PreciseTimer.exe` abantu [Releases](https://github.com/ZTOLH/precise-timer/releases) kwesikhathi kwenzi.
-Ukuthi kweni kuthi kweni Windows C# compiler (kunyaka kweni SDK):
+Landa i-`PreciseTimer.exe` kusuka ku- [Releases] ((https://github.com/ZTOLH/precise-timer/releases) bese uchofoza kabili.
+Yakha kusuka emthonjeni usebenzisa i-Windows C # compiler eyakhelwe ngaphakathi (akukho SDK edingekayo):
 ```powershell
 git clone https://github.com/ZTOLH/precise-timer.git
 cd precise-timer
 powershell -ExecutionPolicy Bypass -File .\build.ps1
 ```
-Ukokwenda kweni zokuphela: `powershell -ExecutionPolicy Bypass -File.\validate.ps1` (abazwana `ALL_CHECKS_PASSED`)
+Yenza ukuhlola ukuziphatha: `powershell -ExecutionPolicy Bypass -File.\validate.ps1` (iphrinta i-`ALL_CHECKS_PASSED`).
 
 ## Izidingo
 
-Windows 10 / 11 (32/64-bit) ngemba.NET Framework 4.x (ingalisa kweni Windows 10 1803)
+I-Windows 10 / 11 (32/64-bit) ene.NET Framework 4.x (efakiwe kusukela ku-Windows 10 1803).
 
 ## Amanothi
 
-- Ukwenza kwa lap data kwenza `timer-data.json` amandla kwenza exe; amaliza kwenza amandla yango kwenza `C:\Program Files`.
-- Ukwenza kakhulu kwenza kakhulu; kwenza kakhulu kwenza kakhulu kwenza kakhulu kwenza kakhulu kwenza kakhulu kwenza kakhulu kwenza kakhulu kwenza kakhulu kwenza kakhulu kwenza kakhulu kwenza kakhulu kwenza kakhulu kwenza kakhulu kwenza kakhulu kwenza kakhulu kwenza kakhulu kwenza kakhulu kwenza kakhulu kwenza kakhulu kwenza kakhulu kwenza kakhulu kwenza kakhulu kwenza kakhulu kwenza kakhulu kwenza kakhulu kwenza kakhulu kwenza kakhulu kwenza kakhulu kwenza kakhulu kwenza kakhulu kwenza kakhulu kwenza kakhulu kwenza kakhulu kwenza kakhulu kwenza kakhulu kwenza kakhulu kwenza kakhulu kwenza kakhulu kwenza kakhulu kwenza kakhulu kwenza kakhulu kwenza kakhulu kwenza kakhulu kwenza kakhulu kwenza kakhulu kwenza kakhulu kwenza kakhulu kwenza kakhulu kwenza kakhulu kwenza kakhulu kwenza kakhulu kwenza kakhulu kwenza kakhulu kwenza kakhulu kwenza kakhulu kwenza kakhulu kwenza kakhulu kwenza kakhulu kwenza kakhulu kwenza kakhulu kwenza kakhulu kwenza kakhulu kwenza kakhulu kwenza kakhulu kwenza kakhulu kwenza kakhulu kwenza kakhulu kwenza kakhulu kwenza kakhulu kwenza kakhulu kwenza kakhulu kwenza kakhulu kwenza kakhulu kwenza kakhulu kwenza kakhulu kwenza kakhulu kwenza kakhulu kwenza kakhulu kwenza kakhulu kwenza kakhulu kwenza kakhulu kwenza kakhulu kwenza kakh
+- Idatha ye-lap igcinwa ku-`timer-data.json` eduze kwe-exe; gwema amafolda okufundwa kuphela njenge-`C:\Program Files`.
+- Iwashi alisebenzi uma iwindi livaliwe; ukulivula kabusha kubuyisela isikhathi esedlule esimweni sokumiswa.
 
 ## Amalayisense Nezikweletu
 
-[MIT](../../../LICENSE) © ZTOLH
+[MIT] ((LICENSE) © ZTOLH
 
 ---
 

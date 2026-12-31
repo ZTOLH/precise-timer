@@ -1,35 +1,35 @@
 [简体中文](../../../README.md) · [English](../en/README.md) · [한국어](../ko/README.md) · [日本語](../ja/README.md) · [Русский](../ru/README.md) · [Español](../es/README.md) · [Français](../fr/README.md) · [Deutsch](../de/README.md) · [Português](../pt/README.md) · [Italiano](../it/README.md) · [全部 149 种语言 →](../LANGUAGES.md)
 
-# PreciseTimer
+# PreċiżaTimer
 
-Millisecond stopwatch portabil, singel-fil, jeweż, li jkunu l-ħajt tal-karatteristika f’Windows. Il-karatteristika 11 KB jirrun fuq dawk il-klik u jgħidu l-.NET Framework 4.x kif jgħidu.
+Stopwatch ta' millisekondi b'fajl wieħed, portabbli u mingħajr dipendenza fuq xejn għal Windows. L-exe ta' 11 KB jaħdem bi klikk doppju u jeħtieġ biss.NET Framework 4.x mibni fih.
 
 ## Karatteristiċi
 
-- Is-siġġa tal-millisekondi (HH:MM:SS.mmm) basejtra fuq Stopwatch / QueryPerformanceCounter, jirrun ġewwa 8 ms
-- Iż-żewġ li jkunu l-ħajt tal-karatteristika f’Windows. Il-karatteristika 11 KB jirrun fuq dawk il-klik u jgħidu l-.NET Framework 4.x kif jgħidu.
-- Iż-żewġ li jkunu l-ħajt tal-karatteristika f’Windows. Il-karatteristika 11 KB jirrun fuq dawk il-klik u jgħidu l-.NET Framework 4.x kif jgħidu.
-- Iż-żewġ li jkunu l-ħajt tal-karatteristika f’Windows. Il-karatteristika 11 KB jirrun fuq dawk il-klik u jgħidu l-.NET Framework 4.x kif jgħidu.
+- Wiri ta' millisekondi (HH:MM:SS.mmm) imħaddem minn Stopwatch / QueryPerformanceCounter, aġġornat kull 8 ms
+- Ibda / iwaqqaf / jerġa ' jibda mingħajr telf ta ' ħin akkumulat
+- Ir-rekordjar tar-ristorant li juri kemm il-ħin maqsum kif ukoll il-ħin totali, l-aktar dawra reċenti fuq nett
+- Reset waqt li tkun paused; awtomatikament jiffranka għal timer-data.json fuq azzjonijiet u ħruġ
 
 ## Bidu malajr
 
-Jkunu `PreciseTimer.exe` minn [Releases](https://github.com/ZTOLH/precise-timer/releases) u jkunu il-klik fuq ikkun.
-Iż-żewġ li jkunu l-ħajt tal-karatteristika f’Windows. Il-karatteristika 11 KB jirrun fuq dawk il-klik u jgħidu l-.NET Framework 4.x kif jgħidu.
+Niżżel `PreciseTimer.exe` minn [Releases](https://github.com/ZTOLH/precise-timer/releases) u ikklikkjaha darbtejn.
+Ibni mis-sors billi tuża l-kompilatur Windows C# inkorporat (mhux meħtieġ SDK):
 ```powershell
 git clone https://github.com/ZTOLH/precise-timer.git
 cd precise-timer
 powershell -ExecutionPolicy Bypass -File .\build.ps1
 ```
-Iż-żewġ li jkunu l-ħajt tal-karatteristika f’Windows. Il-karatteristika 11 KB jirrun fuq dawk il-klik u jgħidu l-.NET Framework 4.x kif jgħidu.
+Iċċekkjar tal-imġiba: `powershell -ExecutionPolicy Bypass -File.\validate.ps1` (tipprinta `ALL_CHECKS_PASSED`).
 
 ## Rekwiżiti
 
-Windows 10 / 11 (32/64-bit) bil-ħajt tal-karatteristika f’Windows. Il-karatteristika 11 KB jirrun fuq dawk il-klik u jgħidu l-.NET Framework 4.x kif jgħidu.
+Windows 10 / 11 (32/64-bit) b'.NET Framework 4.x (inkluż minn Windows 10 1803).
 
 ## Noti
 
-- Il-dati tal-lap jikbru f’`timer-data.json` b’kunzija il-karatteristika; jkunu ġewwa ħajt tal-karatteristika kif jgħidu.
-- Il-karatteristika jirrun kif jgħidu l-ħajt tal-karatteristika f’Windows. Il-karatteristika 11 KB jirrun fuq dawk il-klik u jgħidu l-.NET Framework 4.x kif jgħidu.
+- Id-dejta tal-lap hija maħżuna f'`timer-data.json` ħdejn l-exe; jevitaw folders li jinqraw biss bħal `C:\Program Files`.
+- L-arloġġ ma jiċċaqlaqx waqt li t-tieqa tkun magħluqa; meta tinfetaħ mill-ġdid, jerġa' jiġi stabbilit l-aħħar ħin li jkun għadda fi stat ta' waqfien.
 
 ## Il-liċenzja u l-krediti
 

@@ -2,25 +2,25 @@
 
 # PreciseTimer
 
-A single-file, portable, zero-dependence millisecond stopwatch for Windows. 11 KB exe la le zɔzɔm to double-click dzi eye.NET Framework 4.x koe hiãe.
+Aɖaba ɖeka, si wotea ŋu tsɔana eye mehiãa nu bubu aɖeke o. Exe 11 KB la zãa double-click eye.NET Framework 4.x koe hiã.
 
 ## Nɔnɔmeawo
 
-- Millisecond display (HH:MM:SS.mmm) si dzi Stopwatch / QueryPerformanceCounter le, eye woɖoa eŋu ɖe sia ɖe 8 ms
-- Dze egɔme / tɔ vie / gbugbɔ yi edzi le ɣeyiɣi si woƒo ƒu la me
-- Lap ƒe nuŋlɔɖi si fiaa ɣeyiɣi kple ɣeyiɣi bliboa siaa, eye lap yeyea le etame
-- Gadzraɖo le ɣeyiɣi si me wotsi tre; ɖena ɖe timer-data.json dzi ne wowɔ nane eye wodo go
+- Millisecond display (HH:MM:SS.mmm) si dzi Stopwatch / QueryPerformanceCounter le, eye woɖoa eteƒe na ame sia ame zi 8
+- Dze egɔme / tɔ vie / gbugbɔ yi edzi le ɣeyiɣi si nu wodzɔ la ƒe gbegblẽ manɔmee
+- Lap ƒe nuŋlɔɖi si fia ɣeyiɣi kple ɣeyiɣi bliboa, eye lap yeyea le etame
+- Gadzraɖo le ɣeyiɣi si me woɖoe ɖi; ɖena ɖe timer-data.json dzi ne wowɔ nu eye wodo go
 
 ## Dze egɔme kaba
 
 Download `PreciseTimer.exe` from [Releases](https://github.com/ZTOLH/precise-timer/releases) eye nàzi edzi zi eve.
-Dzra tso dzɔtsoƒe to Windows C# gɔmeɖola si le eme zazã me (mehiã SDK o):
+Dzra tso dzɔtsoƒe to Windows C# gɔmeɖola si le eme (mehiã SDK o):
 ```powershell
 git clone https://github.com/ZTOLH/precise-timer.git
 cd precise-timer
 powershell -ExecutionPolicy Bypass -File .\build.ps1
 ```
-Zɔ ɖe nuwɔnawo dzi kpɔ: `powershell -ExecutionPolicy Bypass -File.\validate.ps1` (aŋlɔ `ALL_CHECKS_PASSED`).
+Wɔ nu siwo me ame ƒe nuwɔnawo le la ŋuti numekuku: `powershell -ExecutionPolicy Bypass -File.\validate.ps1` (eŋlɔa `ALL_CHECKS_PASSED`).
 
 ## Ele be woawɔ nu
 
@@ -28,12 +28,12 @@ Windows 10 / 11 (32/64-bit) kple.NET Framework 4.x (wole eme tso Windows 10 1803
 
 ## Ŋɔŋlɔwo
 
-- Lap datawo nɔa `timer-data.json` le exe la xa; tsri read-only folders abe `C:\Program Files` ene.
-- Gaƒoɖokui la mewɔa dɔ ne woxe fesrea o; ne wogbugbɔe ʋu la, ɣeyiɣi si va yi hafi wòtɔna la gaɖoa eteƒe.
+- Woɖoa lap data ɖe `timer-data.json` le exe ƒe axa dzi; tsri read-only folderwo abe `C:\Program Files` ene.
+- Gaƒoƒo la meɖoa dɔ o ne woxe fesrea; ne wogate enu la, ɣeyiɣi si va yi hafi wòtsi anyi la gaɖo eteƒe.
 
 ## Mɔɖeɖe & Gaɖenɔnɔ
 
-[MIT](../../../LICENSE) © ZTOLH
+[MIT]{\ LICENSE} © ZTOLH
 
 ---
 
