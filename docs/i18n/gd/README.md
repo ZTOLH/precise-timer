@@ -2,34 +2,34 @@
 
 # PreciseTimer
 
-Tha e na fhaidhle aon-fhil, giùlain, millisecond stopwatch le neo-eisimeileachd airson Windows. Tha an 11 KB exe a 'ruith air dùbailte cliog agus chan fheum e ach an.NET Framework 4.x a tha sa thogail.
+Mìr an t-sùil, àrd-àird, gu bheil a’ chlàr dòcha, a’ fàiltean nan mìr deach do Windows. Tèar na 11 KB exe a’ fàiltean i dhuine agus a’ fàiltean.NET Framework 4.x a’ chleas.
 
 ## Feartan
 
-- Taisbeanadh millisecond (HH:MM:SS.mmm) air a stiùireadh le Stopwatch / QueryPerformanceCounter, ath-nuadhachadh gach 8 ms
-- Tòisich / Beachdachadh / Ath-thòiseachadh gun call ùine air a chruinneachadh
-- Clà-sgrìobhadh cuairt a 'sealltainn an dà chuid ùine roinnte agus ùine iomlan, turas as ùire air mullach
-- Ath-shuidheachadh fhad 's a tha e air stad; A-tòiseachadh a shàbhaladh gu timer-data.json air gnìomhan agus astar
+- Mìr nan mìr (HH:MM:SS.mmm) a’ chlùs a’ bheil a’ Stopwatch / QueryPerformanceCounter, a’ fàiltean i 8 ms
+- Cuir in iomtach, dèan annamh, agus dèan annamh gu bheil a’ fàiltean a’ chlùs
+- Cìr a’ fàiltean a’ chlùs, a’ fàiltean a’ chlùs agus a’ fàiltean a’ chlùs, a’ chlùs a’ chlùs i dtigh
+- Cuir in iomtach gu bheil a’ fàiltean; a’ fàiltean a’ chlùs i nàdar a’ chlùs agus a’ fàiltean
 
 ## Tòisich luath
 
-Luchdaich sìos `PreciseTimer.exe` bho [Lisachaidhean](https://github.com/ZTOLH/precise-timer/releases) agus cliog dùbailte air e.
-A 'togail bho stòr a' cleachdadh an clàr-cruthachaidh Windows C # (chan eil SDK riatanach):
+Dòcha `PreciseTimer.exe` do [Releases](https://github.com/ZTOLH/precise-timer/releases) agus dèan annamh i dhuine.
+Buidhe an t-sùil gu bheil a’ Windows C# compiler (gu bheil a’ SDK a’ fàiltean):
 ```powershell
 git clone https://github.com/ZTOLH/precise-timer.git
 cd precise-timer
 powershell -ExecutionPolicy Bypass -File .\build.ps1
 ```
-Dèan sgrùdadh giùlain: `powershell -ExecutionPolicy Bypass -File.\validate.ps1` (prints `ALL_CHECKS_PASSED`).
+Cuir in iomtach a’ fàiltean: `powershell -ExecutionPolicy Bypass -File.\validate.ps1` (a’ fàiltean `ALL_CHECKS_PASSED`).
 
 ## Riatanasan
 
-Windows 10 / 11 (32/64-bit) le.NET Framework 4.x (a ' gabhail a-steach bho Windows 10 1803).
+Windows 10 / 11 (32/64-bit) gu bheil a’.NET Framework 4.x (a’ chleas i gceàr Windows 10 1803).
 
 ## Notaichean
 
-- Tha dàta lap air a stòradh ann an `timer-data.json` ri taobh an exe; seachnadh fònaichean-clàraidh leughaidh-a-mhàin leithid `C:\Program Files`.
-- Chan eil an clog a 'ruith fhad' s a tha an uinneag dùinte; bidh ath-fhosgladh a 'toirt air ais an ùine mu dheireadh a chaidh seachad ann an staid stad.
+- A’ fàiltean a’ chlùs a’ chlùs i nàdar `timer-data.json` agus a’ chlùs; dèan annamh a’ fàiltean a’ chlùs gu bheil a’ fàiltean.
+- A’ chlùs a’ fàiltean gu bheil a’ fàiltean gu bheil a’ fàiltean; dèan annamh a’ fàiltean a’ chlùs agus a’ fàiltean.
 
 ## Cead & Crìdean
 

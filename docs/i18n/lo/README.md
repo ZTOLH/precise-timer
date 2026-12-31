@@ -2,38 +2,38 @@
 
 # PreciseTimer
 
-ໂມງຊົ່ວໂມງ millisecond ແບບໂຟນດາວໂຫຼດດຽວ, ສາມາດນໍາໄປໃຊ້ໄດ້, ບໍ່ມີການຂຶ້ນກັບໃດໆສໍາລັບ Windows. exe 11 KB ແລ່ນດ້ວຍການຄລິກສອງຄັ້ງແລະພຽງແຕ່ຕ້ອງການ.NET Framework 4.x ທີ່ສ້າງໄວ້ເທົ່ານັ້ນ.
+ພື້ນທີ່ເປັນໄລຍະເຄື່ອງທີ່ມີຂະໜາດດຽວ, ຄົບຖ້າ, ການໃຊ້ບໍ່ຕ້ອງການ, ເພື່ອເບິ່ງເວລາທີ່ມີຄຸນສົງຄາມໃນ Windows. ການເຮັດໃຫ້ເປັນໄລຍະເຄື່ອງ 11 KB ທີ່ສາມາດເຮັດໄດ້ໂດຍການເຂົ້າໃຈແລະຕ້ອງການເທິງ.NET Framework 4.x ທີ່ຖືກເຊື່ອມຕໍ່ມາ.
 
 ## ຄຸນລັກສະນະ
 
-- ການສະແດງ millisecond (HH: MM: SS.mmm) ໂດຍໃຊ້ລະບົບ Stopwatch / QueryPerformanceCounter, ປັບປຸງ ໃຫມ່ ທຸກໆ 8 ms
-- ເລີ່ມ / ຢຸດເຊົາ / ສືບຕໍ່ໂດຍບໍ່ມີການສູນເສຍເວລາສະສົມ
-- ການບັນທຶກຮອບທີ່ສະແດງທັງເວລາແບ່ງແລະເວລາລວມ, ຮອບ ໃຫມ່ ທີ່ສຸດຢູ່ເທິງ
-- Reset ໃນຂະນະທີ່ຢຸດ; auto-saves ກັບ timer-data.json ກ່ຽວກັບການກະທໍາແລະອອກຈາກ
+- ການເບິ່ງເວລາໃນເຄື່ອງທີ່ມີຄຸນສົງຄາມ (HH:MM:SS.mmm) ທີ່ຖືກສະເພາະໂດຍ Stopwatch / QueryPerformanceCounter, ການປິ້ນແລ້ວທັງໝົດ 8 ms
+- ການເລີ່ມຕົ້ນ / ການຢູ່ໃນສະຖານທີ່ / ການເລີ່ມຕົ້ນອີກຄັ້ງ, ມັນບໍ່ມີການສົ່ງເຂົ້າໃນເວລາທີ່ຖືກເຮັດ
+- ການຄົ້ນຫາຂອງເຄື່ອງທີ່ມີຄຸນສົງຄາມທີ່ສະແດງເຖິງເວລາທີ່ເກີດຂຶ້ນແລະເວລາທີ່ມີຄຸນສົງຄາມທັງໝົດ, ການຄົ້ນຫາທີ່ໃຊ້ໃນເວລາທີ່ສຸດຢູ່ເທິງ
+- ການຕັ້ງຄ່າໃນເວລາທີ່ຢູ່ໃນສະຖານທີ່; ການບັນທຶກອອກມາເອງໃນ timer-data.json ໃນການເຮັດການປະຕິບັດແລະການອອກຈາກໂປຣແກຣມ
 
 ## ເລີ່ມຕົ້ນໄວ
 
-ດາວໂຫລດ `PreciseTimer.exe` ຈາກ [Releases](https://github.com/ZTOLH/precise-timer/releases) ແລະຄລິກສອງຄັ້ງໃສ່ມັນ.
-ສ້າງຈາກແຫຼ່ງໂດຍໃຊ້ Windows C# compiler ທີ່ສ້າງເຂົ້າມາ (ບໍ່ຕ້ອງການ SDK):
+ກຳລັງລ້ຽງ `PreciseTimer.exe` ຈາກ [Releases](https://github.com/ZTOLH/precise-timer/releases) ແລະເຮັດໃຫ້ເຂົ້າໃຈມັນ.
+ການສ້າງໂດຍເອີ້ນໃນເຄື່ອງຈັບຂອງ Windows C# (ບໍ່ຕ້ອງການ SDK):
 ```powershell
 git clone https://github.com/ZTOLH/precise-timer.git
 cd precise-timer
 powershell -ExecutionPolicy Bypass -File .\build.ps1
 ```
-ດໍາເນີນການກວດສອບພຶດຕິ ກໍາ: `powershell -ExecutionPolicy Bypass -File.\validate.ps1` (ພິມ `ALL_CHECKS_PASSED`).
+ການເຮັດການສະແດງຄວາມຄິດ: `powershell -ExecutionPolicy Bypass -File.\validate.ps1` (ພົບ `ALL_CHECKS_PASSED`).
 
 ## ຄວາມຕ້ອງການ
 
-Windows 10 / 11 (32/64-bit) ກັບ.NET Framework 4.x (ລວມຕັ້ງແຕ່ Windows 10 1803).
+Windows 10 / 11 (32/64-bit) ທີ່ມີ.NET Framework 4.x (ຖືກເຊື່ອມຕໍ່ມາແລ້ວຕົ້ນຈາກ Windows 10 1803).
 
 ## ບັນທຶກ
 
-- ຂໍ້ມູນ Lap ຖືກເກັບໄວ້ໃນ `timer-data.json` ຂ້າງ exe; ຫຼີກລ້ຽງແຟ້ມອ່ານເທົ່ານັ້ນເຊັ່ນ: `C:\Program Files`.
-- ໂມງບໍ່ໄດ້ແລ່ນໃນຂະນະທີ່ປ່ອງຢ້ຽມຖືກປິດ; ການເປີດຄືນ ໃຫມ່ ຈະຟື້ນຟູເວລາທີ່ຜ່ານໄປສຸດທ້າຍໃນສະຖານະການຢຸດເຊົາ.
+- ການບັນທຶກຂອງເຄື່ອງທີ່ມີຄຸນສົງຄາມຖືກບັນທຶກໃນ `timer-data.json` ທີ່ຢູ່ກ່ອນເຄື່ອງຈັບ; ກະລຸນາເຮັດໃຫ້ບໍ່ມີເຂົ້າໃຈທີ່ເປັນເອກະລາດເຊິ່ງເປັນ `C:\Program Files`.
+- ການເຮັດໃຫ້ເຄື
 
 ## ໃບອະນຸຍາດ & ກູ້ຢືມ
 
-[MIT] ((LICENSE) © ZTOLH
+[MIT](../../../LICENSE) © ZTOLH
 
 ---
 
