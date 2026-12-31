@@ -2,25 +2,25 @@
 
 # PreciseTimer
 
-Një orë e ndaluar me një skedar, të ngarkuar, zero-dependence millisecond për Windows. 11 KB exe funksionon me dy klik dhe ka nevojë vetëm për të ndërtuar në.NET Framework 4.x.
+Një kronometër me një skedar të vetëm, i lëvizshëm dhe pa varësi prej asnjë milisekonde për Windows.
 
 ## Karakteristikat
 
-- Display millisekund (HH:MM:SS.mmm) i fuqizuar nga Stopwatch / QueryPerformanceCounter, e rinovuar çdo 8 ms
-- Filloni / Pauzoni / Rifillojeni pa humbje të kohës së grumbulluar
-- Regjistrimi i rrotës që tregon të dy kohën e ndarjes dhe totalin e kohës, rrota më e re në krye
-- Rreset ndërsa është i ndalur; automete ruajtje në timer-data.json mbi veprimet dhe daljen
+- Ekrani i milisekundit (HH:MM:SS.mmm) i fuqizuar nga Stopwatch / QueryPerformanceCounter, rifreskohet çdo 8 ms
+- Fillimi / Pauzë / Ripërtëritja pa humbje të kohës së akumuluar
+- Regjistrimi i qarkut që tregon kohën e ndarë dhe kohën totale, qarku më i ri në krye
+- Rivendosni kur jeni në pauzë; ruan automatikisht në timer-data.json për veprimet dhe daljen
 
 ## Filloni shpejt
 
-Shkarko `PreciseTimer.exe` nga [Reliases](https://github.com/ZTOLH/precise-timer/releases) dhe klikoni dy herë.
-Ndërtoni nga burimi duke përdorur kompilatorin e integruar të Windows C # (nuk kërkohet SDK):
+Shkarko `PreciseTimer.exe` nga [Releases] ((https://github.com/ZTOLH/precise-timer/releases) dhe klikoni dy herë.
+Ndërtoni nga burimi duke përdorur përpiluesin e integruar të Windows C # (nuk kërkohet SDK):
 ```powershell
 git clone https://github.com/ZTOLH/precise-timer.git
 cd precise-timer
 powershell -ExecutionPolicy Bypass -File .\build.ps1
 ```
-Shërbo kontrolle të sjelljes: `powershell -ExecutionPolicy Bypass -File.\validate.ps1` (prints `ALL_CHECKS_PASSED`).
+Ekzekutoni kontrolle të sjelljes: `powershell -ExecutionPolicy Bypass -File.\validate.ps1` (prints `ALL_CHECKS_PASSED`).
 
 ## Kërkesat
 
@@ -28,8 +28,8 @@ Windows 10 / 11 (32/64-bit) me.NET Framework 4.x (i përfshirë që nga Windows 
 
 ## Notat
 
-- Të dhënat e lap-it ruhen në `timer-data.json` pranë exe; shmangni dosjet vetëm të lexuara si `C:\Program Files`.
-- Koha nuk funksionon kur dritarja është e mbyllur; rihapja rikthehet kohën e kaluar në gjendje të ndërprerë.
+- Të dhënat e shëtitjes ruhen në `timer-data.json` pranë exe; shmangni dosjet vetëm për lexim si `C:\Program Files`.
+- Ora nuk funksionon kur dritarja është e mbyllur; rihapja rikthen kohën e fundit të kaluar në gjendje pauzë.
 
 ## Licenca & Kredite
 

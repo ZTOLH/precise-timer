@@ -1,39 +1,39 @@
 [简体中文](../../../README.md) · [English](../en/README.md) · [한국어](../ko/README.md) · [日本語](../ja/README.md) · [Русский](../ru/README.md) · [Español](../es/README.md) · [Français](../fr/README.md) · [Deutsch](../de/README.md) · [Português](../pt/README.md) · [Italiano](../it/README.md) · [全部 149 种语言 →](../LANGUAGES.md)
 
-# PreciseTimer
+# Precizni tajmer
 
-Jednostavan, prenosiv sat za zaustavljanje s nulto-zavisnosti milicekundom za Windows. 11 KB exe radi na dvostrukom klikom i samo je potreban ugrađen.NET Framework 4.x.
+Jednostavan, prenosiv, milisekundni kronometar za Windows.
 
 ## Označenja
 
-- Milsekundni prikaz (HH:MM:SS.mmm) na snazi Stopwatch / QueryPerformanceCounter, osvežava se svakih 8 ms
-- Početak / Pauza / Nastavljanje bez gubitka napunjenog vremena
-- Prikaz krugova koji prikazuje i raspodjeljeno vrijeme i ukupno vrijeme, najnoviji krug na vrhu
-- Nastavljanje dok je pauziran; automatsko spašavanje na timer-data.json u akcijama i izlazu
+- Prikaz milisekundi (HH:MM:SS.mmm) pokreće Stopwatch / QueryPerformanceCounter, osvežava se svakih 8 ms
+- Nastavljanje bez gubitka vremena
+- Snimak krugova koji prikazuje i razdvojeno vrijeme i ukupno vrijeme, najnovije krugove na vrhu
+- Reset dok je na pauzi; automatski čuva u timer-data.json na akcije i izlaza
 
 ## Brz početak
 
-Snimite `PreciseTimer.exe` iz [Releases](https://github.com/ZTOLH/precise-timer/releases) i dvostruko kliknite na njega.
-Izgradite iz izvora pomoću ugrađenog Windows C# kompilera (nije potrebno SDK):
+Preuzmite `PreciseTimer.exe` iz [Releases] ((https://github.com/ZTOLH/precise-timer/releases) i dvaput kliknite na njega.
+Izradite iz izvora koristeći ugrađeni Windows C # kompajler (ne zahtijeva SDK):
 ```powershell
 git clone https://github.com/ZTOLH/precise-timer.git
 cd precise-timer
 powershell -ExecutionPolicy Bypass -File .\build.ps1
 ```
-Izvršite provjere ponašanja: `powershell -ExecutionPolicy Bypass -File.\validate.ps1` (izričnik `ALL_CHECKS_PASSED`).
+Provjeriti ponašanje: `powershell -ExecutionPolicy Bypass -File.\validate.ps1` (izlazi `ALL_CHECKS_PASSED`).
 
 ## Zahtjevi
 
-Windows 10 / 11 (32/64-bit) s.NET Framework 4.x (uključen od Windows 10 1803).
+Windows 10 / 11 (32/64-bit) s.NET Frameworkom 4.x (uključen od Windows 10 1803).
 
 ## Unimka
 
-- Podaci o lap-u se čuvaju u `timer-data.json` uz exe; izbjegavajte složke samo za čitanje kao što je `C:\Program Files`.
-- Sat ne radi dok je prozor zatvoren; ponovno otvaranje vraća posljednji prošao vrijeme u stanju pauze.
+- Podaci o krugu pohranjeni su u `timer-data.json` pored exe-a; izbjegavajte mape za samo čitanje kao što je `C:\Program Files`.
+- Sat ne radi dok je prozor zatvoren; ponovno otvaranje vraća posljednje proteklo vrijeme u stanju pauze.
 
 ## Licencje i krediti
 
--Zapravo, to je bilo dobro.
+[MIT](../../../LICENSE) © ZTOLH
 
 ---
 

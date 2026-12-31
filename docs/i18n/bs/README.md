@@ -2,25 +2,25 @@
 
 # PreciseTimer
 
-Jednostavan, prenosiv sat za zaustavljanje sa nulom zavisnošću za Windows. 11 KB exe se radi na dvostruko klikanje i samo je potreban ugrađen.NET Framework 4.x.
+Jednostavan fajl, prenosiv, milisekundni stoper za Windows.
 
 ## Karakteristike
 
-- Milisekundni ekran (HH:MM:SS.mmm) sa Stopwatch / QueryPerformanceCounter, osvežava se svakih 8 ms
-- Početak / Pauza / Nastavljanje bez gubitka napunjenog vremena
-- Prikaz krugova koji prikazuje i raspodjeljeno vreme i ukupno vrijeme, najnoviji krug na vrhu
-- Nastavljanje dok je pauz; automatsko spašavanje na timer-data.json na akcijama i izlazu
+- Milisekundni prikaz (HH:MM:SS.mmm) pokreće ga Stopwatch / QueryPerformanceCounter, osvežava se svakih 8 ms
+- Start / Pause / Resume bez gubitka akumuliranog vremena
+- Snimak kruga koji prikazuje i podeljeno vreme i ukupno vrijeme, najnovije krug na vrhu
+- Reset dok je na pauzi; automatski sačuva u timer-data.json prilikom akcije i izlaza
 
 ## Brz početak
 
-Priključite `PreciseTimer.exe` sa [Releases](https://github.com/ZTOLH/precise-timer/releases) i dvostruko kliknite na njega.
-Izgradite iz izvora koristeći ugrađeni Windows C# kompijer (nije potrebno SDK):
+Preuzmi `PreciseTimer.exe` sa [Releases] ((https://github.com/ZTOLH/precise-timer/releases) i duplo klikni na njega.
+Izradite iz izvora koristeći ugrađeni Windows C# kompajler (ne zahtijeva SDK):
 ```powershell
 git clone https://github.com/ZTOLH/precise-timer.git
 cd precise-timer
 powershell -ExecutionPolicy Bypass -File .\build.ps1
 ```
-Izvodite provere ponašanja: `powershell -ExecutionPolicy Bypass -File.\validate.ps1` (izbriše `ALL_CHECKS_PASSED`).
+Provjeri ponašanje: `powershell -ExecutionPolicy Bypass -File.\validate.ps1` (izlazi `ALL_CHECKS_PASSED`).
 
 ## Zahtjevi
 
@@ -28,8 +28,8 @@ Windows 10 / 11 (32/64-bit) sa.NET Framework 4.x (uključen od Windows 10 1803).
 
 ## Uznake
 
-- Datoteke za lap se čuvaju u `timer-data.json` pored exe-a; izbjegavajte datoteke samo za čitanje kao što je `C:\Program Files`.
-- Sat ne radi dok je prozor zatvoren; ponovno otvaranje vraća poslednji prošao vreme u stanju pauze.
+- Podaci o krugu se čuvaju u `timer-data.json` pored exe-a; izbegavajte mape samo za čitanje kao što je `C:\Program Files`.
+- Sat ne radi dok je prozor zatvoren; ponovno otvaranje vraća posljednje prošlo vrijeme u stanovištu pauze.
 
 ## Licencje i krediti
 

@@ -2,38 +2,38 @@
 
 # PreciseTimer
 
-Enopostojna, prenosna, ničelno odvisna milisekundna stopova za Windows. 11 KB exe deluje z dvojnim klikom in potrebuje samo vgrajen.NET Framework 4.x.
+Prenosna milisekundna kronometra z eno datoteko za Windows. 11 KB exe deluje s dvojnim klikom in potrebuje le vgrajeno.NET Framework 4.x.
 
 ## Značilnosti
 
-- Milsekundni zaslon (HH:MM:SS.mmm) z napravo Stopwatch / QueryPerformanceCounter, ki se posodablja vsakih 8 ms
-- Začetek / Pauza / nadaljevanje brez izgube časa
-- Navedba krogov, ki prikazuje tako razdeljeno čas kot celotno čas, najnovejši krog na vrhu
-- Ponovno nastavitev med prekinitvijo; samodejno shranjuje na timer-data.json pri delih in izhodu
+- Milisekundni prikaz (HH:MM:SS.mmm) z Stopwatch / QueryPerformanceCounter, osvežen vsakih 8 ms
+- Začetek / prekinitev / nadaljevanje brez izgube nakopičenega časa
+- Posnetek krogov, ki prikazuje čas razcepljenja in skupni čas, najnovejši krog na vrhu
+- Reset med pauziranjem; samodejno shrani v timer-data.json na dejanja in izhod
 
 ## Hitro začetek
 
-Izprite `PreciseTimer.exe` iz [Releases](https://github.com/ZTOLH/precise-timer/releases) in dvakrat kliknite na njega.
-Izgradite iz vira z vgrajenim kompilirom Windows C# (ni potrebno SDK):
+Prenesite `PreciseTimer.exe` iz [Releases] ((https://github.com/ZTOLH/precise-timer/releases) in dvakrat kliknite.
+Zgradite iz vira z vgrajenim Windowsovim C# prevajalnikom (ni potreben SDK):
 ```powershell
 git clone https://github.com/ZTOLH/precise-timer.git
 cd precise-timer
 powershell -ExecutionPolicy Bypass -File .\build.ps1
 ```
-Izvajanje preverjanja vedenja: `powershell -ExecutionPolicy Bypass -File.\validate.ps1` (iztisk `ALL_CHECKS_PASSED`).
+Izvajanje preverjanja vedenja: `powershell -ExecutionPolicy Bypass -File.\validate.ps1` (izdaja `ALL_CHECKS_PASSED`).
 
 ## Zahteve
 
-Windows 10 / 11 (32/64-bit) z.NET Frameworkom 4.x (vključen od Windows 10 1803).
+Windows 10 / 11 (32/64-bitni) z.NET Framework 4.x (vključen od Windows 10 1803).
 
 ## Opombe
 
-- Podatki o potku so shranjeni v `timer-data.json` poleg exe; izognite se polnikom samo za branje, kot je `C:\Program Files`.
-- Ura ne deluje, medtem ko je okno zaprt; ponovno odprtje obnovuje zadnji prehod čas v stanju ustavitve.
+- Podatki o krogu so shranjeni v `timer-data.json` poleg exe; izogibajte se mape samo za branje, kot je `C:\Program Files`.
+- Ura ne teče, ko je okno zaprto; ponovno odprtje obnovi zadnji pretekli čas v stanju pauze.
 
 ## Licenca in krediti
 
-[MIT](../../../LICENSE) © ZTOLH
+[MIT] ((LICENSE) © ZTOLH
 
 ---
 

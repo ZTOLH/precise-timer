@@ -1,35 +1,35 @@
 [简体中文](../../../README.md) · [English](../en/README.md) · [한국어](../ko/README.md) · [日本語](../ja/README.md) · [Русский](../ru/README.md) · [Español](../es/README.md) · [Français](../fr/README.md) · [Deutsch](../de/README.md) · [Português](../pt/README.md) · [Italiano](../it/README.md) · [全部 149 种语言 →](../LANGUAGES.md)
 
-# Presný čas
+# Presný časovač
 
-Jednotlený súbor, prenosný, nulová závislosť milisekundový stopwatch pre Windows. 11 KB exe beží na dvojitý kliknutie a potrebuje iba vstavaný.NET Framework 4.x.
+Jednotný súbor, prenosné, nulová závislosť milisekundový stopovka pre Windows. 11 KB exe beží na dvojitý kliknutie a potrebuje iba vstavaný.NET Framework 4.x.
 
 ## Vytváranie
 
-- Millisekundový displej (HH:MM:SS.mmm) pohánený Stopwatch / QueryPerformanceCounter, aktualizovaný každé 8 ms
-- Začnite / Zastavte / Preobtarte bez straty času
-- Záznam o kruhu, ktorý ukazuje čas rozdeľovania a celkový čas, najnovší kolo na vrchole
-- Nastavenie počas pauzy; automatické ukladanie na timer-data.json pri akciách a výstupe
+- Milisekundový displej (HH:MM:SS.mmm) s funkciou Stopwatch / QueryPerformanceCounter, aktualizovaný každých 8 ms
+- Začiatok / Pauza / Pokračovanie bez straty nahromadeného času
+- Záznam okruhu, ktorý zobrazuje čas rozdelenia a celkový čas, najnovší okruh na vrchu
+- Reset počas pauzy; automaticky ukladá na timer-data.json pri akciách a ukončení
 
 ## Rýchly začiatok
 
-Zoberte `PreciseTimer.exe` z [Releases](https://github.com/ZTOLH/precise-timer/releases) a dvakrát kliknite na ňu.
-Vytvorte z zdroja pomocou zabudovaného kompilátora Windows C# (bez SDK):
+Stiahnite `PreciseTimer.exe` z [Releases] ((https://github.com/ZTOLH/precise-timer/releases) a dvakrát ho kliknite.
+Vytvorenie zo zdroja pomocou zabudovaného Windows C # kompilátora (nie je potrebný SDK):
 ```powershell
 git clone https://github.com/ZTOLH/precise-timer.git
 cd precise-timer
 powershell -ExecutionPolicy Bypass -File .\build.ps1
 ```
-Vykonávajte behaviorálne kontroly: `powershell -ExecutionPolicy Bypass -File.\validate.ps1` (tlačba `ALL_CHECKS_PASSED`).
+Vykonajte správanie kontroly: `powershell -ExecutionPolicy Bypass -File.\validate.ps1` (tlačí `ALL_CHECKS_PASSED`).
 
 ## Požiadavky
 
-Windows 10 / 11 (32/64-bit) s.NET Framework 4.x (vkladaný od Windows 10 1803).
+Windows 10 / 11 (32/64-bitový) s.NET Framework 4.x (obsahuje od Windows 10 1803).
 
 ## Poznámky
 
-- Údaje z trasy sú uložené v `timer-data.json` vedľa exe; vyhýbajte sa priečinkovým priečinkám, ako je napríklad `C:\Program Files`.
-- Hodinky nefungujú, keď je okno zatvorené; znovuotvorenie obnovuje posledný uplynulý čas v zastavenom stave.
+- Údaje o prechádzke sú uložené v `timer-data.json` vedľa exe; vyhýbajte sa priečinkom len na čítanie, ako je napríklad `C:\Program Files`.
+- Hodinky sa nezaoberajú, keď je okno zatvorené; opätovné otvorenie obnoví posledný uplynutý čas v zastavenom stave.
 
 ## Licencia a kreditné prostriedky
 
