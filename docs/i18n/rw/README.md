@@ -1,39 +1,39 @@
 [简体中文](../../../README.md) · [English](../en/README.md) · [한국어](../ko/README.md) · [日本語](../ja/README.md) · [Русский](../ru/README.md) · [Español](../es/README.md) · [Français](../fr/README.md) · [Deutsch](../de/README.md) · [Português](../pt/README.md) · [Italiano](../it/README.md) · [全部 149 种语言 →](../LANGUAGES.md)
 
-# Igihe gihoraho
+# Icyerekezo cy'igihe
 
-Ni isaha y'ikirenga ya milisegonda imwe, igendanwa, itagira aho ihuriye na Windows. 11 KB exe ikora kuri konti ebyiri kandi ikeneye gusa.NET Framework 4.x yubatswe muri yo.
+A single-file, portable, zero-dependance millisecond stopwatch ya Windows. 11 KB exe ikora kuri double-click kandi ikeneye gusa yubatswe muri.NET Framework 4.x.
 
 ## Imirimo
 
-- Ibirango bya millisecond (HH:MM:SS.mmm) bikoreshwa na Stopwatch / QueryPerformanceCounter, bivugururwa buri 8 ms
-- Tangira / Uhagarike / Komeza nta gihe cyabuze
-- Urukurikirane rw'umukino ugaragaza igihe cyo gusarura n'igihe rusange, umukino wa nyuma uri hejuru
-- Gusubizaho igihe uhagaze; gukiza mu buryo bwikora ku gihe-data.json ku bikorwa no kuva
+- Ikigereranyo cya miliyisekondi (HH: MM: SS.mmm) gikoreshwa na Stopwatch / QueryPerformanceCounter, gisubirwamo buri 8 ms
+- Gutangira / Guhagarika / Gusubukura nta gutakaza igihe cyakusanyijwe
+- Gufata amajwi y'urugendo rwerekana igihe cyatanzwe n'igihe cyuzuye, igare rishya hejuru
+- Gusubizaho mugihe uhagaze; ibika byikora kuri timer-data.json kubikorwa no gusohoka
 
 ## Gutangira vuba
 
-Vanaho `PreciseTimer.exe` kuri [Releases](https://github.com/ZTOLH/precise-timer/releases) maze ukore ako karubanda.
-Kora ku isoko ukoresheje icyibo cy'ibikoresho bya Windows C # (nta SDK ikenewe):
+Kuramo `PreciseTimer.exe` kuri [Releases] ((https://github.com/ZTOLH/precise-timer/releases) hanyuma ukande kabiri.
+Kubaka uhereye kumoko ukoresheje Windows C # yabakiriwe (nta SDK isabwa):
 ```powershell
 git clone https://github.com/ZTOLH/precise-timer.git
 cd precise-timer
 powershell -ExecutionPolicy Bypass -File .\build.ps1
 ```
-Genzura imyitwarire: `powershell -ExecutionPolicy Bypass -File.\validate.ps1` (izandika `ALL_CHECKS_PASSED`).
+Genzura imyitwarire: `powershell -ExecutionPolicy Bypass -File.\validate.ps1` (yandika `ALL_CHECKS_PASSED`).
 
 ## Ibyo usabwa
 
-Windows 10 / 11 (32/64-bit) ifite.NET Framework 4.x (yashyizwe muri Windows 10 1803).
+Windows 10 / 11 (32/64-bit) hamwe na.NET Framework 4.x (bishyizwe muri Windows 10 1803).
 
 ## Ibimenyetso
 
-- Amakuru y'igihe cy'iminota ya mbere abikwa muri `timer-data.json` iruhande rwa exe; wirinde amabanki asomwa gusa nka `C:\Program Files`.
-- Iyo isaha ifunze, ntiyigera ikora; iyo yongeye gufungura, iba isubitse igihe cya nyuma kimaze kumara.
+- Amakuru ya lap abikwa muri `timer-data.json` iruhande rwa exe; irinde ububiko bwo gusoma gusa nka `C:\Program Files`.
+- Isaha ntabwo ikora mugihe idirishya rifunze; kongera gufungura bisubiza igihe cyahise muburyo bwo guhagarara.
 
 ## Imirimo y'ubucuruzi
 
-[MIT](../../../LICENSE) © ZTOLH
+[MIT] ((LICENSE) © ZTOLH
 
 ---
 
