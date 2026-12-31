@@ -1,39 +1,39 @@
 [简体中文](../../../README.md) · [English](../en/README.md) · [한국어](../ko/README.md) · [日本語](../ja/README.md) · [Русский](../ru/README.md) · [Español](../es/README.md) · [Français](../fr/README.md) · [Deutsch](../de/README.md) · [Português](../pt/README.md) · [Italiano](../it/README.md) · [全部 149 种语言 →](../LANGUAGES.md)
 
-#  ⁇ ⁇ ⁇ 
+# PreciseTimer
 
- ⁇ ️ ⁇ ️ ⁇ 🏻 ⁇ ️ ⁇ 🏼 ⁇ ️ ⁇ 🇪 ⁇ 🇪 ⁇ 🏼 ⁇ 🏼 ⁇ 🇪 ⁇ ️ ⁇ ♀️ ⁇ 🏼 ⁇ 🏼 ⁇ ♂️ ⁇ 🏼
+Afaan kala, kala kala, kala kala, kala kala, kala kala, kala kala, kala kala, kala kala, kala kala, kala kala, kala kala, kala kala, kala kala, kala kala, kala kala, kala kala, kala kala, kala kala, kala kala, kala kala, kala kala, kala kala, kala kala, kala kala, kala kala, kala kala, kala kala, kala kala, kala kala, kala kala, kala kala, kala kala, kala kala, kala kala, kala kala, kala kala, kala kala, kala kala, kala kala, kala kala, kala kala, kala kala, kala kala, kala kala, kala kala, kala kala, kala kala, kala kala, kala kala, kala kala, kala kala, kala kala, kala kala, kala kala, kala kala, kala kala, kala kala, kala kala, kala kala, kala kala, kala kala, kala kala, kala kala, kala kala, kala kala, kala kala, kala kala, kala kala, kala kala, kala kala, kala kala, kala kala, kala kala, kala kala, kala kala, kala kala, kala kala, kala kala, kala kala, kala kala, kala kala, kala kala, kala kala, kala kala, kala kala, kala kala, kala kala, kala kala, kala kala, kala kala, kala kala, kala kala, kala kala, kala kala, kala kala, kala kala, kala kala, kala kala, kala kala, kala kala, kala kala, kala kala, kala kala, kala kala, kala kala, kala kala, kala kala, kala kala, kala kala, kala kala, kala kala, kala kala, kala kala, kala kala, kala kala, kala kala, kala kala, kala kala, kala kala, kala kala, kala kala, kala kala, kala kala, kala kala, kala kala, kala kala, kala kala, kala kala, kala kala, kala kala, kala kala, kala kala, kala kala, kala kala, kala kala, kala kala, kala kala, kala kala, kala kala, kala kala, kala kala, kala kala, kala kala, kala kala, kala kala, kala kala, kala kala, kala kala, kala kala, kala kala, kala kala, kala kala, kala kala, kala kala, kala kala, kala kala, kala kala, kala kala, kala kala, kala kala, kala kala, kala kala, kala kala, kala kala, kala kala, kala kala, kala kala, kala kala, kala kala, kala kala, kala kala, kala kala, kala kala, kala kala, kala kala, kala kala, kala kala, kala kala, kala kala, kala kala, kala kala, kala kala, kala kala, kala kala, kala kala, kala kala, kala kala, kala kala, kala kala, kala kala, kala kala, kala kala, kala kala, kala kala, kala kala, kala kala, kala kala, kala kala, kala kala, kala kala, kala kala, kala kala, kala kala, kala kala, kala kala, kala kala, kala kala, kala kala, kala kala, kala kala, kala kala, kala kala, kala kala, kala kala, kala kala, kala kala, kala kala, kala kala, kala kala, kala kala, kala kala, kala kala, kala kala, kala kala, kala kala, kala kala, kala kala, kala kala, kala kala, kala kala, kala kala, kala kala, kala kala, kala kala, kala kala, kala kala, kala kala, kala kala, k
 
 ## Fakkii
 
--  ⁇ (HH:MM:SS.mmm) powered by Stopwatch / QueryPerformanceCounter, refreshed every 8 ms
--  ⁇ Start / Pause / Resume with no loss of accumulated time
--  ⁇ ️ ⁇ ️ ⁇ 🏻 ⁇ ️ ⁇ 🏼 ⁇ ️ ⁇ 
--  ⁇ ️ Reset while paused; auto-saves to timer-data.json on actions and exit (Reset while paused);
+- Millisecond display (HH:MM:SS.mmm) oo jebatay kalaan (Stopwatch / QueryPerformanceCounter), kalaan kala 8 ms
+- Kanaa kuwaan kanaa kuwaan kanaa kuwaan kanaa kuwaan kanaa kuwaan kanaa kuwaan kanaa kuwaan kanaa kuwaan kanaa kuwaan kanaa kuwaan kanaa kuwaan kanaa kuwaan kanaa kuwaan kanaa kuwaan kanaa kuwaan kanaa kuwaan kanaa kuwaan kanaa kuwaan kanaa kuwaan kanaa kuwaan kanaa kuwaan kanaa kuwaan kanaa kuwaan kanaa kuwaan kanaa kuwaan kanaa kuwaan kanaa kuwaan kanaa kuwaan kanaa kuwaan kanaa kuwaan kanaa kuwaan kanaa kuwaan kanaa kuwaan kanaa kuwaan kanaa kuwaan kanaa kuwaan kanaa kuwaan kanaa kuwaan kanaa kuwaan kanaa kuwaan kanaa kuwaan kanaa kuwaan kanaa kuwaan kanaa kuwaan kanaa kuwaan kanaa kuwaan kanaa kuwaan kanaa kuwaan kanaa kuwaan kanaa kuwaan kanaa kuwaan kanaa kuwaan kanaa kuwaan kanaa kuwaan kanaa kuwaan kanaa kuwaan kanaa kuwaan kanaa kuwaan kanaa kuwaan kanaa kuwaan kanaa kuwaan kanaa kuwaan kanaa kuwaan kanaa kuwaan kanaa kuwaan kanaa kuwaan kanaa kuwaan kanaa kuwaan kanaa kuwaan kanaa kuwaan kanaa kuwaan kanaa kuwaan kanaa kuwaan kanaa kuwaan kanaa kuwaan kanaa kuwaan kanaa kuwaan kanaa kuwaan kanaa kuwaan kanaa kuwaan kanaa kuwaan kanaa kuwaan kanaa kuwaan kanaa kuwaan kanaa kuwaan
+- Lapaa qeeyee yaadni waa ina kalaan kalaan iyo qeeyee qabda, qabda qabda qabda qabda qabda qabda qabda qabda qabda qabda qabda qabda qabda qabda qabda qabda qabda qabda qabda qabda qabda qabda qabda qabda qabda qabda qabda qabda qabda qabda qabda qabda qabda qabda qabda qabda qabda qabda qabda qabda qabda qabda qabda qabda qabda qabda qabda qabda qabda qabda qabda qabda qabda qabda qabda qabda qabda qabda qabda qabda qabda qabda qabda qabda qabda qabda qabda qabda qabda qabda qabda qabda qabda qabda qabda qabda qabda qabda qabda qabda qabda qabda qabda qabda qabda qabda qabda qabda qabda qabda qabda qabda qabda qabda qabda qabda qabda qabda qabda qabda qabda qabda qabda qabda qabda qabda qabda qabda qabda qabda qabda qabda qabda qabda qabda qabda qabda qabda qabda qabda qabda qabda qabda qabda qabda qabda qabda qabda qabda qabda qabda qabda qabda qabda qabda qabda qabda qabda qabda qabda qabda qabda qabda qabda qabda qabda qabda qabda qabda qabda qabda qabda qabda qabda qabda qabda qabda qabda qabda qabda q
+- Kalaan kuwaan; kalaan kuwaan kalaan kuwaan kuwaan kalaan kuwaan kuwaan kuwaan kuwaan kuwaan kuwaan kuwaan kuwaan kuwaan kuwaan kuwaan kuwaan kuwaan kuwaan kuwaan kuwaan kuwaan kuwaan kuwaan kuwaan kuwaan kuwaan kuwaan kuwaan kuwaan kuwaan kuwaan kuwaan kuwaan kuwaan kuwaan kuwaan kuwaan kuwaan kuwaan kuwaan kuwaan kuwaan kuwaan kuwaan kuwaan kuwaan kuwaan kuwaan kuwaan kuwaan kuwaan kuwaan kuwaan kuwaan kuwaan kuwaan kuwaan kuwaan kuwaan kuwaan kuwaan kuwaan kuwaan kuwaan kuwaan kuwaan kuwaan kuwaan kuwaan kuwaan kuwaan kuwaan kuwaan kuwaan kuwaan kuwaan kuwaan kuwaan kuwaan kuwaan kuwaan kuwaan kuwaan kuwaan kuwaan kuwaan kuwaan kuwaan kuwaan kuwaan kuwaan kuwaan kuwaan kuwaan kuwaan kuwaan kuwaan kuwaan kuwaan kuwaan kuwaan kuwaan kuwaan kuwaan kuwaan kuwaan kuwaan kuwaan kuwaan kuwaan kuwaan kuwaan kuwaan kuwaan kuwaan kuwaan kuwaan kuwaan kuwaan kuwaan kuwaan kuwaan kuwaan kuwaan kuwaan kuwaan kuwaan kuwaan kuwaan kuwaan kuwaan kuwaan kuwaan kuwaan kuwaan kuwaan kuwaan kuwaan kuwaan kuwaan kuwaan kuwaan kuwaan kuwaan kuwaan kuwaan kuwaan kuwaan kuwaan kuwaan kuwaan kuwaan kuwaan kuwaan kuwaan kuwaan kuwaan kuwaan kuwaan kuwaan kuwaan kuwaan kuwaan kuwaan kuwaan kuwa
 
 ## Bituu Fuulaa
 
- ⁇ `PreciseTimer.exe` from [Releases](https://github.com/ZTOLH/precise-timer/releases) and double-click it.
- ⁇ ️ Build from source using the built-in Windows C# compiler (no SDK required):
+`PreciseTimer.exe` ni waliin ku [Releases](https://github.com/ZTOLH/precise-timer/releases) oo dhiin kalaan.
+C# kaaqo kalaan oo dhaan kalaan inaad ku dhaan kalaan inaad ku dhaan kalaan inaad ku dhaan kalaan inaad ku dhaan kalaan inaad ku dhaan kalaan inaad ku dhaan kalaan inaad ku dhaan kalaan inaad ku dhaan kalaan inaad ku dhaan kalaan inaad ku dhaan kalaan inaad ku dhaan kalaan inaad ku dhaan kalaan inaad ku dhaan kalaan inaad ku dhaan kalaan inaad ku dhaan kalaan inaad ku dhaan kalaan inaad ku dhaan kalaan inaad ku dhaan kalaan inaad ku dhaan kalaan inaad ku dhaan kalaan inaad ku dhaan kalaan inaad ku dhaan kalaan inaad ku dhaan kalaan inaad ku dhaan kalaan inaad ku dhaan kalaan inaad ku dhaan kalaan inaad ku dhaan kalaan inaad ku dhaan kalaan inaad ku dhaan kalaan inaad ku dhaan kalaan inaad ku dhaan kalaan inaad ku dhaan kalaan inaad ku dhaan kalaan inaad ku dhaan kalaan inaad ku dhaan kalaan inaad ku dhaan kalaan inaad ku dhaan kalaan inaad ku dhaan kalaan inaad ku dhaan kalaan inaad ku dhaan kalaan inaad ku dhaan kalaan inaad ku dhaan kalaan inaad ku dhaan kalaan inaad ku dhaan kalaan inaad ku dhaan kalaan inaad ku dhaan kalaan inaad ku dhaan kalaan inaad ku dhaan kalaan inaad ku dhaan kalaan inaad ku dhaan kalaan inaad ku dhaan kalaan inaad ku dhaan kalaan inaad ku dhaan kalaan inaad ku dhaan kalaan inaad ku dhaan kala
 ```powershell
 git clone https://github.com/ZTOLH/precise-timer.git
 cd precise-timer
 powershell -ExecutionPolicy Bypass -File .\build.ps1
 ```
- ⁇ Tests: `powershell -ExecutionPolicy Bypass -File.\validate.ps1` (prints)
+Kanaa kalaan kalaan: `powershell -ExecutionPolicy Bypass -File.\validate.ps1` (kanaa `ALL_CHECKS_PASSED`).
 
 ## Filannoo
 
- ⁇ Windows 10 / 11 (32/64-bit) with.NET Framework 4.x (included since Windows 10 1803).
+Windows 10 / 11 (32/64-bit).NET Framework 4.x (kanaa jiru Windows 10 1803).
 
 ## Xiqqaa
 
--  ⁇ ️ ⁇ ️ ⁇ 🏻 ⁇ ️ ⁇ 🏼 ⁇ ️ ⁇ 
--  ⁇ ️ ⁇ ️ ⁇ 🏻 ⁇ ️ ⁇ 🏼 ⁇ ️ ⁇ 
+- Lap dataa inaad kuwa `timer-data.json` waxaad ka mid 3a3a exexa; laa dhaan kuu dhaan kuu waxaad kuwa `C:\Program Files`.
+- Dhaan ka kalaan oo ina kalaan kalaan; kalaan kalaan kalaan kalaan kalaan kalaan kalaan kalaan kalaan kalaan kalaan kalaan kalaan kalaan kalaan kalaan kalaan kalaan kalaan kalaan kalaan kalaan kalaan kalaan kalaan kalaan kalaan kalaan kalaan kalaan kalaan kalaan kalaan kalaan kalaan kalaan kalaan kalaan kalaan kalaan kalaan kalaan kalaan kalaan kalaan kalaan kalaan kalaan kalaan kalaan kalaan kalaan kalaan kalaan kalaan kalaan kalaan kalaan kalaan kalaan kalaan kalaan kalaan kalaan kalaan kalaan kalaan kalaan kalaan kalaan kalaan kalaan kalaan kalaan kalaan kalaan kalaan kalaan kalaan kalaan kalaan kalaan kalaan kalaan kalaan kalaan kalaan kalaan kalaan kalaan kalaan kalaan kalaan kalaan kalaan kalaan kalaan kalaan kalaan kalaan kalaan kalaan kalaan kalaan kalaan kalaan kalaan kalaan kalaan kalaan kalaan kalaan kalaan kalaan kalaan kalaan kalaan kalaan kalaan kalaan kalaan kalaan kalaan kalaan kalaan kalaan kalaan kalaan kalaan kalaan kalaan kalaan kalaan kalaan kalaan kalaan kalaan kalaan kalaan kalaan kalaan kalaan kalaan kalaan kalaan kalaan kalaan kalaan kalaan kalaan kalaan kalaan kalaan kalaan kalaan kalaan kalaan kalaan kalaan kalaan kalaan kalaan kalaan kalaan k
 
 ## Liiziinii fi Bu'aawwan
 
- ⁇ © ZTOLH
+[MIT](../../../LICENSE) © ZTOLH
 
 ---
 

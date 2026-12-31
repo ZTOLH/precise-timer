@@ -1,39 +1,39 @@
 [简体中文](../../../README.md) · [English](../en/README.md) · [한국어](../ko/README.md) · [日本語](../ja/README.md) · [Русский](../ru/README.md) · [Español](../es/README.md) · [Français](../fr/README.md) · [Deutsch](../de/README.md) · [Português](../pt/README.md) · [Italiano](../it/README.md) · [全部 149 种语言 →](../LANGUAGES.md)
 
-# Ixesha elichanekileyo
+# PreciseTimer
 
-Ifayile enye, ephathekayo, engenamathemba emi-millisecond stopwatch yeWindows. I-11 KB exe isebenza ngokucofa kabini kwaye ifuna kuphela eyakhelwe-ngaphakathi.NET Framework 4.x.
+Ukwenza kwa mthetho, umsebenzi, umsebenzi wokuphela kwezimba kwenzelela ya Windows. Ukhulu kwezimba 11 KB amalisa kwenzelela kakhulu kwenzelela, abantu kwenzelela.NET Framework 4.x.
 
 ## Iimpawu
 
-- Umboniso we-millisecond (HH:MM:SS.mmm) onikwe amandla yiStopwatch / QueryPerformanceCounter, ihlaziywa rhoqo nge-8 ms
-- Qalisa / Misa / Qhubeka ngaphandle kokuphulukana nexesha eliqokelelweyo
-- Ukurekhodwa kwee-lap kubonisa zombini ixesha eliqhekekileyo kunye nexesha elipheleleyo, i-lap yakutshanje phezulu
-- Ukusetha kwakhona ngelixa kumisiwe; igcina ngokuzenzekelayo kwi-timer-data.json kwizenzo kunye nokuphuma
+- Ukwenza kwenzelela ya milisekunde (HH:MM:SS.mmm) kwenzelela ya Stopwatch / QueryPerformanceCounter, amalisa kwenzelela 8 ms
+- Ukwenza / Ukuthiwe / Ukuthiwe kakhulu kwenzelela kwenzelelela ya umsebenzi
+- Ukwenza kwenzelela ya mthetho, ukuthi amalisa umsebenzi wokuphela kwenzelela ya umsebenzi, umsebenzi wokuphela kakhulu kakhulu
+- Ukwenza kakhulu kwenzelela; amalisa kwenzelela kwenzelela ya timer-data.json kwenzelela kakhulu kwenzelela
 
 ## Qalisa Ngokukhawuleza
 
-Khuphela i-`PreciseTimer.exe` kwi [Releases] ((https://github.com/ZTOLH/precise-timer/releases) uze ucofe kabini kuyo.
-Yakha ukusuka kumthombo usebenzisa eyakhelwe-ngaphakathi kwiWindows C # compiler (akukho SDK efunekayo):
+Ukwenza `PreciseTimer.exe` kwenzelela ya [Releases](https://github.com/ZTOLH/precise-timer/releases) kakhulu kwenzelela kakhulu
+Ukwenza kwenzelela kwenzelela kwenzelela ya Windows C# (kakhulu kwenzelela kwenzelela ya SDK):
 ```powershell
 git clone https://github.com/ZTOLH/precise-timer.git
 cd precise-timer
 powershell -ExecutionPolicy Bypass -File .\build.ps1
 ```
-Qhuba iimvavanyo zokuziphatha: `powershell -ExecutionPolicy Bypass -File.\validate.ps1` (prints `ALL_CHECKS_PASSED`).
+Ukwenza ukwazi kwenzelela: `powershell -ExecutionPolicy Bypass -File.\validate.ps1` (amalisa `ALL_CHECKS_PASSED`)
 
 ## Iimfuno
 
-I-Windows 10 / 11 (32/64-bit) kunye ne.NET Framework 4.x (ifakiwe ukususela kwi-Windows 10 1803).
+Windows 10 / 11 (32/64-bit) na.NET Framework 4.x (kwenzelela kakhulu kwenzelela ya Windows 10 1803)
 
 ## Amanqaku
 
-- Idatha yelap igcinwe kwi-`timer-data.json` ecaleni kwe-exe; thintela iifolda zokufunda kuphela ezifana ne-`C:\Program Files`.
-- Iwotshi ayisebenzi xa ifestile ivaliwe; ukuvula kwakhona kubuyisela ixesha lokugqibela elidlulileyo kwimeko yokumisa.
+- Ukwenza kwenzelela ya mthetho amalisa kwenzelela ya `timer-data.json` kakhulu kwenzelela kakhulu; amalisa kwenzelela kwenzelela kwenzelela ya `C:\Program Files`
+- Ukwenza amalisa kakhulu kwenzelela kakhulu; ukuthiwe kakhulu kakhulu amalisa umsebenzi wokuphela kakhulu
 
 ## Iilayisensi & iikhredithi
 
-[MIT] ((LICENSE) © ZTOLH
+[MIT](../../../LICENSE) © ZTOLH
 
 ---
 

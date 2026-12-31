@@ -2,19 +2,19 @@
 
 # Umwanya w'ukuri
 
-Ni uburyo bwo guhanahana amakuru bw'amasegonda menshi, bukora ku mpapuro imwe gusa.
+Ni isaha y'isegonda imwe, ikoreshwa na Windows.
 
 ## Ibimenyetso
 
-- Ikigaragaza amasegonda (HH:MM:SS.mmm) gikoreshwa na Stopwatch / QueryPerformanceCounter, gihindurwa buri 8 ms
-- Gutangura / Guhagarika / Gusubiramwo ata gutakaza umwanya w'inyongera
-- Ikiringo cafashwe cerekana umwanya wose n'igihe cose, ikigira vuba kiri hejuru
-- Gusubizaho igihe gihagaze; bica bizigama ku timer-data.json ku bikorwa no gusohoka
+- Ikigaragaza amasegonda (HH:MM:SS.mmm) gikoreshwa na Stopwatch / QueryPerformanceCounter, gisubirwamwo buri masegonda 8
+- Gutangura / Guhagarika / Gusubiramwo ata gutakaza umwanya wuzuye
+- Amajwi y'ikiringo yerekana umwanya wose n'igihe cose, ikiringo giheruka kiri hejuru
+- Gusubizaho mugihe gihagaze; bica vyizigamira muri timer-data.json ku bikorwa no gusohoka
 
 ## Gutangura ningoga
 
-Kuramo `PreciseTimer.exe` kuri [Releases](https://github.com/ZTOLH/precise-timer/releases) maze uce ugakoresha ako kamenyetso.
-Gushira mu buryo bw'isoko ukoresheje Windows C# compiler (nta SDK ikenewe):
+Kuramo `PreciseTimer.exe` kuri [Releases](https://github.com/ZTOLH/precise-timer/releases) hanyuma ukande kabiri.
+Gushira mu buryo bw'isoko ukoresheje Windows C# compiler yubatswe (nta SDK isabwa):
 ```powershell
 git clone https://github.com/ZTOLH/precise-timer.git
 cd precise-timer
@@ -24,16 +24,16 @@ Genzura inyifato: `powershell -ExecutionPolicy Bypass -File.\validate.ps1` (imas
 
 ## Ibisabwa
 
-Windows 10 / 11 (32/64-bit) ifise.NET Framework 4.x (ishirwa mu migwi kuva Windows 10 1803).
+Windows 10 / 11 (32/64-bit) ifise.NET Framework 4.x (yashirwamwo kuva Windows 10 1803).
 
 ## Amanota
 
-- Amakuru y'umurongo abikwa muri `timer-data.json` iruhande ya exe; wirinde amakarata yo gusoma gusa nka `C:\Program Files`.
-- Isaha ntizigenda igihe idirisha ryugaye; gusubira kwugurura bigarukana umwanya uheruka guhera mu gihe c'agacerere.
+- Ibiharuro vy'umurongo w'ibihe bibikwa muri `timer-data.json` iruhande ya exe; niwirinde amadosiye yo gusoma gusa nka `C:\Program Files`.
+- Isaha ntizigenda igihe idirisha ryugaye; gusubira kwugurura irasubiza umwanya wa nyuma wamaze mu gihe c'agacerere.
 
 ## Urutonde rw'ibitabu vy'umutsindo
 
-[MIT]{LICENSE} © ZTOLH
+[MIT](../../../LICENSE) © ZTOLH
 
 ---
 

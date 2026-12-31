@@ -1,39 +1,39 @@
 [简体中文](../../../README.md) · [English](../en/README.md) · [한국어](../ko/README.md) · [日本語](../ja/README.md) · [Русский](../ru/README.md) · [Español](../es/README.md) · [Français](../fr/README.md) · [Deutsch](../de/README.md) · [Português](../pt/README.md) · [Italiano](../it/README.md) · [全部 149 种语言 →](../LANGUAGES.md)
 
-# PreciseTimer-pe g̃uarã
+# PreciseTimer-pe guarã
 
-Peteĩ aranduka'i, peteĩ cronómetro de milisegundo Windows-pe g̃uarã.
+Peteî aranduka'i, portátil, milisegundo cronómetro Windows-pe g̃uarã. Exe 11 KB oñemba'apo clic doble rupive ha oikotevẽ.NET Framework 4.x añónte.
 
 ## Mba'eporã
 
-- Millisegundo-pe ohechauka (HH:MM:SS.mmm) omokyre'ÿva Stopwatch / QueryPerformanceCounter, ombopyahu 8 ms-pe
-- Oñepyrũ / Ojejoko / Oñepyrû jey aravo'ỹre
-- Jehaipyre ohechauka aravo ha aravo pukukue, ipyahuvéva yvate gotyo
-- Emohendajey oñemoĩ aja pausa-pe; auto-salva a timer-data.json umi acción ha salida jave
+- Ojehechauka milisegundo-pe (HH:MM:SS.mmm) omokyre'ÿva Stopwatch / QueryPerformanceCounter, oñembopyahu 8 ms pukukue
+- Oñepyrû / Opytu'u / Oñeha'ãjey aravo oñembyaty'ỹre
+- Jehaipyre ohechaukáva tiempo dividido ha tiempo total, vuelta ipyahuvéva yvate
+- Emoneĩjey oñemoha'ãnga jave; auto-salva a timer-data.json umi acción ha salida-pe
 
 ## Oñepyrũ pya'e
 
-Emboguejy `PreciseTimer.exe` [Releases](https://github.com/ZTOLH/precise-timer/releases) ha eikutu mokõi jey hese.
-Ejapo ñepyrũgui Windows C# compilador omopyendava'ekue (ndaha'éi SDK oñeikotevẽva):
+Emboguejy `PreciseTimer.exe` [Releases](https://github.com/ZTOLH/precise-timer/releases) guive ha eikutu mokõi jey hese.
+Emoheñói ñepyrũgui Windows C# compilator (ndaha'éiva SDK oñeikotevẽva):
 ```powershell
 git clone https://github.com/ZTOLH/precise-timer.git
 cd precise-timer
 powershell -ExecutionPolicy Bypass -File .\build.ps1
 ```
-Ejapo jehecha comportamiento rehegua: `powershell -ExecutionPolicy Bypass -File.\validate.ps1` (oimehína `ALL_CHECKS_PASSED`).
+Ejapo jehapereka comportamiento rehegua: `powershell -ExecutionPolicy Bypass -File.\validate.ps1` (ohai `ALL_CHECKS_PASSED`).
 
 ## Requisitos
 
-Windows 10 / 11 (32/64-bit).NET Framework 4.x ndive (oĩva Windows 10 1803 guive).
+Windows 10 / 11 (32/64-bit).NET Framework 4.x ndive (oikéva Windows 10 1803 guive).
 
 ## Ñemohenda:
 
-- Umi dato lapoguigua oñeñongatu `timer-data.json`-pe exe ykére; ani ojeporu umi carpeta omoñe'ẽ añónteva, ha'eháicha `C:\Program Files`.
+- Lap data oñeñongatu `timer-data.json`-pe exe ykére; anítei ojeporu umi carpeta omoñe'ẽva añónte ha'éva `C:\Program Files`.
 - Aravo'i ndojapói ovetã oñemboty aja; ojeipe'a jey jave, oñemoĩjey aravo ohasa va'ekue pausa-pe.
 
 ## Licencia & Créditos rehegua
 
-[MIT]{\pos (192,220) } © ZTOLH
+[MIT](../../../LICENSE) © ZTOLH
 
 ---
 

@@ -2,34 +2,34 @@
 
 # PreciseTimer
 
-ነጠላ ፋይል ፣ ተንቀሳቃሲ ፣ ዜሮ-መጠን ሚሊሰከንድ ቆጸራ ሰዓት ንዊንዶውስ። 11 ኪባ exe ብ ድርብ-ክሊክ ይሰርሕ ከምኡ'ውን ዝተሃንጸ.NET Framework 4.x ጥራይ እዩ ዘድልዮ።
+የተለያዩ አንድ ሰው እና በተለይ አስተሳሰብ አስፈላጊ ነው በሚስተካከል አስተሳሰብ እና በWindows ውስጥ ነው። 11 KB ከተለያዩ.exe የተቀረበ ነው እና አንድ አስፈላጊ ሰርተኛ አገልግሎት አለው 4.x የ. NET Framework ነው።
 
 ## ባህርያት
 
-- ሚሊሰከንድ (HH:MM:SS.mmm) ብኮምፕዩተር / QueryPerformanceCounter ዝተሓገዘ፡ ኣብ 8 ሰከንድ ዝሕደስ
-- ብዘይ ምጥፍፋእ ናይ ዝተኣከበ ግዜ ጀምር / ኣቋርጽ / ዳግም ተጀምር
-- ናይ ዙር ምዝገባ ንክልቲኡ ግዜን ሓፈሻዊ ግዜን ዘርኢ፣ ኣብ ላዕሊ ዘሎ ሓድሽ ዙር
-- ኣብ ግዜ ምቁራጽ ዳግመ-ምቑራጽ፤ ኣብ ግዜ ስጉምቲን ምውጻእን ናብ timer-data.json ብኡ ንብኡ ይዕቅብ
+- አስተሳሰብ እና በሚስተካከል አስተሳሰብ እና በ8 ms እንደ አስተሳሰብ ያስተካከላል፣ እንደ አስተሳሰብ እና በQueryPerformanceCounter የተመረጡ ነው
+- እንደ አስተሳሰብ እና በሚስተካከል አስተሳሰብ እና በተለይ አስተሳሰብ ያስተካከላል
+- አስተሳሰብ ማስተካከል እና አስተሳሰብ እና አስተሳብ የተለያዩ አስተሳሰብ እና በተለይ አስተሳሰብ ያስተካከላል፣ አስተሳሰብ ያስተካከላል
+- እንደ አስተሳሰብ እና በተለይ አስተሳሰብ ያስተካከላል; እንደ አስተሳሰብ እና በተለይ አስተሳሰብ ያስተካከላል
 
 ## ቀልጢፍካ ምጅማር
 
-`PreciseTimer.exe` ካብ [Releases](https://github.com/ZTOLH/precise-timer/releases) ዳውንሎድ ግበርን ክልተ ግዜ ጠውቕን።
-ነቲ ኣብ Windows C# ዝተሃንጸ ኮምፓይለር ብምጥቃም ካብ ምንጪ ምህናጽ (SDK ኣየድልን):
+`PreciseTimer.exe` እንደ አስተሳሰብ ያስተካከላል [Releases](https://github.com/ZTOLH/precise-timer/releases) እና ከተለያዩ አስተሳሰብ ያስተካከላል
+እንደ አስተሳሰብ እና በተለይ አስተሳሰብ ያስተካከላል እና አስፈላጊ ሰርተኛ አገልግሎት አለው (SDK እንደ አስተሳሰብ ያስተካከላል):
 ```powershell
 git clone https://github.com/ZTOLH/precise-timer.git
 cd precise-timer
 powershell -ExecutionPolicy Bypass -File .\build.ps1
 ```
-ናይ ባህሪ መርመራታት ኣካይዱ፡ `powershell -ExecutionPolicy Bypass -File.\validate.ps1` (`ALL_CHECKS_PASSED` ይሓትም።
+እንደ አስተሳሰብ ያስተካከላል: `powershell -ExecutionPolicy Bypass -File.\validate.ps1` (`ALL_CHECKS_PASSED` ማሳየት ነው)
 
 ## ብቕዓታት
 
-ዊንዶውስ 10 / 11 (32/64-ቢት) ምስ.NET Framework 4.x (ካብ Windows 10 1803 ኣትሒዙ ተኻታቲሉ ኣሎ።
+Windows 10 / 11 (32/64-bit) የ. NET Framework 4.x እና በWindows 10 1803 ውስጥ አለው
 
 ## ትሕዝቶ
 
-- ናይ ላፕ ዳታ ኣብ `timer-data.json` ኣብ ጥቓ እቲ exe እዩ ዝዕቀብ፤ ከም `C:\Program Files` ዝኣመሰሉ ንንባብ ጥራይ ዝኾኑ ፎልደራት ኣወግድ።
-- እቲ መስኮት ተዓጽዩ እንከሎ ሰዓት ኣይሰርሕን እዩ፤ ዳግማይ ምኽፋት ነቲ ናይ መወዳእታ ዝተሓለፈ ግዜ ኣብ ደው ዝበለ ኩነታት ይመልሶ።
+- አስተሳሰብ ማስተካከል ያስተካከላል `timer-data.json` የተለያዩ.exe ይገኛል; እንደ አስተሳሰብ ያስተካከላል በተለይ አስተሳሰብ ያስተካከላል
+- እንደ አስተሳሰብ እና በተለይ አስተሳሰብ ያስተካከላል; እንደ አስተሳሰብ ያስተካከላል
 
 ## ፍቃድ & ክሬዲት
 

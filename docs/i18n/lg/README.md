@@ -1,20 +1,20 @@
 [简体中文](../../../README.md) · [English](../en/README.md) · [한국어](../ko/README.md) · [日本語](../ja/README.md) · [Русский](../ru/README.md) · [Español](../es/README.md) · [Français](../fr/README.md) · [Deutsch](../de/README.md) · [Português](../pt/README.md) · [Italiano](../it/README.md) · [全部 149 种语言 →](../LANGUAGES.md)
 
-# Ekiseera eky'Enjawulo
+# Ekiseera Ekituufu
 
-Ekirungo kya fayiro emu, ekitatambuzibwa, eky'obutalina kyekuusa ku mmisaali ey'omuddiring'anwa mu Windows. Ekiwandiiko kya 11 KB kitambula nga kikwekeddwa emirundi ebiri era kyetaaga.NET Framework 4.x yokka.
+Ekirungo kya fayiro emu, ekitatambuzibwa, eky'obutasalawo ku miliseconds mu Windows. 11 KB exe ekola ku double-click era yeetaaga.NET Framework 4.x yokka.
 
 ## Ebintu
 
-- Ekiragibwa mu mmisaaso (HH:MM:SS.mmm) ekikozesebwa ne Stopwatch / QueryPerformanceCounter, ekijjuddwa buli 8 ms
-- Tandika / Sigalawo / Ddamu nga tolina budde bw'ofiiriddwa
-- Okuwandiika ekitundu nga kulaga ebbanga ery'enjawulo n'ebiseera byonna, ekitundu ekiweddeyo waggulu
-- Okuzzaawo nga wayimiriziddwa; okutaasa butereevu ku timer-data.json ku bikolwa n'okuvaayo
+- Okwolesebwa mu mmisaaso (HH:MM:SS.mmm) nga kukozesebwa ne Stopwatch / QueryPerformanceCounter, okuzzibwamu buli 8 ms
+- Okutandika / Okuyimiriza / Okweyongerayo awatali kufiirwa biseera
+- Okuwandiisa ekitundu nga kulaga ebbanga ly'ekitundu n'ebiseera byonna, ekitundu ekiweddeyo waggulu
+- Okuzzaawo ng'oli mu pause; automatic-saves to timer-data.json on actions and exit
 
 ## Okutandika Amangu
 
 Download `PreciseTimer.exe` okuva ku [Releases](https://github.com/ZTOLH/precise-timer/releases) era okikubeko emirundi ebiri.
-Okuzimba okuva ku nsibuko ng'okozesa Windows C# compiler eyazimbibwawo (tewetaaga SDK):
+Zimba okuva ku nsibuko ng'okozesa Windows C# compiler eyazimbibwawo (tewetaaga SDK):
 ```powershell
 git clone https://github.com/ZTOLH/precise-timer.git
 cd precise-timer
@@ -28,12 +28,12 @@ Windows 10 / 11 (32/64-bit) ne.NET Framework 4.x (eyateekebwawo okuva ku Windows
 
 ## Ebimu ku byo
 
-- Ebikwata ku nkulungo z'omupiira ziteekebwa mu `timer-data.json` okumpi ne exe; weewale ebifo eby'okusoma byokka nga `C:\Program Files`.
-- Essaawa tezitambula ng'oluggya luggalwa; okuggulawo kuzzaawo obudde obwamala mu mbeera ey'okuyimirira.
+- Ebyapa by'omutendera biterekebwa mu `timer-data.json` okumpi ne exe; weewale fayiro ezisoma zokka nga `C:\Program Files`.
+- Ekiseera tekigenda mu maaso ng'oluggya luggaddwa; okuggulawo kuzzaawo obudde obusembayo obuyiseewo mu mbeera ey'okuyimirira.
 
 ## License & Credits
 
-[MIT]{LICENSE} © ZTOLH
+[MIT] ((LICENSE) © ZTOLH
 
 ---
 

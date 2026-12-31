@@ -2,25 +2,25 @@
 
 #  ⁇ ⁇ ⁇ 
 
- ⁇ ️ ⁇ ️ ⁇ 🏻 ⁇ ️ ⁇ 🏼 ⁇ ️ ⁇ 🇪 ⁇ 🇪 ⁇ ️ ⁇ ︎ ⁇ 🇪 ⁇ 🏼 ⁇ 🇪 ⁇ ♂️ ⁇ 🇪 ⁇ 🇪 ⁇ ⁇ 🇪 ⁇ 
+ ⁇ ️ ⁇ ️ ⁇ 🏻 ⁇ ️ ⁇ 🏼 ⁇ ️ ⁇ 🇪 ⁇ 🇪 ⁇ 🏼 ⁇ 🏼 ⁇ 🇪 ⁇ ️ ⁇ ♀️ ⁇ 🏼 ⁇ 🏼 ⁇ ♂️ ⁇ 🏼
 
 ## Cov yam ntxwv
 
--  ⁇ ⁇ ⁇ ( ⁇ ) ⁇ √ ( ⁇ )
--  ⁇ Start / Pause / Resume without loss of accumulated time ( ⁇ )
--  ⁇ ⁇ ⁇ 
--  ⁇ ️ Reset while paused; auto-saves to timer-data.json on actions and exit (Reset while paused); automatically saves to timer data.json (Auto-save to timer-datata.json)
+-  ⁇ (HH:MM:SS.mmm) powered by Stopwatch / QueryPerformanceCounter, refreshed every 8 ms
+-  ⁇ Start / Pause / Resume with no loss of accumulated time
+-  ⁇ ️ ⁇ ️ ⁇ 🏻 ⁇ ️ ⁇ 🏼 ⁇ ️ ⁇ 
+-  ⁇ ️ Reset while paused; auto-saves to timer-data.json on actions and exit (Reset while paused);
 
 ## Ntxiv mus
 
- ⁇ ️ ⁇ ️ ⁇ ⁇ ️ ⁇ 
+ ⁇ `PreciseTimer.exe` from [Releases](https://github.com/ZTOLH/precise-timer/releases) and double-click it.
  ⁇ ️ Build from source using the built-in Windows C# compiler (no SDK required):
 ```powershell
 git clone https://github.com/ZTOLH/precise-timer.git
 cd precise-timer
 powershell -ExecutionPolicy Bypass -File .\build.ps1
 ```
- ⁇ ⁇ ⁇ 
+ ⁇ Tests: `powershell -ExecutionPolicy Bypass -File.\validate.ps1` (prints)
 
 ## Cov kev xav tau
 
@@ -29,7 +29,7 @@ powershell -ExecutionPolicy Bypass -File .\build.ps1
 ## Nqe
 
 -  ⁇ ️ ⁇ ️ ⁇ 🏻 ⁇ ️ ⁇ 🏼 ⁇ ️ ⁇ 
--  ⁇ *■■■■ ■■■■•■■■*■■ ■ ■■■ ■*■■* ■■■* *■■■ •■■■ *■■ ■•■■ ■­■■■ The clock does not run while the window is closed; reopening restores the last elapsed time in paused state.
+-  ⁇ ️ ⁇ ️ ⁇ 🏻 ⁇ ️ ⁇ 🏼 ⁇ ️ ⁇ 
 
 ## Daim ntawv tso cai & Credits
 
