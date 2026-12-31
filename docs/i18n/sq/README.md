@@ -2,34 +2,34 @@
 
 # PreciseTimer
 
-Një timer i përbërë nga një fajl, i përdorshëm, me dependenca zero në millisekonda për Windows. Ekseti i 11 KB funksionon me çift-klik dhe kërkon vetëm Frameworkin.NET 4.x të përbërë.
+Një orë e ndaluar me një skedar, të ngarkuar, zero-dependence millisecond për Windows. 11 KB exe funksionon me dy klik dhe ka nevojë vetëm për të ndërtuar në.NET Framework 4.x.
 
 ## Karakteristikat
 
-- Shfaqja e millisekondave (HH:MM:SS.mmm) nga Stopwatch / QueryPerformanceCounter, aktualizohet çdo 8 ms
-- Starto / Pauso / Përfundim pa humbje të kohës së përshtatshme
-- Regjistrimi i kohës së përshtatshme tregon kohën e përshtatshme dhe kohën totale, me një lap më të vërtetë në të sipër
-- Riktheje gjatë pausimit; ruhet automatikisht në timer-data.json gjatë veprimeve dhe duke shkruar
+- Display millisekund (HH:MM:SS.mmm) i fuqizuar nga Stopwatch / QueryPerformanceCounter, e rinovuar çdo 8 ms
+- Filloni / Pauzoni / Rifillojeni pa humbje të kohës së grumbulluar
+- Regjistrimi i rrotës që tregon të dy kohën e ndarjes dhe totalin e kohës, rrota më e re në krye
+- Rreset ndërsa është i ndalur; automete ruajtje në timer-data.json mbi veprimet dhe daljen
 
 ## Filloni shpejt
 
-Hyni `PreciseTimer.exe` nga [Lëndime](https://github.com/ZTOLH/precise-timer/releases) dhe çift-klikoni atë.
-Krijoni nga origjinali duke përdorur kompilatorin e C# të Windows-it (nuk është e nevojshme SDK):
+Shkarko `PreciseTimer.exe` nga [Reliases](https://github.com/ZTOLH/precise-timer/releases) dhe klikoni dy herë.
+Ndërtoni nga burimi duke përdorur kompilatorin e integruar të Windows C # (nuk kërkohet SDK):
 ```powershell
 git clone https://github.com/ZTOLH/precise-timer.git
 cd precise-timer
 powershell -ExecutionPolicy Bypass -File .\build.ps1
 ```
-Kryej kontrollin e veprimeve: `powershell -ExecutionPolicy Bypass -File.\validate.ps1` (shfaq `ALL_CHECKS_PASSED`).
+Shërbo kontrolle të sjelljes: `powershell -ExecutionPolicy Bypass -File.\validate.ps1` (prints `ALL_CHECKS_PASSED`).
 
 ## Kërkesat
 
-Windows 10 / 11 (32/64 bit) me.NET Framework 4.x (përfshirë nga Windows 10 1803).
+Windows 10 / 11 (32/64-bit) me.NET Framework 4.x (i përfshirë që nga Windows 10 1803).
 
 ## Notat
 
-- Dëshmita e kohës së përshtatshme është ruajtur në `timer-data.json` gjatë eksetit; evitoni folderë me të dhëna të përfshira si `C:\Program Files`.
-- Orari nuk funksionon kur fusha është mbyllur; rikthimi i tij restauron kohën e kaluar në vërtetë në stafin e pausimit.
+- Të dhënat e lap-it ruhen në `timer-data.json` pranë exe; shmangni dosjet vetëm të lexuara si `C:\Program Files`.
+- Koha nuk funksionon kur dritarja është e mbyllur; rihapja rikthehet kohën e kaluar në gjendje të ndërprerë.
 
 ## Licenca & Kredite
 

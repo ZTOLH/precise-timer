@@ -1,35 +1,35 @@
 [简体中文](../../../README.md) · [English](../en/README.md) · [한국어](../ko/README.md) · [日本語](../ja/README.md) · [Русский](../ru/README.md) · [Español](../es/README.md) · [Français](../fr/README.md) · [Deutsch](../de/README.md) · [Português](../pt/README.md) · [Italiano](../it/README.md) · [全部 149 种语言 →](../LANGUAGES.md)
 
-# PreciseTimer
+# Перакладны час
 
-Портатыўны, адзін-файловы, беззаўважаны мілісекундны таймер для Windows. Экэў 11 кб працуе пад дабрым клікаваннем і толькі патрэбна внутраны.NET Framework 4.x.
+Адзін файлавы, портатыўны, нулявая залежнасць мілісекундны гадзінаў для Windows. 11 KB exe працуе на падвойнага клік і толькі патрабуе ўбудаванай.NET Framework 4.x.
 
 ## Асаблівасці
 
-- Дысплеі мілісекундаў (HH:MM:SS.mmm), выкарыстоўвае Stopwatch / QueryPerformanceCounter, апрацоўваецца кожныя 8 мілісекундаў
-- Пачатак / Паўтаванне / Паверхніца без утраты засумляванага часу
-- Адзінка лапаў, якая паказвае і час падзялы, і загальны час, найноўейшы лап на верхнім роўні
-- Сцігненне падчас паўтавання; аўтасахаванне ў файле timer-data.json пад час дзеянняў і выхаду
+- Мілісекундны дысплей (HH:MM:SS.mmm) навакольны Stopwatch / QueryPerformanceCounter, абнаўляецца кожныя 8 мс
+- Пачатак / Паза / Працяг без страты назапашанага часу
+- Запіс круга, які паказвае як раздзяленне часу і агульны час, апошні круг на вяршыні
+- Падставіць, калі пазіцыя; аўтаматычна захавае да timer-data.json на дзеянні і выхад
 
 ## Хутка пачаць
 
-Скарыстайце `PreciseTimer.exe` з [Рэлізах](https://github.com/ZTOLH/precise-timer/releases) і клікніце яго двойным клікаваннем.
-Кампільюйце з дыялкі выкарыстоўваючы внутраны C#-компілятар Windows (не патрэбна SDK):
+Загрузіце `PreciseTimer.exe` з [Releases](https://github.com/ZTOLH/precise-timer/releases) і падвойна націсніце яго.
+Стварэнне з крыніцы з дапамогай убудаванага кампілятара Windows C # (без SDK не патрабуецца):
 ```powershell
 git clone https://github.com/ZTOLH/precise-timer.git
 cd precise-timer
 powershell -ExecutionPolicy Bypass -File .\build.ps1
 ```
-Выканайце размовныя тэсты: `powershell -ExecutionPolicy Bypass -File.\validate.ps1` (выводзіць `ALL_CHECKS_PASSED`).
+Выканайце паводзіны праверкі: `powershell -ExecutionPolicy Bypass -File.\validate.ps1` (выкладкі `ALL_CHECKS_PASSED`).
 
 ## Патрабаванні
 
-Windows 10 / 11 (32/64-рыт) з.NET Framework 4.x (уключаецца з Windows 10 1803).
+Windows 10 / 11 (32/64-біт) з.NET Framework 4.x (уключаны з Windows 10 1803).
 
 ## Запісы
 
-- Дадзеныя лапаў зберажаны ў `timer-data.json` разам з экэў; убачыць папкі, якія маюць статус "толькі для чытання", такія як `C:\Program Files`.
-- Калі віднае працягваецца, калі віднае закрыта; перазапусканне восстанавляе папярэдні час выкарыстання ў стане паўтавання.
+- Дадзеныя лапа захоўваюцца ў `timer-data.json` побач з exe; пазбягайце толькі чытальных тэкставых пап, такіх як `C:\Program Files`.
+- Гадзіннік не працуе, калі акно зачынены; аднаўленне адновіць апошні час у пазіцыйным стане.
 
 ## Ліцэнзія & крэдыты
 

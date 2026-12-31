@@ -2,34 +2,34 @@
 
 # PreciseTimer
 
-Un rellotge de milisegons en un fitxer, portàtil i sense dependències per a Windows. L'executable de 11 KB es pot executar amb un doble clic i només necessita el Framework.NET 4.x integrat.
+Un rellotge de parada de mil·lins de seccions de zero dependència per a Windows.
 
 ## Característiques
 
-- Mostrat en milisegons (HH:MM:SS.mmm) basat en Stopwatch / QueryPerformanceCounter, actualitzat cada 8 ms
-- Iniciar / pausar / continuar sense pèrdua de temps acumulat
-- Registre de laps que mostra tant el temps de cada segment com el total, amb el laps més recent al davant
-- Resetear mentre està pausat; es desa automàticament a timer-data.json en accions i sortida
+- Display de mil·lisegundes (HH:MM:SS.mmm) alimentat per Stopwatch / QueryPerformanceCounter, actualitzat cada 8 ms
+- Inici / Pausa / Reiniciació sense pèrdua de temps acumulat
+- Gravació de torn mostrant tant el temps dividit com el temps total, la rodada més recent en la part superior
+- Reset mentre es posa en pausa; salva automàticament a timer-data.json sobre accions i sortida
 
 ## Un començament ràpid
 
-Baixa `PreciseTimer.exe` des de [Releases](https://github.com/ZTOLH/precise-timer/releases) i fes un doble clic sobre ell.
-Compila de font utilitzant el compilador C# integrat de Windows (sense necessitat d'SDK):
+Descarrega `PreciseTimer.exe` de [Releases](https://github.com/ZTOLH/precise-timer/releases) i fai doble clic.
+Construir des de la font utilitzant el compilador Windows C# incorporat (no es requereix SDK):
 ```powershell
 git clone https://github.com/ZTOLH/precise-timer.git
 cd precise-timer
 powershell -ExecutionPolicy Bypass -File .\build.ps1
 ```
-Executa comprovacions de comportament: `powershell -ExecutionPolicy Bypass -File.\validate.ps1` (imprimeix `ALL_CHECKS_PASSED`).
+Exercir controls de comportament: `powershell -ExecutionPolicy Bypass -File.\validate.ps1` (impreses `ALL_CHECKS_PASSED`).
 
 ## Requisits
 
-Windows 10 / 11 (32/64 bits) amb Framework.NET 4.x (inclòs des de Windows 10 1803).
+Windows 10 / 11 (32/64 bits) amb.NET Framework 4.x (inclosos des de Windows 10 1803).
 
 ## Notes
 
-- Los dades del laps es guarden a `timer-data.json` al costat de l'executable; evita carpetes de lectura solament com `C:\Program Files`.
-- El rellotge no funciona quan la finestra està tancada; obrir-la de nou restaura el temps acumulat en estat pausat.
+- Les dades de l'àrea són emmagatzemades en `timer-data.json` al costat de l'exe; evita carregadors només per llegir com `C:\Program Files`.
+- L'horari no corre mentre la finestra està tancada; tornar a obrir restaure el passat temps en estat pausat.
 
 ## Licència i crèdits
 

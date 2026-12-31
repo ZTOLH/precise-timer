@@ -2,34 +2,34 @@
 
 # PreciseTimer
 
-Millisecond stopwatch portabil, singel-fil, jeweż, li jkunu l-ħajt tal-karatteristika f’Windows. Il-karatteristika 11 KB jirrun fuq dawk il-klik u jgħidu l-.NET Framework 4.x kif jgħidu.
+Il-miltisekondi tal-għada li jmiss għall-Windows. 11 KB exe jaħdem fuq klikk doppju u jeħtieġ biss il-.NET Framework 4.x mibni.
 
 ## Karatteristiċi
 
-- Is-siġġa tal-millisekondi (HH:MM:SS.mmm) basejtra fuq Stopwatch / QueryPerformanceCounter, jirrun ġewwa 8 ms
-- Iż-żewġ li jkunu l-ħajt tal-karatteristika f’Windows. Il-karatteristika 11 KB jirrun fuq dawk il-klik u jgħidu l-.NET Framework 4.x kif jgħidu.
-- Iż-żewġ li jkunu l-ħajt tal-karatteristika f’Windows. Il-karatteristika 11 KB jirrun fuq dawk il-klik u jgħidu l-.NET Framework 4.x kif jgħidu.
-- Iż-żewġ li jkunu l-ħajt tal-karatteristika f’Windows. Il-karatteristika 11 KB jirrun fuq dawk il-klik u jgħidu l-.NET Framework 4.x kif jgħidu.
+- Displaj ta' millisekondi (HH:MM:SS.mmm) mgħobbi minn Stopwatch / QueryPerformanceCounter, imġedded kull 8 ms
+- Bidu / Pausa / Żomm lura mingħajr telf ta ' ħin akkumulat
+- Rekordjar tar-rota li juri kemm iż-żmien maqsum kif ukoll iż-żmien totali, l-aħħar ġurnata fuq il-quddiem
+- Is-sett ta 'l-ġdid waqt li jkun imwaqqaf; awtomatikament isalva għal timer-data.json fuq azzjonijiet u t-tneħħija
 
 ## Bidu malajr
 
-Jkunu `PreciseTimer.exe` minn [Releases](https://github.com/ZTOLH/precise-timer/releases) u jkunu il-klik fuq ikkun.
-Iż-żewġ li jkunu l-ħajt tal-karatteristika f’Windows. Il-karatteristika 11 KB jirrun fuq dawk il-klik u jgħidu l-.NET Framework 4.x kif jgħidu.
+Inniżżel `PreciseTimer.exe` minn [Releases](https://github.com/ZTOLH/precise-timer/releases) u ikklikkja darbtejn fuqha.
+Ibni mill- sors bl- użu tal- kumpilatur C # ta ' Windows inkorporat (mhux meħtieġ SDK):
 ```powershell
 git clone https://github.com/ZTOLH/precise-timer.git
 cd precise-timer
 powershell -ExecutionPolicy Bypass -File .\build.ps1
 ```
-Iż-żewġ li jkunu l-ħajt tal-karatteristika f’Windows. Il-karatteristika 11 KB jirrun fuq dawk il-klik u jgħidu l-.NET Framework 4.x kif jgħidu.
+Iġarr kontrolli tal-imġiba: `powershell -ExecutionPolicy Bypass -File.\validate.ps1` (it-tip ta' stampa `ALL_CHECKS_PASSED`).
 
 ## Rekwiżiti
 
-Windows 10 / 11 (32/64-bit) bil-ħajt tal-karatteristika f’Windows. Il-karatteristika 11 KB jirrun fuq dawk il-klik u jgħidu l-.NET Framework 4.x kif jgħidu.
+Windows 10 / 11 (32/64-bit) b'.NET Framework 4.x (inkluż minn Windows 10 1803).
 
 ## Noti
 
-- Il-dati tal-lap jikbru f’`timer-data.json` b’kunzija il-karatteristika; jkunu ġewwa ħajt tal-karatteristika kif jgħidu.
-- Il-karatteristika jirrun kif jgħidu l-ħajt tal-karatteristika f’Windows. Il-karatteristika 11 KB jirrun fuq dawk il-klik u jgħidu l-.NET Framework 4.x kif jgħidu.
+- Id-dejta tal-lap tinħażen f'`timer-data.json` viċin l-exe; evita folders li jinqraw biss bħal `C:\Program Files`.
+- Il- siegħa ma timxix waqt li l- finestra tkun magħluqa; jekk tiftaħ mill- ġdid, dan jirrestawra l- aħħar ħin li għadda fi stat taʼ pausa.
 
 ## Il-liċenzja u l-krediti
 
