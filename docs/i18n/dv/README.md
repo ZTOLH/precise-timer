@@ -1,39 +1,39 @@
 [简体中文](../../../README.md) · [English](../en/README.md) · [한국어](../ko/README.md) · [日本語](../ja/README.md) · [Русский](../ru/README.md) · [Español](../es/README.md) · [Français](../fr/README.md) · [Deutsch](../de/README.md) · [Português](../pt/README.md) · [Italiano](../it/README.md) · [全部 149 种语言 →](../LANGUAGES.md)
 
-# ސީދާވަގުތު
+#  ⁇ ⁇ ⁇ 
 
-ވައިންޑޯސްއަށްޓަކައި އެއްފަހަރާ ބޭނުންކުރެވޭ، އުފުލޭނެ، ސުންކު-އަހުލުވެރި މިލިސިކުންތުގެ ސްޓޮޕްވޯޗެކެވެ. ދެފަހަރު ޓަކިދިނުމުން 11KB ގެ exe ހިންގައި އަދި އެކަމަށް ބޭނުންވާނީ ބިލްޓްއިން.NET Framework 4.x އެވެ.
+ ⁇ ️ ⁇ ️ ⁇ 🏻 ⁇ ️ ⁇ 🏼 ⁇ ️ ⁇ 🇪 ⁇ 🇪 ⁇ ️ ⁇ ︎ ⁇ 🇪 ⁇ 🏼 ⁇ 🇪 ⁇ ♂️ ⁇ 🇪 ⁇ 🇪 ⁇ ⁇ 🇪 ⁇ 
 
 ## ސިފަތައް
 
-- މިލިސިކުންތުގެ ރެކޯޑް (HH:MM:SS.mmm) Stopwatch / QueryPerformanceCounter އިން ހިންގާ، ކޮންމެ 8 މިނިޓަކުން އަލުން ފަށައިގަންނަ
-- ފެށުން / ތަޅުލުން / އެއްކުރި ވަގުތު ގެއްލުމެއްނެތި ކުރިޔަށް ގެންދިއުން
-- ލެޕް ރިކޯޑިން، ބައިބައިވުމުގެ ވަގުތު އަދި ޖުމްލަވަގުތު ދެމެދަށް ދައްކައިދެއެވެ. އެންމެފަހުން ލެވުނު ލޭޕުތައް މަތީގައެވެ
-- ތަޅުލެވިފައިވާއިރު އަލުން ފަށައިގަންނަށެވެ. މަސައްކަތްތައް ކުރުމާއި އަދި ނުކުތުމުގައި timer-data.json އަށް އަތްޕުޅުން ރައްކާކުރެވެއެވެ
+-  ⁇ ⁇ ⁇ ( ⁇ ) ⁇ √ ( ⁇ )
+-  ⁇ Start / Pause / Resume without loss of accumulated time ( ⁇ )
+-  ⁇ ⁇ ⁇ 
+-  ⁇ ️ Reset while paused; auto-saves to timer-data.json on actions and exit (Reset while paused); automatically saves to timer data.json (Auto-save to timer-datata.json)
 
 ## އަވަސް ފެށުން
 
-`PreciseTimer.exe` [Releases](https://github.com/ZTOLH/precise-timer/releases) އިން ޑައުންލޯޑްކޮށް ދެފަހަރު އެއަށް ޓަކިދީބަލާށެވެ.
-ވުޖޫދަށް ގެނެވުނު ވިންޑޯސް C# ކޮމްޕިލޭޓަރު ބޭނުންކޮށްގެން (SDK އެއް ނުހުރެ):
+ ⁇ ️ ⁇ ️ ⁇ ⁇ ️ ⁇ 
+ ⁇ ️ Build from source using the built-in Windows C# compiler (no SDK required):
 ```powershell
 git clone https://github.com/ZTOLH/precise-timer.git
 cd precise-timer
 powershell -ExecutionPolicy Bypass -File .\build.ps1
 ```
-އަމަލުތައް ބެއްލެވުން ހިންގާށެވެ: `powershell -ExecutionPolicy Bypass -File.\validate.ps1` (`ALL_CHECKS_PASSED` ލިޔެފައި)
+ ⁇ ⁇ ⁇ 
 
 ## ބޭނުންތެރިކަން
 
-.NET Framework 4.x (ވިންޑޯސް 10 1803 އިން ފެށިގެން ހިމެނޭ) އާއިއެކު ވިންޑްއުއިޒް 11 / 12 (32/64-ބިޓް).
+ ⁇ Windows 10 / 11 (32/64-bit) with.NET Framework 4.x (included since Windows 10 1803).
 
 ## ލިއުންތައް
 
-- Lap ޑޭޓާ `timer-data.json` ގައި exe އާ ކައިރީގައި ރައްކާކުރެވެއެވެ. `C:\Program Files` ފަދަ ކިޔަވަން-ހަމައެކަނި ފޮލްޑަރުތައް ދުރުކުރާށެވެ.
-- ވައިންޑޯ ބަންދުކޮށްފައި ހުންނައިރު، ގުރުއަތުލުން ނުހިނގާނެއެވެ. އަލުން ހުޅުވުމުން މެދުކަނޑާލާފައި އޮތް ހާލަތުގައި ފާއިތުވި އެންމެފަހުންވީ ވަގުތު އަނބުރާ ގެންނަވާނެތެވެ.
+-  ⁇ ️ ⁇ ️ ⁇ 🏻 ⁇ ️ ⁇ 🏼 ⁇ ️ ⁇ 
+-  ⁇ *■■■■ ■■■■•■■■*■■ ■ ■■■ ■*■■* ■■■* *■■■ •■■■ *■■ ■•■■ ■­■■■ The clock does not run while the window is closed; reopening restores the last elapsed time in paused state.
 
 ## ހުއްދައާއި، ޘަވާބު
 
-[MIT](../../../LICENSE) © ޒުތައުލް
+ ⁇ © ZTOLH
 
 ---
 
