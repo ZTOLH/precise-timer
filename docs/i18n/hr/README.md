@@ -1,35 +1,35 @@
 [简体中文](../../../README.md) · [English](../en/README.md) · [한국어](../ko/README.md) · [日本語](../ja/README.md) · [Русский](../ru/README.md) · [Español](../es/README.md) · [Français](../fr/README.md) · [Deutsch](../de/README.md) · [Português](../pt/README.md) · [Italiano](../it/README.md) · [全部 149 种语言 →](../LANGUAGES.md)
 
-# Precizni tajmer
+# PreciseTimer
 
-Jednostavan, prenosiv, milisekundni kronometar za Windows.
+Jedno-datotekovni, portabilan, bez ovisnosti o bibliotekama milisekundni sat za Windows. Izvršni program od 11 KB pokreće se s dvostrikom i zahtijeva samo ugrađeni.NET Framework 4.x.
 
 ## Označenja
 
-- Prikaz milisekundi (HH:MM:SS.mmm) pokreće Stopwatch / QueryPerformanceCounter, osvežava se svakih 8 ms
-- Nastavljanje bez gubitka vremena
-- Snimak krugova koji prikazuje i razdvojeno vrijeme i ukupno vrijeme, najnovije krugove na vrhu
-- Reset dok je na pauzi; automatski čuva u timer-data.json na akcije i izlaza
+- Prikaz u milisekundama (HH:MM:SS.mmm) osnovan na Stopwatch / QueryPerformanceCounter, ažurirano svakih 8 ms
+- Pokretanje / pauiranje / nastavak bez gubitka akumulirane vremenske vrijednosti
+- Snimljenje pojedinačnih vremenskih intervala koji prikazuje i vrijeme razmaka, i ukupno vrijeme, najnoviji interval na vrhu
+- Poništavanje dok je sat pauiran; automatsko spremanje u datoteku timer-data.json pri izvršenju akcija i pri izlasku
 
 ## Brz početak
 
-Preuzmite `PreciseTimer.exe` iz [Releases] ((https://github.com/ZTOLH/precise-timer/releases) i dvaput kliknite na njega.
-Izradite iz izvora koristeći ugrađeni Windows C # kompajler (ne zahtijeva SDK):
+Preuzmite `PreciseTimer.exe` s [Ispuštanja](https://github.com/ZTOLH/precise-timer/releases) i dvostruki klik na njega.
+Izradite iz izvora koristeći ugrađeni C# kompajler za Windows (bez potrebe za SDK):
 ```powershell
 git clone https://github.com/ZTOLH/precise-timer.git
 cd precise-timer
 powershell -ExecutionPolicy Bypass -File .\build.ps1
 ```
-Provjeriti ponašanje: `powershell -ExecutionPolicy Bypass -File.\validate.ps1` (izlazi `ALL_CHECKS_PASSED`).
+Pokrenite provjere ponašanja: `powershell -ExecutionPolicy Bypass -File.\validate.ps1` (ispisuje `ALL_CHECKS_PASSED`).
 
 ## Zahtjevi
 
-Windows 10 / 11 (32/64-bit) s.NET Frameworkom 4.x (uključen od Windows 10 1803).
+Windows 10 / 11 (32/64-bit) s.NET Framework 4.x (uključen od Windows 10 1803).
 
 ## Unimka
 
-- Podaci o krugu pohranjeni su u `timer-data.json` pored exe-a; izbjegavajte mape za samo čitanje kao što je `C:\Program Files`.
-- Sat ne radi dok je prozor zatvoren; ponovno otvaranje vraća posljednje proteklo vrijeme u stanju pauze.
+- Podaci o pojedinačnim vremenskim intervalima se čuvaju u `timer-data.json` pored izvršnog programa; izbjegavajte složene mape koje imaju opciju samo za čitanje, poput `C:\Program Files`.
+- Sat ne radi kada je prozor zatvoren; ponovno otvaranje vodi do vraćanja prethodno izvršenog vremena u stanju pauiranja.
 
 ## Licencje i krediti
 
