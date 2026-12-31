@@ -2,19 +2,19 @@
 
 # PreciseTimer
 
-Prijenosna štoperica u milisekundama bez ovisnosti o jednoj datoteci za Windows. 11 KB exe pokreće se dvostrukim klikom i treba samo ugrađeni.NET Framework 4.x.
+Jedno-datotekovni, portabilan, bez ovisnosti o bibliotekama milisekundni sat za Windows. Izvršni program od 11 KB pokreće se s dvostrikom i zahtijeva samo ugrađeni.NET Framework 4.x.
 
 ## Označenja
 
-- Prikaz milisekundi (HH:MM:SS.mmm) pokreće Štoperica / QueryPerformanceCounter, osvježava se svakih 8 ms
-- Pokretanje/pauziranje/nastavak bez gubitka akumuliranog vremena
-- Snimanje kruga koje prikazuje međuvrijeme i ukupno vrijeme, najnoviji krug na vrhu
-- Poništi tijekom pauze; automatsko spremanje u timer-data.json pri radnjama i izlazu
+- Prikaz u milisekundama (HH:MM:SS.mmm) osnovan na Stopwatch / QueryPerformanceCounter, ažurirano svakih 8 ms
+- Pokretanje / pauiranje / nastavak bez gubitka akumulirane vremenske vrijednosti
+- Snimljenje pojedinačnih vremenskih intervala koji prikazuje i vrijeme razmaka, i ukupno vrijeme, najnoviji interval na vrhu
+- Poništavanje dok je sat pauiran; automatsko spremanje u datoteku timer-data.json pri izvršenju akcija i pri izlasku
 
 ## Brz početak
 
-Preuzmite `PreciseTimer.exe` s [Izdanja](https://github.com/ZTOLH/precise-timer/releases) i dvaput kliknite na njega.
-Izgradite iz izvora koristeći ugrađeni Windows C# kompajler (nije potreban SDK):
+Preuzmite `PreciseTimer.exe` s [Ispuštanja](https://github.com/ZTOLH/precise-timer/releases) i dvostruki klik na njega.
+Izradite iz izvora koristeći ugrađeni C# kompajler za Windows (bez potrebe za SDK):
 ```powershell
 git clone https://github.com/ZTOLH/precise-timer.git
 cd precise-timer
@@ -24,12 +24,12 @@ Pokrenite provjere ponašanja: `powershell -ExecutionPolicy Bypass -File.\valida
 
 ## Zahtjevi
 
-Windows 10 / 11 (32/64-bitni) s.NET Framework 4.x (uključen od Windows 10 1803).
+Windows 10 / 11 (32/64-bit) s.NET Framework 4.x (uključen od Windows 10 1803).
 
 ## Unimka
 
-- Podaci o krugu pohranjeni su u `timer-data.json` pored exe; izbjegavajte mape samo za čitanje kao što je `C:\Program Files`.
-- Sat ne radi dok je prozor zatvoren; ponovno otvaranje vraća zadnje proteklo vrijeme u stanju pauze.
+- Podaci o pojedinačnim vremenskim intervalima se čuvaju u `timer-data.json` pored izvršnog programa; izbjegavajte složene mape koje imaju opciju samo za čitanje, poput `C:\Program Files`.
+- Sat ne radi kada je prozor zatvoren; ponovno otvaranje vodi do vraćanja prethodno izvršenog vremena u stanju pauiranja.
 
 ## Licencje i krediti
 

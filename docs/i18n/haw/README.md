@@ -2,34 +2,34 @@
 
 # PreciseTimer
 
-He faila hoʻokahi, ka mea lawe lima, ke kū'ē i nā milliseconds no Windows. Hoʻokō ʻia ka 11 KB exe ma kahi kaomi-kaomi a pono wale nō ka NET Framework 4.x i kūkulu ʻia.
+Pōpō kēlā, pōpō kēlā, e mālama i ka hōʻi, i ka wā holo i lē, i ka 11 KB e hōʻi ai i ka pōpō, ma ka.NET Framework 4.x
 
 ## Nā Hiʻohiʻona
 
-- Ka hōʻike milisecond (HH: MM: SS.mmm) i hoʻoulu ʻia e Stopwatch / QueryPerformanceCounter, hou ʻia kēlā me kēia 8 ms
-- Hoʻomaka / Pau / Hou me ka ʻole o ka nalowale o ka manawa i hoʻopaʻa ʻia
-- Hoʻoili lap e hōʻike ana i ka manawa hoʻokae a me ka manawa holomua, ka lā hou loa ma luna
-- Hoʻohou i ka wā hoʻopau; e mālama mau ana i ke kauoha-data.json ma nā hana a me ka hōʻea
+- Pōpō i ka hōʻi (HH:MM:SS.mmm) i ka pōpō i ka hōʻi, i ka pōpō i ka hōʻi, i ka 8 ms
+- Pōpō, pālā, i ka hōʻi i ka hōʻi, i ka hōʻi i ka hōʻi
+- Pōpō i ka hōʻi i ka hōʻi, i ka hōʻi i ka hōʻi, i ka hōʻi i ka hōʻi
+- Pālā i ka hōʻi; pālā i ka hōʻi i ka hōʻi i ka hōʻi
 
 ## Ka hoʻomaka wikiwiki
 
-Hoʻoiho `PreciseTimer.exe` mai [Releases] (https://github.com/ZTOLH/precise-timer/releases) a kaomi ʻelua iā ia.
-Hoʻokumu mai ka pūnaehana e hoʻohana ana i ka Windows C # compiler (ʻaʻohe SDK e pono ai):
+Pōpō `PreciseTimer.exe` i [Releases](https://github.com/ZTOLH/precise-timer/releases) ma ka pōpō i ka hōʻi
+Pōpō i ka hōʻi i ka hōʻi, i ka hōʻi i ka hōʻi (e mālama i ka pōpō i ka hōʻi)
 ```powershell
 git clone https://github.com/ZTOLH/precise-timer.git
 cd precise-timer
 powershell -ExecutionPolicy Bypass -File .\build.ps1
 ```
-Hoʻokō i nā hōʻike hoʻomanawanui: `powershell -ExecutionPolicy Bypass -File.\validate.ps1` (hopu `ALL_CHECKS_PASSED`).
+Pōpō i ka hōʻi: `powershell -ExecutionPolicy Bypass -File.\validate.ps1` (pōpō `ALL_CHECKS_PASSED`)
 
 ## Nā pono
 
-Windows 10 / 11 (32/64-bit) me ka.NET Framework 4.x (i hoʻohui ʻia mai ka Windows 2018).
+Windows 10 / 11 (32/64-bit) ma ka.NET Framework 4.x (mālama i ka Windows 10 1803)
 
 ## Nā Mana
 
-- Hoʻouna ʻia ka ʻike lap i `timer-data.json` ma kahi o ka exe; e pale aku i nā pūnāwai heluhelu wale nō, pēlā no ka `C:\Program Files`.
-- ʻAʻole e holo ka hola i ka wā i pani ai ka papahele; ke wehe hou nei, ho'ōla ia i ka manawa hope loa i hala ma ka moku'āina pau.
+- Ka hōʻi i ka hōʻi i `timer-data.json` i ka pōpō; e mālama i ka hōʻi i ka hōʻi
+- Ka hōʻi e mālama i ka hōʻi i ka hōʻi; ka hōʻi i ka hōʻi i ka hōʻi i ka hōʻi
 
 ## Kaʻana like & Credits
 

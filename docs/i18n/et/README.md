@@ -2,34 +2,34 @@
 
 # PreciseTimer
 
-Ühe failiga kaasaskantav, nullsõltuvusega millisekundite stopper Windowsi jaoks. 11 KB exe töötab topeltklõpsuga ja vajab ainult sisseehitatud.NET Framework 4.x.
+Üksfailine, lihtsalt kasutatav, null-ühtegi sõltuvusga millisekundite kella Windowsi jaoks. 11 KB.exe töötab kahes korda klõpsamisel ja vajab sisestatud.NET Framework 4.x.
 
 ## Eesmärgid
 
-- Millisekundite ekraan (HH:MM:SS.mmm), mida toidab stopper / QueryPerformanceCounter, värskendatakse iga 8 ms järel
-- Käivitage / peatage / jätkake kogunenud aega kaotamata
-- Ringisalvestus, mis näitab nii vaheaega kui ka koguaega, uusim ring peal
-- Lähtesta peatatud ajal; salvestab toimingute ja väljumise korral automaatselt faili timer-data.json
+- Millisekundite kuvamine (HH:MM:SS.mmm) Stopwatch / QueryPerformanceCounter toetab, uuendatakse iga 8 ms
+- Alustamine / Pausimine / Jätkamine ilma mitte kogutud aja kahjustusteta
+- Lap andmed kuvavad kaheksa ajakohaga ning kogu aja, uusim lap üleval
+- Reset on võimalik pausis; automaatne salvestamine faili timer-data.json toetab tegevuste ja väljastamise ajal
 
 ## Kiire algus
 
-Laadige `PreciseTimer.exe` alla jaotisest [Releases] (https://github.com/ZTOLH/precise-timer/releases) ja topeltklõpsake seda.
-Ehitage allikast, kasutades sisseehitatud Windowsi C# kompilaatorit (SDK-d pole vaja):
+Laadige `PreciseTimer.exe` [Lahendused](https://github.com/ZTOLH/precise-timer/releases) kaudu ja klõpsake sellele.
+Koodi loomine allikast kasutades sisestatud Windows C# koodiloomine (vajalik SDK ei ole):
 ```powershell
 git clone https://github.com/ZTOLH/precise-timer.git
 cd precise-timer
 powershell -ExecutionPolicy Bypass -File .\build.ps1
 ```
-Käivitage käitumiskontrollid: `powershell -ExecutionPolicy Bypass -File.\validate.ps1` (prindib `ALL_CHECKS_PASSED`).
+Käivita käitumise kontroll: `powershell -ExecutionPolicy Bypass -File.\validate.ps1` (kuvab `ALL_CHECKS_PASSED`).
 
 ## Nõuded
 
-Windows 10/11 (32/64-bitine) koos.NET Framework 4.x-ga (kaasas alates Windows 10 1803).
+Windows 10 / 11 (32/64-bit).NET Framework 4.x (sissehoidud Windows 10 1803 alguses).
 
 ## Märkused
 
-- Ringiandmed salvestatakse `timer-data.json`-sse exe kõrval; vältige kirjutuskaitstud kaustu, nagu `C:\Program Files`.
-- Kell ei tööta, kui aken on suletud; taasavamine taastab viimase kulunud aja peatatud olekus.
+- Lap andmed on salvestatud `timer-data.json` kõrval.exe failiga; vältige lugemiseks ainult loetavate kataloogi, näiteks `C:\Program Files`.
+- Kella töötmise aeg on lõppu, kui akna on sulgutud; uuesti avatud tagasikäivitab viimase ajaluse aja pausis.
 
 ## Litsents ja krediidid
 

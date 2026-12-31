@@ -2,34 +2,34 @@
 
 # PreciseTimer
 
-Stopuaireadóir aon-chomhad, iniompartha, milleasoicindí le haghaidh Windows. Ritheann an exe 11 KB ar dúbailte-cliceáil agus is gá ach an ionsuite i. NET Framework 4.x.
+Céad chlár, tóir, agus baint agus díreach, i nGaeilge, chun aon mód ar fáil le Windows. Tá an exe 11 KB ag iarraidh agus ina bhfuil.NET Framework 4.x i gceart.
 
 ## Features
 
-- Taispeántas millisecond (HH:MM:SS.mmm) faoi thiomáint ag Stopwatch / QueryPerformanceCounter, arna athnuachan gach 8 ms
-- Tosaigh / Sos / Atosaigh gan aon chailliúint ama carntha
-- Taifeadadh glúine a thaispeánann an t-am scoilte agus an t-am iomlán, an lap is nuaí ar an mbarr
-- Athshocraigh agus é ar sos; sábhálann uathoibríoch chuig timer-data.json ar ghníomhartha agus scoir
+- Céad chlár (HH:MM:SS.mmm) agus baint ag Stopwatch / QueryPerformanceCounter, ina cheann ar 8 ms
+- Baint, páistí, agus fáil ar fáil le chéad chlár
+- Céad chlár agus baint agus baint, agus an chéad chlár i dtí an chéad
+- Páistí agus fáil ar fáil; fós aon chéad chlár ar fáil agus fáil ar fáil le timer-data.json
 
 ## Tosaíocht Ceart
 
-Íoslódáil `PreciseTimer.exe` ó [Eisiúintí] (https://github.com/ZTOLH/precise-timer/releases) agus cliceáil faoi dhó air.
-Tóg ón bhfoinse ag baint úsáide as tiomsaitheoir Windows C# ionsuite (níl SDK ag teastáil):
+Cuir `PreciseTimer.exe` i gceart ó [Releases](https://github.com/ZTOLH/precise-timer/releases) agus iarraidh go bhfuil an chéad chlár.
+Baint ar fáil le an chéad chlár Windows C# (ní mór SDK):
 ```powershell
 git clone https://github.com/ZTOLH/precise-timer.git
 cd precise-timer
 powershell -ExecutionPolicy Bypass -File .\build.ps1
 ```
-Rith seiceálacha iompraíochta: `powershell -ExecutionPolicy Bypass -File.\validate.ps1` (priontaí `ALL_CHECKS_PASSED`).
+Baint ar fáil le cinn: `powershell -ExecutionPolicy Bypass -File.\validate.ps1` (fós `ALL_CHECKS_PASSED`).
 
 ## Requirements
 
-Windows 10 / 11 (32/64-bit) le.NET Framework 4.x (san áireamh ó Windows 10 1803).
+Windows 10 / 11 (32/64-bit) le.NET Framework 4.x (fós i gceart ó Windows 10 1803).
 
 ## Nótaí
 
-- Stóráiltear sonraí glúine i `timer-data.json` in aice leis an exe; seachain fillteáin inléite amháin ar nós `C:\Program Files`.
-- Ní ritheann an clog agus an fhuinneog dúnta; athosclaítear an t-am deireanach atá caite i staid shosaithe.
+- Tá an chéad chlár i `timer-data.json` ar fáil le an chéad chlár; bain úsáid ar fáil ar fáil, mar `C:\Program Files`.
+- Tá an cearr ag iarraidh i nGaeilge; fós aon chéad chlár agus fáil ar fáil le chéad chlár.
 
 ## Ceadúnas & Creidtí
 

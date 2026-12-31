@@ -2,38 +2,38 @@
 
 # PreciseTimer
 
-Windows üçin bir faýlly, göçme, nola bagly millisekunt sekundomer. 11 KB exe iki gezek basmak bilen işleýär we diňe gurlan.NET Framework 4.x.
+Windows üçin tek fayl, portabil, sıfır ehtiyacın millisecond saatçısı. 11 KB exe double-click bilen 4.x.NET Framework 4.x bilen.
 
 ## Öňki aýratynlyklar
 
-- Stopwatch / QueryPerformanceCounter bilen işleýän millisekunt displeýi (HH: MM: SS.mmm) her 8 ms-de täzelenýär.
-- Toplanan wagtyňyzy ýitirmän başlaň / duruzyň / dowam etdiriň
-- Bölünen wagty we jemi wagty görkezýän aýlaw ýazgysy, ýokarsynda iň täze aýlaw
-- Arakesmede täzeden düzmek; hereketler we çykyşlar boýunça timer-data.json-a awtomatiki tygşytlaýar
+- Millisecond törä (HH:MM:SS.mmm) Stopwatch / QueryPerformanceCounter bilen, her 8 ms yenilener.
+- Başlatma / Durdurma / Devam etmek üçin toplam zaman yoxlanmaz.
+- Lap qeydini toplam vaxt va split vaxt göstərən, en yeni lap üşen.
+- Durdurulmuş vaxtında sıfırla; eylemler və çıxışda otomatik timer-data.json-ga saqlanır.
 
 ## Tizden başlamak
 
-`PreciseTimer.exe`-i [Releases] -den (https://github.com/ZTOLH/precise-timer/releases) göçürip alyň we iki gezek basyň.
-Gurlan Windows C # düzüjisini ulanyp çeşmeden guruň (SDK talap edilmeýär):
+[Işləmələr](https://github.com/ZTOLH/precise-timer/releases) tərəfindən `PreciseTimer.exe` indi indi yükləyin və onu double-click edin.
+İçin Windows C# kompilyatorını istifadə edərək əsasdan əsasdan yaratın (SDK ehtiyac yoxdur):
 ```powershell
 git clone https://github.com/ZTOLH/precise-timer.git
 cd precise-timer
 powershell -ExecutionPolicy Bypass -File .\build.ps1
 ```
-Özüňi alyp barşyňy barla: `powershell -ExecutionPolicy Bypass -File.\validate.ps1` (`ALL_CHECKS_PASSED` çap edýär).
+Təsirli təsirləri yoxla: `powershell -ExecutionPolicy Bypass -File.\validate.ps1` (`ALL_CHECKS_PASSED` ni çap edir).
 
 ## Çykgytlar
 
-Windows 10/11 (32/64-bit).NET Framework 4.x bilen (Windows 10 1803-den bäri).
+Windows 10 / 11 (32/64-bit).NET Framework 4.x (Windows 10 1803-dan sonra daxil edilir).
 
 ## Ýapyklamalar
 
-- Aýlaw maglumatlary `timer-data.json`-de exe-iň gapdalynda saklanýar; diňe `C:\Program Files` ýaly okalýan bukjalardan gaça duruň.
-- Penjire ýapylanda sagat işlemeýär; gaýtadan açylmak, duruzylan iň soňky wagty dikeldýär.
+- Lap məlumatları exe yaxın `timer-data.json`-da saxlanılır; `C:\Program Files` kimi oxuq olmayan mövzuları qeyd etməyin.
+- Qapalı olduqda saat işləməz; yenidən açmaq, əvvəlki elaqe vaxtını dəyişdirir.
 
 ## Lisans we kreditler
 
-[MIT] (LICENSE) © ZTOLH
+[MIT](../../../LICENSE) © ZTOLH
 
 ---
 

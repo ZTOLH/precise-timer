@@ -2,38 +2,38 @@
 
 # iTuvatuva ni Gauna
 
-E dua na faile, veilakoyaki, sega ni-dependence millisecond stopwatch me baleta na katubaleka. Na 11 KB exe e cici ena ikarua ni kiliki ka gadreva ga na built-in.NET Framework 4.x.
+E dua ga na faile, veikauyaki, zero-dependence millisecond stopwatch me baleta na katubaleka. Na 11 KB exe e cici ena ikarua ni kiliki ka gadreva walega na built-in.NET Framework 4.x.
 
 ## iTuvatuva
 
-- Na mata ni Millisecond (HH: MM: SS.mmm) ena kaukauwa mai na Stopwatch / QueryPerformanceCounter, vakavoui ena 8 ms
+- Vakatakilakilataki ni millisecond (HH: MM: SS.mmm) powered by Stopwatch / QueryPerformanceCounter, vakavoui ena 8 ms
 - Tekivu / tu vakadua / tomani tale ena sega ni yali na gauna
-- Na katokatoni ni ilakolako e vakaraitaka na gauna e wasei kina kei na gauna taucoko, na ilakolako vou duadua ena dela
-- Vakalesui mai ni sa tu vakadua; auto-save ena timer-data.json ena cakacaka kei na curu
+- Na katokatoni ni ilakolako e vakaraitaka ruarua na gauna ni wasewase kei na gauna taucoko, na ilakolako vou duadua ena dela
+- Vakalesui mai ena gauna ni tu vakadua; auto-save to timer-data.json on actions and exit
 
 ## Tekivu totolo
 
 Lavetaka na `PreciseTimer.exe` mai na [Releases] ((https://github.com/ZTOLH/precise-timer/releases) ka tabaka vakarua.
-Tara cake mai na ivurevure ni vakayagataki na tara-e-Windows C# compiler (sega ni gadrevi SDK):
+Build from source using the built-in Windows C# compiler (sega ni gadrevi na SDK):
 ```powershell
 git clone https://github.com/ZTOLH/precise-timer.git
 cd precise-timer
 powershell -ExecutionPolicy Bypass -File .\build.ps1
 ```
-Cakava na vakatovotovo ni itovo: `powershell -ExecutionPolicy Bypass -File.\validate.ps1` (printing `ALL_CHECKS_PASSED`).
+Cakava na vakadidike ni itovo: `powershell -ExecutionPolicy Bypass -File.\validate.ps1` (printing `ALL_CHECKS_PASSED`).
 
 ## Na ka e gadrevi
 
-Windows 10 / 11 (32/64-bit) kei na.NET Framework 4.x (sa okati ena gauna ni Windows 10 1803).
+Windows 10 / 11 (32/64-bit) vata kei na.NET Framework 4.x (sa okati ena gauna ni Windows 10 1803).
 
 ## iVakamacala
 
-- Na itukutuku ni lap e maroroi ena `timer-data.json` volekata na exe; levea na wili-vakawalega na folders me vaka na `C:\Program Files`.
-- Ena sega ni cakacaka na kaloko ena gauna e sogo kina na katubaleka; na kena dolavi tale ena vakalesuya mai na iotioti ni gauna sa oti ena ituvaki ni tu vakadua.
+- Na itukutuku ni lap e maroroi tu ena `timer-data.json` volekata na exe; levea na wiliwili walega-folders me vaka na `C:\Program Files`.
+- Ena sega ni cakacaka na kaloko ena gauna e sogo tu kina na katubaleka; na kena dolavi tale ena vakalesuya mai na iotioti ni gauna sa oti.
 
 ## Laivani & iTaukei
 
-[MIT]{LICENSE} © ZTOLH
+[MIT] ((LICENSE) © ZTOLH
 
 ---
 

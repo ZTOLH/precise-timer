@@ -2,34 +2,34 @@
 
 # PreciseTimer
 
-Einskrá, færanleg millisekúndna skeiðklukka sem er núllháð fyrir Windows. 11 KB exe keyrir á tvísmelli og þarf aðeins innbyggða.NET Framework 4.x.
+Ein stöðu, hafa, óháða millisekúndastímafræði fyrir Windows. 11 KB exe er hægt að nota með dvoðaþrýð og aðeins þarf innbúa.NET Framework 4.x.
 
 ## Líkleikar
 
-- Millisúndu skjár (HH:MM:SS.mmm) knúinn af skeiðklukku / QueryPerformanceCounter, endurnýjaður á 8 ms fresti
-- Byrja / gera hlé / halda áfram án taps á uppsöfnuðum tíma
-- Hringupptaka sem sýnir bæði millitíma og heildartíma, nýjasti hringurinn á toppnum
-- Endurstilla í hlé; vistar sjálfkrafa á timer-data.json við aðgerðir og hætta
+- Millisekúndastíma (HH:MM:SS.mmm) við.Stopwatch / QueryPerformanceCounter, uppfyllt hvert 8 ms
+- Bæta við / Hætta / Fara aftur án tapar af samþyngdum tíma
+- Síðafræði sem sýnir bæði splít-tíma og helst tímabréf, nýsta síða á toppi
+- Hætta við stöðu; sjálfkrafa vista í timer-data.json á verkefni og útskýringu
 
 ## Hraða byrjun
 
-Sæktu `PreciseTimer.exe` frá [Releases](https://github.com/ZTOLH/precise-timer/releases) og tvísmelltu á það.
-Byggðu frá uppruna með því að nota innbyggða Windows C# þýðanda (engin SDK krafist):
+Sækja `PreciseTimer.exe` frá [Sjálfvirkar](https://github.com/ZTOLH/precise-timer/releases) og dvoða það.
+Búa til frá kóða með innbúaða Windows C# kompilatör (engin SDK er nauðsynlegur):
 ```powershell
 git clone https://github.com/ZTOLH/precise-timer.git
 cd precise-timer
 powershell -ExecutionPolicy Bypass -File .\build.ps1
 ```
-Keyra hegðunarathuganir: `powershell -ExecutionPolicy Bypass -File.\validate.ps1` (prentar `ALL_CHECKS_PASSED`).
+Fara á viðbótarstyrk: `powershell -ExecutionPolicy Bypass -File.\validate.ps1` (skrifa `ALL_CHECKS_PASSED`).
 
 ## Þörf
 
-Windows 10/11 (32/64-bita) með.NET Framework 4.x (innifalið frá Windows 10 1803).
+Windows 10 / 11 (32/64-bit) með.NET Framework 4.x (einkunnar frá Windows 10 1803).
 
 ## Viðskiptablaði
 
-- Lap gögn eru geymd í `timer-data.json` við hliðina á exe; forðast skrifvarið möppur eins og `C:\Program Files`.
-- Klukkan gengur ekki á meðan glugginn er lokaður; enduropnun endurheimtir síðasta liðinn tíma í biðstöðu.
+- Síðafræði er vistað í `timer-data.json` hægt að fylgja exe; undirbúa sérhverja kóða eins og `C:\Program Files`.
+- Tímafræðin er ekki ákvarðað þegar vinna er stengt; opningu nýja vinnu gengur til bæði tímabréf í stöðu hættu.
 
 ## Leyfingar og lán
 

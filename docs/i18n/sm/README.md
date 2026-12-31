@@ -2,14 +2,14 @@
 
 # Taimi tonu
 
-O se faila e tasi, feaveaʻi, zero-faalagolago millisecond stopwatch mo Windows. O le 11 KB exe tamoe i luga o faalua-kiliki ma na manaomia ai le fausia-i.NET Framework 4.x.
+O se faila e tasi, feaveaʻi, zero-faalagolago i le millisecond stopwatch mo Windows. O le 11 KB exe e faʻatautaia i luga o le kiliki lua ma naʻo le manaʻomia o le fausiaina.NET Framework 4.x.
 
 ## Vaega
 
-- Faaali atu i le millisecond (HH: MM: SS.mmm) afi e Stopwatch / QueryPerformanceCounter, faafouina 8 ms uma
+- Faʻaaliga o le millisecond (HH: MM: SS.mmm) faʻamalosia e le Stopwatch / QueryPerformanceCounter, faʻafouina uma 8 ms
 - Amata / Taofi / Toe amata e aunoa ma le aveesea o le taimi faaputuputu
-- O le lap recording o loo faaalia ai taimi e vaeluaina ma le taimi atoa, o le lap fou i luga
-- Toe setiina ao taofia; otometi lava ona faasaoina i timer-data.json i luga o gaoioiga ma le ulufafo
+- O le lap recording o loʻo faʻaalia uma ai taimi vaeluaina ma le aofaʻi o taimi, o le lap fou i luga
+- Toe setiina ao taofia; otometi lava ona faasaoina e timer-data.json i gaoioiga ma le ulufafo
 
 ## Amata vave
 
@@ -20,16 +20,16 @@ git clone https://github.com/ZTOLH/precise-timer.git
 cd precise-timer
 powershell -ExecutionPolicy Bypass -File .\build.ps1
 ```
-Faʻatautaia amioga faʻamaonia: `powershell -ExecutionPolicy Bypass -File.\validate.ps1` (lolomiina `ALL_CHECKS_PASSED`).
+Faʻatautaia amioga faʻataʻitaʻi: `powershell -ExecutionPolicy Bypass -File.\validate.ps1` (lolomiina `ALL_CHECKS_PASSED`).
 
 ## Manaoga
 
-Windows 10 / 11 (32/64-bit) ma le.NET Framework 4.x (ua aofia ai talu mai le Windows 10 1803).
+Windows 10 / 11 (32/64-bit) ma.NET Framework 4.x (aofia ai talu mai le Windows 10 1803).
 
 ## Faʻamatalaga
 
 - Lap faamatalaga o loo teuina i `timer-data.json` sosoo ai ma le exe; aloese mai faitau-na faila e pei o `C:\Program Files`.
-- E lē o toe galue le uati pe a tapuni le faamalama; e toe tatala ai le taimi mulimuli na alu i le tulaga o le taofi.
+- O le uati e lē tamoʻe pe a tapunia le faamalama; toe tatalaina restores le taimi mulimuli ua mavae i tulaga taofi.
 
 ## Laisene & Faaunetupe
 

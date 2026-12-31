@@ -2,34 +2,34 @@
 
 # PreciseTimer
 
-In ien-bestân, draachbere, nul-ôfhinklikens millisekonde stopwatch foar Windows. De exe fan 11 KB rint op dûbelklik en hat allinich it ynboude.NET Framework 4.x nedich.
+Een eendrije, portabiel, zero-afhankelijk milliseconde-stopwatch foar Windows. De 11 KB exe werkt op dubbelklik en besjikte de inbouwde.NET Framework 4.x.
 
 ## Funksjes
 
-- Millisekonde werjefte (HH:MM:SS.mmm) oandreaun troch Stopwatch / QueryPerformanceCounter, elke 8 ms ferfarske
-- Start / Pause / Ferfetsje sûnder ferlies fan opboude tiid
-- Lap-opname dy't sawol splittiid as totale tiid toant, nijste ronde boppe
-- Reset wylst pauze; auto-saves nei timer-data.json op aksjes en útgong
+- Milliseconde weergif (HH:MM:SS.mmm) op grond vaan Stopwatch / QueryPerformanceCounter, verfrisje elke 8 ms
+- Start / Paas / Herstart zyn gein verlies vaan opgesjouwde tijde
+- Lap-opslag met beide split- en totale tijde, de nieuwste lap op boven
+- Reset wier paas; auto-slaat in timer-data.json op acties en uitgang
 
 ## Snelstart
 
-Download `PreciseTimer.exe` fan [Releases] (https://github.com/ZTOLH/precise-timer/releases) en dûbelklik derop.
-Bou fan boarne mei de ynboude Windows C #-kompiler (gjin SDK fereaske):
+Neet `PreciseTimer.exe` vaan [Releases](https://github.com/ZTOLH/precise-timer/releases) en dubbelklik op ‘t.
+Biege vaan bruoke met de inbouwde Windows C# compiler (gein SDK nodig):
 ```powershell
 git clone https://github.com/ZTOLH/precise-timer.git
 cd precise-timer
 powershell -ExecutionPolicy Bypass -File .\build.ps1
 ```
-Run gedrachskontrôles: `powershell -ExecutionPolicy Bypass -File.\validate.ps1` (printsje `ALL_CHECKS_PASSED`).
+Loep gedragingscontroles: `powershell -ExecutionPolicy Bypass -File.\validate.ps1` (printe `ALL_CHECKS_PASSED`).
 
 ## Fersiken
 
-Windows 10 / 11 (32/64-bit) mei.NET Framework 4.x (ynklusyf sûnt Windows 10 1803).
+Windows 10 / 11 (32/64-bit) me.NET Framework 4.x (inbegrepen sje de Windows 10 1803).
 
 ## Notysje
 
-- Lap gegevens wurdt opslein yn `timer-data.json` neist de exe; foarkomme allinich-lêsmappen lykas `C:\Program Files`.
-- De klok rint net wylst it rút ticht is; weriepening herstelt de lêste ferlyn tiid yn pauze steat.
+- Lapdata is opgezette in `timer-data.json` nei de exe; vermyt lees-alleen mappes zoe `C:\Program Files`.
+- De klok werkt neet wier de venster sliep; heropend herstelt de laaste verlopte tijde in paasstaat.
 
 ## Lisinsje en tankbewiis
 

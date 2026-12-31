@@ -1,39 +1,39 @@
 [简体中文](../../../README.md) · [English](../en/README.md) · [한국어](../ko/README.md) · [日本語](../ja/README.md) · [Русский](../ru/README.md) · [Español](../es/README.md) · [Français](../fr/README.md) · [Deutsch](../de/README.md) · [Português](../pt/README.md) · [Italiano](../it/README.md) · [全部 149 种语言 →](../LANGUAGES.md)
 
-# PreciseTimer
+#  ⁇ ⁇ ⁇ 
 
-Ko e 11 KB exe fakaʻaongaʻi ki he kaunga-tupu pea lava ia ke nau faka'aonga'i 'a e built-in.NET Framework 4.x.
+ ⁇ ️ ⁇ ️ ⁇ 🏻 ⁇ ️ ⁇ 🏼 ⁇ ️ ⁇ 🇪 ⁇ 🇪 ⁇ 🏼 ⁇ 🏼 ⁇ 🇪 ⁇ ️ ⁇ ♀️ ⁇ 🏼 ⁇ 🏼 ⁇ ♂️ ⁇ 🏼
 
 ## Faka'aonga'i
 
-- ʻOku fakaʻaongaʻi e ngaahi meʻa 'oku faka'ata ki he HH:MM:SS.mmm, kuo fokotuʻu mei Stopwatch / QueryPerformanceCounter, ko hono siofi ia kotoa pē
-- Fakahangatonu / Pau / Siasi mo ha mate 'o e taimi kuo to'o
-- Lap recording showing both split time and total time, newest lap on top
-- Faka'aonga'i 'o e taimi kuo pau; faka'aongaʻi-tau ki he timer-data.json mei he ngaahi ngāue mo e ʻalu
+-  ⁇ (HH:MM:SS.mmm) powered by Stopwatch / QueryPerformanceCounter, refreshed every 8 ms
+-  ⁇ Start / Pause / Resume with no loss of accumulated time
+-  ⁇ ️ ⁇ ️ ⁇ 🏻 ⁇ ️ ⁇ 🏼 ⁇ ️ ⁇ 
+-  ⁇ ️ Reset while paused; auto-saves to timer-data.json on actions and exit (Reset while paused);
 
 ## Fakahingoa ʻo e Faʻahinga
 
-Fakasiaki `PreciseTimer.exe` mei he [Releases] (https://github.com/ZTOLH/precise-timer/releases) pea kikite-double ia.
-Build mei he ngaahi me'a fakangatangata ʻo e Windows C # compiler (no SDK required):
+ ⁇ `PreciseTimer.exe` from [Releases](https://github.com/ZTOLH/precise-timer/releases) and double-click it.
+ ⁇ ️ Build from source using the built-in Windows C# compiler (no SDK required):
 ```powershell
 git clone https://github.com/ZTOLH/precise-timer.git
 cd precise-timer
 powershell -ExecutionPolicy Bypass -File .\build.ps1
 ```
-Run ngaahi fakamatala ki he ngaue: `powershell -ExecutionPolicy Bypass -File.\validate.ps1` (prints `ALL_CHECKS_PASSED`).
+ ⁇ Tests: `powershell -ExecutionPolicy Bypass -File.\validate.ps1` (prints)
 
 ## Requirements
 
-Windows 10 / 11 (32/64-bit) mo e.NET Framework 4.x (fakamavahe mei he Windows 98).
+ ⁇ Windows 10 / 11 (32/64-bit) with.NET Framework 4.x (included since Windows 10 1803).
 
 ## Fakahinohino
 
-- Ko e fakamatala Lap kuo mavahe mei he `timer-data.json` ki ai ko e exe; fakakau atu ki he ngaahi folders 'o hange ko e `C:\Program Files`.
-- ʻOku ne fakaʻaongaʻi e ngaahi me'a kuo pau ke fai ki he taimi ko ia.
+-  ⁇ ️ ⁇ ️ ⁇ 🏻 ⁇ ️ ⁇ 🏼 ⁇ ️ ⁇ 
+-  ⁇ ️ ⁇ ️ ⁇ 🏻 ⁇ ️ ⁇ 🏼 ⁇ ️ ⁇ 
 
 ## Laiseni mo e ngaahi totongi
 
-[MIT](../../../LICENSE) © ZTOLH
+ ⁇ © ZTOLH
 
 ---
 

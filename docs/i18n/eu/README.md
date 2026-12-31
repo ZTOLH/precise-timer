@@ -2,34 +2,34 @@
 
 # PreciseTimer
 
-Fitxategi bakarreko, eramangarria, zero mendekotasuneko milisegundoko kronometroa Windows-erako. 11 KB exe-a klik bikoitzarekin exekutatzen da eta.NET Framework 4.x integratua bakarrik behar du.
+Windowseko millisekundoko stopwatches bat, fita batzuk ditu eta zero dependentzia du. 11 KBeko exeak bidez jokatzen dago eta.NET Framework 4.xa behar du.
 
 ## Berezitasunak
 
-- Milisegunduko pantaila (HH:MM:SS.mmm) Kronometroak / QueryPerformanceCounter-ek bultzatuta, 8 ms behin freskatzen da
-- Hasi / Eten / Berrekin pilatutako denbora galdu gabe
-- Itzuliaren grabaketa denbora zatitua eta denbora osoa erakusten du, itzuli berriena gainean
-- Berrezarri pausatuta dagoen bitartean; automatikoki gordetzen du timer-data.json ekintzetan eta irtetean
+- Millisekundoko erabiltzailea (HH:MM:SS.mmm) Stopwatch / QueryPerformanceCounterarekin, 8 ms-tan berrirez sortzen da
+- Hasi / Sustatu / Berrezarri, ez dagoeneko zeharkatutako denbora irabazi.
+- Laprekordak erabiltzailea eta denbora globala erakusten ditu, zeharkatutakoak aurrekoan dago.
+- Sustatuta dagoenean berriro zerbitzu; automatikoki gorde daiteke timer-data.json fita batean ekintzak eta itzultzeko.
 
 ## Azkar hasi
 
-Deskargatu `PreciseTimer.exe` [Oharra]-tik (https://github.com/ZTOLH/precise-timer/releases) eta egin klik bikoitza.
-Sortu iturburutik Windows C# konpilatzailea erabiliz (ez da SDKrik behar):
+[Eginkortasunak](https://github.com/ZTOLH/precise-timer/releases) deskargatu `PreciseTimer.exe` eta bihurtu.
+Zerbitzua sortzeko, Windowseko C# kompiladorea erabili (SDK ez dago behar):
 ```powershell
 git clone https://github.com/ZTOLH/precise-timer.git
 cd precise-timer
 powershell -ExecutionPolicy Bypass -File .\build.ps1
 ```
-Exekutatu portaera-egiaztapenak: `powershell -ExecutionPolicy Bypass -File.\validate.ps1` (`ALL_CHECKS_PASSED` inprimatzen du).
+Eginkortasunen egiazko egitura: `powershell -ExecutionPolicy Bypass -File.\validate.ps1` (`ALL_CHECKS_PASSED` irakurri).
 
 ## Beharrezkoak
 
-Windows 10 / 11 (32/64 biteko).NET Framework 4.x-rekin (Windows 10 1803-tik barne).
+Windows 10 / 11 (32/64 bit).NET Framework 4.xa (Windows 10 1803tik aurrera sortua).
 
 ## Oharrak
 
-- Itzulitako datuak exearen ondoan `timer-data.json`n gordetzen dira; saihestu irakurtzeko soilik diren karpetak, esate baterako, `C:\Program Files`.
-- Erlojuak ez du martxan leihoa itxita dagoen bitartean; berriro irekitzeak pausatuta dagoen egoeran igarotako azken denbora berreskuratzen du.
+- Lap datuak exearen gainean `timer-data.json` fita batean gordetzen dira; zeharkatutako mapenak, zeharkatutakoak izango dituzte.
+- Aurrekoan dagoeneko ez da egitea; itzultzeko, denbora zeharkatuta berriro sortzen da.
 
 ## Lizentzia eta kredituak
 

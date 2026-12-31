@@ -2,34 +2,34 @@
 
 # PreciseTimer
 
-Jednosúborové, prenosné, milisekundové stopky s nulovou závislosťou pre Windows. 11 KB exe beží na dvojité kliknutie a potrebuje iba vstavaný.NET Framework 4.x.
+Jednofálový, portatívny, bezzávislý na závislosti milisekundový stopér pre Windows. 11 KB exe sa spustí pri dvojkliku a potrebuje len integrovaný.NET Framework 4.x.
 
 ## Vytváranie
 
-- Milisekundový displej (HH:MM:SS.mmm) poháňaný stopkami / QueryPerformanceCounter, obnovovaný každých 8 ms
-- Spustenie / Pozastavenie / Pokračovanie bez straty nahromadeného času
-- Záznam kola zobrazujúci medzičas aj celkový čas, najnovšie kolo navrchu
-- Resetovať počas pozastavenia; automatické ukladanie do súboru timer-data.json pri akciách a ukončení
+- Zobrazenie v milisekundách (HH:MM:SS.mmm) pomocou Stopwatch / QueryPerformanceCounter, aktualizované každých 8 ms
+- Spustenie / pauzovanie / pokračovanie bez ztráty zaznamenaného času
+- Záznam zápasov s ukázaním aj času rozdielu a celkového času, najnovší zápas na vrchu
+- Resetovanie po pauzovaní; automatické ukladanie do súboru timer-data.json pri akciách a výstupu
 
 ## Rýchly začiatok
 
-Stiahnite si `PreciseTimer.exe` z [Releases] (https://github.com/ZTOLH/precise-timer/releases) a dvakrát naň kliknite.
-Zostavte zo zdroja pomocou vstavaného kompilátora Windows C# (nie je potrebná súprava SDK):
+Stačí stiahnuť `PreciseTimer.exe` z [Vydania](https://github.com/ZTOLH/precise-timer/releases) a dvojkliknúť na neho.
+Vytváranie z zdrojov pomocou integrovaného C# kompilátoru pre Windows (bez potreby SDK):
 ```powershell
 git clone https://github.com/ZTOLH/precise-timer.git
 cd precise-timer
 powershell -ExecutionPolicy Bypass -File .\build.ps1
 ```
-Spustiť kontroly správania: `powershell -ExecutionPolicy Bypass -File.\validate.ps1` (vytlačí `ALL_CHECKS_PASSED`).
+Spustenie kontroly správania: `powershell -ExecutionPolicy Bypass -File.\validate.ps1` (vypíše `ALL_CHECKS_PASSED`).
 
 ## Požiadavky
 
-Windows 10/11 (32/64-bit) s rozhraním.NET Framework 4.x (zahrnuté od systému Windows 10 1803).
+Windows 10 / 11 (32/64-bit) s.NET Framework 4.x (zahrnutý od Windows 10 1803).
 
 ## Poznámky
 
-- Údaje o kole sú uložené v `timer-data.json` vedľa exe; vyhýbajte sa priečinkom iba na čítanie, ako napríklad `C:\Program Files`.
-- Keď je okno zatvorené, hodiny nebežia; opätovné otvorenie obnoví posledný uplynutý čas v pozastavenom stave.
+- Dáta zápasov sú uložené v `timer-data.json` vedľa exe; vyhnutie čitateľných priečinkov ako je `C:\Program Files`.
+- Hodinky sa nepokračujú, keď je okno zavrie; znovupokračovanie obnoví minulý uplynutý čas v stave pauzy.
 
 ## Licencia a kreditné prostriedky
 
