@@ -1,39 +1,39 @@
 [简体中文](../../../README.md) · [English](../en/README.md) · [한국어](../ko/README.md) · [日本語](../ja/README.md) · [Русский](../ru/README.md) · [Español](../es/README.md) · [Français](../fr/README.md) · [Deutsch](../de/README.md) · [Português](../pt/README.md) · [Italiano](../it/README.md) · [全部 149 种语言 →](../LANGUAGES.md)
 
-# Precizator
+# PreciseTimer
 
-Un fichièr unic, portable, cronometratge de milisegonda sens dependéncia per Windows.
+Un cronòmetre de millisegondas de dependéncia zèro, portable, d'un sol fichièr per Windows. L'exe de 11 KB fonciona amb un doble clic e a pas besonh que del.NET Framework 4.x incorporat.
 
 ## Caracteristicas
 
-- Display de milisegonda (HH:MM:SS.mmm) alimentat per Stopwatch / QueryPerformanceCounter, actualizat cada 8 ms
-- Començar / Pausar / Continuar sens pèrda de temps acumulat
-- Enregistrament del torn mostrant lo temps total e lo temps divisat, lo darrièr torn en naut
-- Reset pendent una pausa; salva automaticament a timer-data.json sus las accions e sortida
+- Afichatge de millisegondas (HH:MM:SS.mmm) alimentat per un cronòmetre / Comptador de performància de requèsta, actualizat cada 8 ms
+- Començar / Pausar / Reprene sens pèrda de temps acumulat
+- Enregistrament de torn mostrant a l'encòp lo temps partejat e lo temps total, lo torn mai recent en naut
+- Reïnicializar en pausa; auto-enregistra sus timer-data.json sus las accions e sortir
 
 ## Començament rapid
 
-Descargar `PreciseTimer.exe` de [Releases](https://github.com/ZTOLH/precise-timer/releases) e clicatz dos còps dessus.
-Crear a partir de la font utilizant lo compilador C# de Windows (sens SDK necessari):
+Telecargatz `PreciseTimer.exe` dempuèi [Releases](https://github.com/ZTOLH/precise-timer/releases) e fasètz un doble clic sus el.
+Bastir dempuèi la font en utilizant lo compilator Windows C# incorporat (pas de SDK requerit):
 ```powershell
 git clone https://github.com/ZTOLH/precise-timer.git
 cd precise-timer
 powershell -ExecutionPolicy Bypass -File .\build.ps1
 ```
-Executar de verificacions comportamentalas: `powershell -ExecutionPolicy Bypass -File.\validate.ps1` (estampa `ALL_CHECKS_PASSED`).
+Executar de contraròtles de comportament: `powershell -ExecutionPolicy Bypass -File.\validate.ps1` (imprimís `ALL_CHECKS_PASSED`).
 
 ## Requèstas
 
-Windows 10 / 11 (32/64-bit) amb.NET Framework 4.x (inclusit dempuèi Windows 10 1803).
+Windows 10 / 11 (32/64-bit) amb.NET Framework 4.x (inclús dempuèi Windows 10 1803).
 
 ## Notas
 
-- Las donadas de virada son emmagazinadas dins `timer-data.json` a costat de l'exe; evitatz los dossièrs de sola lectura coma `C:\Program Files`.
-- Lo relòtge fonciona pas pendent que la fenèstra es tancada; reobrir torna l'ora passada en pausa.
+- Las donadas de torn son emmagazinadas dins `timer-data.json` a costat de l'exe; evitatz los dorsièrs en lectura sola coma `C:\Program Files`.
+- Lo relòtge fonciona pas del temps que la fenèstra es barrada; la redobertura restablís lo darrièr temps passat en estat de pausa.
 
 ## Licéncia e credits
 
-[MIT] (LICENSE) © ZTOLH
+[MIT](../../../LICENSE) © ZTOLH
 
 ---
 

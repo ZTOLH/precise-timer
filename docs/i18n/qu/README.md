@@ -2,34 +2,34 @@
 
 # PreciseTimer
 
-Windows nisqapaq huklla qillqa, portable, zero-dependencia millisegundo cronómetro. 11 KB exe ruwakun iskay kutita klikachispa,.NET Framework 4.x nisqawan llamk'anapaq.
+Windowspaq huklla-ch'aqwa, portable, zero-dependencia millisegundo stopwatch. 11 KB exeqa iskay kutita k'itiykuspa ruwakun,.NET Framework 4.x nisqawantaq llamk'achin.
 
 ## Imaynatan
 
-- Millisegundos (HH:MM:SS.mmm) qhaway, Stopwatch / QueryPerformanceCounter nisqawan llamk'achisqa, 8 ms sapa kuti musuqyachisqa
-- Qallariy / Pausa / Rikuchiy mana tiempota chinkachispa
-- P'anqap qillqasqan, iskaynin tiempota, tukuy tiempota ima rikuchin.
-- P'akisqa kachkaptin kutichiy; timer-data.json nisqaman qelqachin
+- Millisegundos (HH:MM:SS.mmm) qhaway, Stopwatch / QueryPerformanceCounter nisqawan atipachikun, sapa 8 ms kutipi musuqyachisqa
+- Qallarin / P'akirin / Rikuchin mana tiempota chinkachispa
+- Qhaway p'anqata, tukuy p'anqatapas, qhipa p'anqapis
+- Ruraqpa llamk'apusqanpi churay; timer-data.json nisqaman qelqay ruwaykunamanta, lluqsimuymanta
 
 ## Imaynatataq qallariy
 
-`PreciseTimer.exe` sutiyuq p'anqaman t'inkimuqkuna
-Ruraqmanta wakichiy Windows C# qillqachaqwan (mana SDK necesitakunchu):
+[Reliases] (https://github.com/ZTOLH/precise-timer/releases) nisqamanta `PreciseTimer.exe` sutiyuq katiguriyapi urayk'apuy, iskay kutimakuy.
+Kaymanta ruwana Windows C# qillqaqpa llamk'achinamanta (mana SDK necesitakunchu):
 ```powershell
 git clone https://github.com/ZTOLH/precise-timer.git
 cd precise-timer
 powershell -ExecutionPolicy Bypass -File .\build.ps1
 ```
-Chaypaqqa `powershell -ExecutionPolicy Bypass -File.\validate.ps1` (prints `ALL_CHECKS_PASSED`).
+Rurayta qhaway: `powershell -ExecutionPolicy Bypass -File.\validate.ps1` (prints `ALL_CHECKS_PASSED`).
 
 ## Imaynanchus
 
-Windows 10 / 11 (32/64-bit).NET Framework 4.xwan (Windows 10 1803 qhipaqpi).
+Windows 10 / 11 (32/64-bit).NET Framework 4.x (Windows 10 1803 qhipaqmanta).
 
 ## Qelqasqa
 
-- Lap dataqa, `timer-data.json` nisqapi, exe nisqawan kuska waqaychasqa; ama ñawinchayllapaq folderkunawan puririychu, `C:\Program Files` hina.
-- Chay ventanataqa manaña kicharinchu, chaymanta kicharispaqa qhipa tiempota kutichin.
+- Lap dataqa `timer-data.json` nisqapi exe nisqawan kuska waqaychasqa; ama ñawinchayllapaq folderkunawan puririychu, kay `C:\Program Files`.
+- Chay horariokunaqa mana punkuykumanchu, ventana wisq'asqa kashaspa; chaymanta kicharispaqa, qhipaq kutitaña puchukay horata kutichin.
 
 ## Licenciakuna & Creditos
 

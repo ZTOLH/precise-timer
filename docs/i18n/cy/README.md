@@ -2,34 +2,34 @@
 
 # PreciseTimer
 
-Gwirio o ddwy fflam, gweithredu, a chyfrif ar gyfer ymddangos millisecond i Windows. Mae'r exe 11 KB yn gweithredu ar gyfer ddechrau a dyma'n cynnig y.NET Framework 4.x.
+Stopwat milieiliad un-ffeil cludadwy, di-ddibyniaeth ar gyfer Windows. Mae'r exe 11 KB yn rhedeg ar dwbl-glicio a dim ond angen y adeiledig yn. NET Framework 4.x.
 
 ## Mae'r nodweddion
 
-- Ymddangos millisecond (HH:MM:SS.mmm) gan ymddangos / QueryPerformanceCounter, a gweithredu ar gyfer 8 ms
-- Ddechrau / Ddod ymddangos / Ddod ymddangos yn ddiweddar o ddynngadwyr
-- Gwirio ymddangos sydd wedi bod yn ymddangos a'r cyfrif, gyda'r ymddangos newydd ar y ddechrau
-- Ddod ymddangos yn ymddangos; gweithredu i ddod ymddangos i timer-data.json ar gyfer ymddangos a ddechrau
+- Arddangosfa millisecond (HH:MM:SS.mmm) wedi'i bweru gan Stopwatch / QueryPerformanceCounter, wedi'i adnewyddu bob 8 ms
+- Dechrau / Saib / Ailddechrau heb golli amser cronedig
+- Recordiad glin yn dangos amser hollt a chyfanswm amser, y glin mwyaf newydd ar ei ben
+- Ailosod tra'n seibio; yn arbed yn awtomatig i timer-data.json wrth weithredu ac ymadael
 
 ## Dechreuad cyflym
 
-Gwnewch `PreciseTimer.exe` o [Releases](https://github.com/ZTOLH/precise-timer/releases) ac ddechrau i'w gweithredu.
-Gweithredu o'r ffordd gyda'r gweithredu C# ar gyfer Windows (nac yn cynnig SDK):
+Dadlwythwch `PreciseTimer.exe` o [Datganiadau] (https://github.com/ZTOLH/precise-timer/releases) a chliciwch ddwywaith arno.
+Adeiladu o'r ffynhonnell gan ddefnyddio casglwr Windows C # adeiledig (nid oes angen SDK):
 ```powershell
 git clone https://github.com/ZTOLH/precise-timer.git
 cd precise-timer
 powershell -ExecutionPolicy Bypass -File .\build.ps1
 ```
-Gweithredu ymddangos: `powershell -ExecutionPolicy Bypass -File.\validate.ps1` (gweithredu `ALL_CHECKS_PASSED`).
+Rhedeg gwiriadau ymddygiad: `powershell -ExecutionPolicy Bypass -File.\validate.ps1` (prints `ALL_CHECKS_PASSED`).
 
 ## Gofynion
 
-Windows 10 / 11 (32/64-bit) gyda.NET Framework 4.x (cynnig ar gyfer Windows 10 1803).
+Windows 10 / 11 (32 / 64-bit) gyda.NET Framework 4.x (wedi'i gynnwys ers Windows 10 1803).
 
 ## Nodynnau
 
-- Mae'r data ymddangos yn gweithredu i `timer-data.json` yn y ddechrau i'r exe; dyma'n gweithredu i gynnig ymddangos ar gyfer ymddangos.
-- Mae'r gweithredu yn gweithredu yn y ddechrau; ymddangos y gweithredu yn y ddechrau yn cynnig y gweithredu.
+- Mae data lap yn cael ei storio yn `timer-data.json` wrth ymyl yr exe; osgoi ffolderi darllen yn unig fel `C:\Program Files`.
+- Nid yw'r cloc yn rhedeg tra bod y ffenestr ar gau; mae ailagor yn adfer yr amser a aeth heibio diwethaf mewn cyflwr saib.
 
 ## Cyfarwydded & Credyd
 

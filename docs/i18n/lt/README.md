@@ -2,34 +2,34 @@
 
 # PreciseTimer
 
-Vienu faile, pernešamą, be priklausomybės milisekundžių skaičiuojamasis laikas Windows. 11 KB ekseksas veikia per dviejų spustelėjimų ir reikalauja įtraukto.NET Framework 4.x.
+Vieno failo, nešiojamas, nulinės priklausomybės milisekundžių chronometras, skirtas „Windows“. 11 KB exe veikia dukart spustelėjus ir jai reikia tik integruoto.NET Framework 4.x.
 
 ## Įvairūs požymiai
 
-- Milisekundžių rodymas (HH:MM:SS.mmm), pagrįstas Stopwatch / QueryPerformanceCounter, atnaujinamas kiekvieną 8 ms
-- Pradėti / pašalinti / tęsti be praradimo akumuliavimo laiko
-- Lap įrašymas, rodant abu skaidinio ir viso laiko, naujausia lapas viršuje
-- Atstatyti, kai pašalintas; automatiškai išsaugojama į timer-data.json veiksmuose ir išeitui
+- Milisekundžių ekranas (HH:MM:SS.mmm), maitinamas chronometro / QueryPerformanceCounter, atnaujinamas kas 8 ms
+- Pradėti / Pristabdyti / Tęsti neprarandant sukaupto laiko
+- Rato įrašas, rodantis dalinį ir bendrą laiką, naujausias ratas viršuje
+- Atstatyti, kai pristabdyta; automatiškai išsaugoma timer-data.json, kai atliekami veiksmai ir išeina
 
 ## Greitas pradžia
 
-Atsisiųskite `PreciseTimer.exe` iš [Išleidimai](https://github.com/ZTOLH/precise-timer/releases) ir atspausdinkite jį.
-Kūrimas iš šaltinio naudojant įtrauktą Windows C# kūrimo programą (nereikia SDK):
+Atsisiųskite `PreciseTimer.exe` iš [Releases] (https://github.com/ZTOLH/precise-timer/releases) ir dukart spustelėkite jį.
+Sukurkite iš šaltinio, naudodami integruotą Windows C# kompiliatorių (nereikia SDK):
 ```powershell
 git clone https://github.com/ZTOLH/precise-timer.git
 cd precise-timer
 powershell -ExecutionPolicy Bypass -File .\build.ps1
 ```
-Atliekama veiksmų tikrinimas: `powershell -ExecutionPolicy Bypass -File.\validate.ps1` (spausdina `ALL_CHECKS_PASSED`).
+Vykdykite elgsenos patikras: `powershell -ExecutionPolicy Bypass -File.\validate.ps1` (spausdina `ALL_CHECKS_PASSED`).
 
 ## Reikalavimas
 
-Windows 10 / 11 (32/64 bit) su.NET Framework 4.x (įtraukta nuo Windows 10 1803).
+Windows 10 / 11 (32/64 bitų) su.NET Framework 4.x (įtraukta nuo Windows 10 1803).
 
 ## Pastabos
 
-- Lap duomenys saugomi `timer-data.json` ekseko šalia; išvengkite nesaugų katalogų, pvz., `C:\Program Files`.
-- Valdymas nepažymi, kai langas yra uždarytas; atidarymas vėl atgauna paskutinį praleistą laiką pašalintame būkle.
+- Rato duomenys saugomi `timer-data.json` šalia exe; venkite tik skaitomų aplankų, tokių kaip `C:\Program Files`.
+- Laikrodis neveikia, kai langas uždarytas; pakartotinis atidarymas atkuria paskutinį laiką pristabdytoje būsenoje.
 
 ## Licencijos ir kreditai
 

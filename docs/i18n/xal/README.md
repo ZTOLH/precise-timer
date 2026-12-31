@@ -13,14 +13,14 @@
 
 ## Хоhн-хаҗа
 
-ЗТП1З-н дөндҗллт [Releases](https://github.com/ZTOLH/precise-timer/releases) болн ик дунь-клик.
+-н дөн `PreciseTimer.exe` дҗллт [Releas https://github.com/ZTOLH/precise-timer/releases es]() болн ик дунь-клик.
 Build from source using the built-in Windows C# compiler (no SDK required):
 ```powershell
 git clone https://github.com/ZTOLH/precise-timer.git
 cd precise-timer
 powershell -ExecutionPolicy Bypass -File .\build.ps1
 ```
-1980-гч җилин лу сарин 26-д «ЗТП1» (ZTP1) гидг энциклопедичн журнал негдүҗ йовсмн.
+1980-гч җилин лу сарин 26-д «ЗТП1» (ZTP1) `powershell -ExecutionPolicy Bypass -File.\validate.ps1` гидг энциклопедичн журнал `ALL_CHECKS_PASSED` негдүҗ йовсмн.
 
 ## Нууцла
 

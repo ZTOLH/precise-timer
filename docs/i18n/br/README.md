@@ -2,34 +2,34 @@
 
 # PreciseTimer
 
-Un timer ar dwez, portabil, zero-dependency pout mili-sekond ar Windows. L'exe 11 KB run e c'hoaz e bzhel l'echad.NET Framework 4.x.
+Ur c'hronometr unvan, hezoug, hep milieilennoù dizalc'h evit Windows. An exe 11 KB a ya en-dro gant ur c'hlik div wech ha n'en deus ezhomm nemet eus ar.NET Framework 4.x enkorfet.
 
 ## Perzhioù
 
-- Ecran mili-sekond (HH:MM:SS.mmm) basad sur Stopwatch / QueryPerformanceCounter, renozit a 8 ms
-- Deuzaez / Paus / Rezouez, sans pordi e temps akumulad
-- Kervel ar dwez e c'hoaz e temps e temps total, e kervel e plus ezer ezer
-- Rezoz e pausad; e s'arreto e z'arreto e timer-data.json e gwerzh e action e e exit
+- Diskouezadeg milisekondennoù (HH:MM:SS.mmm) pourvezet gant ar c'hronometr / QueryPerformanceCounter, nevesaet bep 8 ms
+- Kregiñ / Paouez / Adkregiñ hep koll amzer dastumet
+- Enrolladenn an dro o tiskouez an amzer rannet hag an amzer hollek, an dro nevezañ war-zu an nec'h
+- Adloc'hañ e-pad ma vez paouezet; enrollañ ent emgefre e timer-data.json war an oberoù ha mont kuit
 
 ## Loc' hañ buan
 
-Kevet `PreciseTimer.exe` e [Releases](https://github.com/ZTOLH/precise-timer/releases) e deuzaez e.
-Kevet e bzhel e Windows C# compiler (z'echad SDK):
+Pellgargit `PreciseTimer.exe` eus [Releases](https://github.com/ZTOLH/precise-timer/releases) ha klikit div wech warnañ.
+Sevel diwar ar vammenn en ur implijout ar c'hempuner Windows C# enkorfet (SDK ebet ezhomm):
 ```powershell
 git clone https://github.com/ZTOLH/precise-timer.git
 cd precise-timer
 powershell -ExecutionPolicy Bypass -File .\build.ps1
 ```
-Run e kontre e comportement: `powershell -ExecutionPolicy Bypass -File.\validate.ps1` (z'arreto `ALL_CHECKS_PASSED`).
+Lakaat gwirioù emzalc'h da vont en-dro: `powershell -ExecutionPolicy Bypass -File.\validate.ps1` (moullañ a ra `ALL_CHECKS_PASSED`).
 
 ## Reoù ret
 
-Windows 10 / 11 (32/64-bit) a.NET Framework 4.x (e c'hoaz e 1803).
+Windows 10 / 11 (32/64-bit) gant.NET Framework 4.x (enlakaet abaoe Windows 10 1803).
 
 ## Notenn
 
-- E kervel ar dwez e z'arreto e `timer-data.json` e bzhel l'exe; e z'arreto e dwez e `C:\Program Files`.
-- L'horloge ne run e c'hoaz e fenetre e z'arreto e temps e plus ezer ezer.
+- Enrollet e vez roadennoù an dro e `timer-data.json` e-kichen an exe; evitañ an teuliadoù lenn hepken evel `C:\Program Files`.
+- Ne ya ket an horolaj e-pad ma vez serret ar prenestr; digeriñ en-dro a adtapout an amzer tremenet diwezhañ e stad paouezet.
 
 ## Aotre & titouroù
 

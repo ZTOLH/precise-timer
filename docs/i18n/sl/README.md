@@ -2,34 +2,34 @@
 
 # PreciseTimer
 
-Enostaven, prenosni, brez odvisnosti milisekundni stopač za Windows. 11 KB izvedba se izvaja s dvojno klikom in potrebuje samo vgrajen.NET Framework 4.x.
+Prenosna milisekundna štoparica brez odvisnosti od ene datoteke za Windows. 11 KB exe deluje z dvojnim klikom in potrebuje samo vgrajeno ogrodje.NET Framework 4.x.
 
 ## Značilnosti
 
-- Prikaz v milisekundah (HH:MM:SS.mmm) z uporabo Stopwatch / QueryPerformanceCounter, posodabljen vsakih 8 ms
-- Začni / prekliči / nadaljuj brez izgube skupnega časa
-- Zabeleževanje časovnih razdalj, ki prikazujejo oboje razdalo in skupno časovno razdaljo, najnovejša zabeležena na vrhu
-- Ponastavi pri preklicu; avtomatsko shranjuje v datoteki timer-data.json pri vseh akcijah in izhodu
+- Milisekundni prikaz (HH:MM:SS.mmm), ki ga poganja Štoparica/QueryPerformanceCounter, osvežuje se vsakih 8 ms
+- Začni/Premor/Nadaljuj brez izgube nabranega časa
+- Posnetek kroga, ki prikazuje vmesni in skupni čas, najnovejši krog na vrhu
+- Ponastavi med premorom; samodejno shrani v timer-data.json ob dejanjih in izhodu
 
 ## Hitro začetek
 
-Prenesi `PreciseTimer.exe` iz [Izvajanja](https://github.com/ZTOLH/precise-timer/releases) in dvojno klikni na njega.
-Zgradi iz viri s vgrajenim C# kompilatorjem za Windows (ni potrebna SDK):
+Prenesite `PreciseTimer.exe` iz [Releases](https://github.com/ZTOLH/precise-timer/releases) in ga dvokliknite.
+Zgradite iz vira z vgrajenim prevajalnikom Windows C# (ni potreben SDK):
 ```powershell
 git clone https://github.com/ZTOLH/precise-timer.git
 cd precise-timer
 powershell -ExecutionPolicy Bypass -File .\build.ps1
 ```
-Izvedi preverjanje ponašanja: `powershell -ExecutionPolicy Bypass -File.\validate.ps1` (izpiše `ALL_CHECKS_PASSED`).
+Zaženite vedenjske preglede: `powershell -ExecutionPolicy Bypass -File.\validate.ps1` (natisne `ALL_CHECKS_PASSED`).
 
 ## Zahteve
 
-Windows 10 / 11 (32/64-bit) z vgrajenim.NET Framework 4.x (vključen od Windows 10 1803).
+Windows 10/11 (32/64-bitni) z.NET Framework 4.x (vključeno od Windows 10 1803).
 
 ## Opombe
 
-- Podatki o časovnih razdaljah so shranjeni v `timer-data.json` ob izvedbi; izogibajte se čitljivim mapam kot je `C:\Program Files`.
-- Urna ne deluje, ko je okno zaprto; ponovno odpravljanje vrneta preostanek časa v stanju preklicanega.
+- Podatki o krogih so shranjeni v `timer-data.json` poleg exe; izogibajte se mapam samo za branje, kot je `C:\Program Files`.
+- Ura ne teče, ko je okno zaprto; ponovno odpiranje obnovi zadnji pretečeni čas v zaustavljenem stanju.
 
 ## Licenca in krediti
 
