@@ -2,38 +2,38 @@
 
 # PreciseTimer
 
-Windows nisqapaq huklla qillqa, portable, zero-dependencia millisegundo cronómetro. 11 KB exe ruwakun iskay kutita klikachispa,.NET Framework 4.x nisqawan llamk'anapaq.
+Windows nisqapaq musuqchasqapura wakin kayninpi: 11 KB exe, iskay kutilla klikaqwan purikun.
 
 ## Imaynatan
 
-- Millisegundos (HH:MM:SS.mmm) qhaway, Stopwatch / QueryPerformanceCounter nisqawan llamk'achisqa, 8 ms sapa kuti musuqyachisqa
-- Qallariy / Pausa / Rikuchiy mana tiempota chinkachispa
-- P'anqap qillqasqan, iskaynin tiempota, tukuy tiempota ima rikuchin.
-- P'akisqa kachkaptin kutichiy; timer-data.json nisqaman qelqachin
+- Millisegondapi qhaway (HH:MM:SS.mmm) Stopwatch / QueryPerformanceCounter nisqawan, sapa 8 ms p'unchaymi ch'uyachakun
+- Qallariy / Pausa / Tiempopa qallariynin
+- Ropaqa, ch'akipi kaqmanta aswan kutilla
+- Rurana antacha Yapasqa: json
 
 ## Imaynatataq qallariy
 
-`PreciseTimer.exe` sutiyuq p'anqaman t'inkimuqkuna
-Ruraqmanta wakichiy Windows C# qillqachaqwan (mana SDK necesitakunchu):
+[Reliases] (https://github.com/ZTOLH/precise-timer/releases) nisqamanta `PreciseTimer.exe` sutiyuq katiguriyapi urayk'apuy, iskay kutimakuy.
+Commons nisqaqa multimidya kapuyninkunayuqmi kay hawa:
 ```powershell
 git clone https://github.com/ZTOLH/precise-timer.git
 cd precise-timer
 powershell -ExecutionPolicy Bypass -File .\build.ps1
 ```
-Chaypaqqa `powershell -ExecutionPolicy Bypass -File.\validate.ps1` (prints `ALL_CHECKS_PASSED`).
+Rurana antacha Yapasqa: zTP0Z (prints `ALL_CHECKS_PASSED`).
 
 ## Imaynanchus
 
-Windows 10 / 11 (32/64-bit).NET Framework 4.xwan (Windows 10 1803 qhipaqpi).
+Windows 10 / 11 (32/64-bit).NET Framework 4.x (Windows 10 1803mantapacha chayan).
 
 ## Qelqasqa
 
-- Lap dataqa, `timer-data.json` nisqapi, exe nisqawan kuska waqaychasqa; ama ñawinchayllapaq folderkunawan puririychu, `C:\Program Files` hina.
-- Chay ventanataqa manaña kicharinchu, chaymanta kicharispaqa qhipa tiempota kutichin.
+- Lapu qhelqasqa `timer-data.json` nisqapi exe nisqawan hukllapi, chayrayku `C:\Program Files` hina ñawinapaq kaq folderkunata saqey.
+- Chay horarioqa mana ruwakunchu ventananpi wisqʼasqa kashaspa; chaymanta kicharispaqa, qhipaj tiempota kutichin.
 
 ## Licenciakuna & Creditos
 
-[MIT]{LICENSE} © ZTOLH
+[MIT](../../../LICENSE) © ZTOLH
 
 ---
 

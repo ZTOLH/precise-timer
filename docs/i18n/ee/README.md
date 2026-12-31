@@ -1,35 +1,35 @@
 [简体中文](../../../README.md) · [English](../en/README.md) · [한국어](../ko/README.md) · [日本語](../ja/README.md) · [Русский](../ru/README.md) · [Español](../es/README.md) · [Français](../fr/README.md) · [Deutsch](../de/README.md) · [Português](../pt/README.md) · [Italiano](../it/README.md) · [全部 149 种语言 →](../LANGUAGES.md)
 
-# PreciseTimer
+# Ɣeyiɣi Si Wònɔ Ŋgɔ
 
-A single-file, portable, zero-dependence millisecond stopwatch for Windows. 11 KB exe la le zɔzɔm to double-click dzi eye.NET Framework 4.x koe hiãe.
+Windows ƒe aɖakaʋu ɖeka, si ŋu woazãna o, eye eƒe akpaɖekɛwo katã nye milliseconds.
 
 ## Nɔnɔmeawo
 
-- Millisecond display (HH:MM:SS.mmm) si dzi Stopwatch / QueryPerformanceCounter le, eye woɖoa eŋu ɖe sia ɖe 8 ms
-- Dze egɔme / tɔ vie / gbugbɔ yi edzi le ɣeyiɣi si woƒo ƒu la me
-- Lap ƒe nuŋlɔɖi si fiaa ɣeyiɣi kple ɣeyiɣi bliboa siaa, eye lap yeyea le etame
-- Gadzraɖo le ɣeyiɣi si me wotsi tre; ɖena ɖe timer-data.json dzi ne wowɔ nane eye wodo go
+- Milliseconds ƒe nuɖununya (HH:MM:SS.mmm) si dzi Stopwatch / QueryPerformanceCounter nɔ te ɖo, eye wòna woɖoa nu yeye ɖe edzi le 8 ms ɖesiaɖe me
+- Dze egɔme / Ðe asiɖeɖe / Gbugbɔe azɔ
+- Taƒoƒo si me woƒo nu le la ƒe akpa aɖe dze le ɣeyiɣi si wotsɔ de eme kple ɣeyiɣi si wotsɔ wɔ dɔe la siaa dzi, eye ta yeyea nye ema
+- Ne èɖo nu ɖe megbe la, àte ŋu aɖo eŋu na timer-data.json le nuwɔnawo kple dodokpɔwo dzi
 
 ## Dze egɔme kaba
 
-Download `PreciseTimer.exe` from [Releases](https://github.com/ZTOLH/precise-timer/releases) eye nàzi edzi zi eve.
-Dzra tso dzɔtsoƒe to Windows C# gɔmeɖola si le eme zazã me (mehiã SDK o):
+Wɔ `PreciseTimer.exe` ƒe kɔpi tso [Dziɖe](https://github.com/ZTOLH/precise-timer/releases) me eye nàti eŋu zi eve.
+Wɔ tso tsidzadza si le Windows C# kɔmpilala si wowɔna me (Mèhiã SDK o) dzi:
 ```powershell
 git clone https://github.com/ZTOLH/precise-timer.git
 cd precise-timer
 powershell -ExecutionPolicy Bypass -File .\build.ps1
 ```
-Zɔ ɖe nuwɔnawo dzi kpɔ: `powershell -ExecutionPolicy Bypass -File.\validate.ps1` (aŋlɔ `ALL_CHECKS_PASSED`).
+Wɔ nuwɔnawo kpɔdzedze: `powershell -ExecutionPolicy Bypass -File.\validate.ps1` (ɖe `ALL_CHECKS_PASSED`).
 
 ## Ele be woawɔ nu
 
-Windows 10 / 11 (32/64-bit) kple.NET Framework 4.x (wole eme tso Windows 10 1803 dzi).
+Windows 10 / 11 (32/64-bit) kple.NET Framework 4.x (si wotsɔ tso Windows 10 1803 me).
 
 ## Ŋɔŋlɔwo
 
-- Lap datawo nɔa `timer-data.json` le exe la xa; tsri read-only folders abe `C:\Program Files` ene.
-- Gaƒoɖokui la mewɔa dɔ ne woxe fesrea o; ne wogbugbɔe ʋu la, ɣeyiɣi si va yi hafi wòtɔna la gaɖoa eteƒe.
+- Wodzra lap data ɖo ɖe `timer-data.json` si le exe ƒe axa dzi; mègaŋlɔ agbalẽ siwo me woxlẽa nu koe, abe `C:\Program Files` ene o.
+- Ɣeyiɣia mewɔna ne woʋu fesre la o; ne èʋu enu la, àte ŋu akpɔ ɣeyiɣi si va yi le nɔnɔme si me wòɖe asi le le eŋu tsã la gbɔ.
 
 ## Mɔɖeɖe & Gaɖenɔnɔ
 

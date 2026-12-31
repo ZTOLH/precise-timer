@@ -2,34 +2,34 @@
 
 # PreciseTimer
 
-Mèt kote, portabil, sans depans, pou mètre sekon pou Windows. Exe 11 KB te fèt run nan double-click ak lè tout.NET Framework 4.x te genyen.
+Yon sèl-file, pòtab, nul depandans milisegonn stopwatch pou Windows. 11 KB exe a kouri sou double klike epi sèlman bezwen an te bati nan.NET Framework 4.x.
 
 ## Karakteristik
 
-- Mèt sekon (HH:MM:SS.mmm) pèmèt par Stopwatch / QueryPerformanceCounter, refreshe tout 8 ms
-- Dwe mache, mache, re-ouvre pa pèmèt pèmèt mèt ak lè kote
-- Mèt lap te genyen mèt kote ak mèt total, mèt nouvo te genyen nan tèt
-- Rezete nan mache; save otomatik nan timer-data.json nan ak fè ak kote
+- Ekran milisekond (HH:MM:SS.mmm) ki gen pouvwa pa Stopwatch / QueryPerformanceCounter, refresh chak 8 ms
+- Kòmanse / Paze / Resiye san pèdi tan akimile
+- Enskripsyon nan wonn montre tou de tan divize ak total tan, dènye vire sou tèt la
+- Retounen pandan y ap paze; otomatikman sove nan timer-data.json sou aksyon ak sòti
 
 ## Kòmanse rapid
 
-Tèl `PreciseTimer.exe` nan [Releases](https://github.com/ZTOLH/precise-timer/releases) ak double-click yo.
-Konsa fè nan fèt ak kompilatòr C# pou Windows (pas SDK nesesè):
+Download `PreciseTimer.exe` nan [Releases](https://github.com/ZTOLH/precise-timer/releases) epi double klike sou li.
+Bati soti nan sous lè l sèvi avèk bati-an Windows C # konpiyeur (pa gen okenn SDK mande):
 ```powershell
 git clone https://github.com/ZTOLH/precise-timer.git
 cd precise-timer
 powershell -ExecutionPolicy Bypass -File .\build.ps1
 ```
-Fè kontre ak comportman: `powershell -ExecutionPolicy Bypass -File.\validate.ps1` (pou genyen `ALL_CHECKS_PASSED`).
+Fè tcheke konpòtman: `powershell -ExecutionPolicy Bypass -File.\validate.ps1` (prent `ALL_CHECKS_PASSED`).
 
 ## Rechèch
 
-Windows 10 / 11 (32/64-bit) ak.NET Framework 4.x (yen genyen depi Windows 10 1803).
+Windows 10 / 11 (32/64-bit) ak.NET Framework 4.x (enkli depi Windows 10 1803).
 
 ## Nòt
 
-- Mèt lap te genyen nan `timer-data.json` kote exe; evite fòl genyen pou lè se `C:\Program Files`.
-- Klock pa te fè nan lè fenèt kote; reouvre genyen mèt elapè kote nan etat mache.
+- Done lap estoke nan `timer-data.json` akote exe a; evite katab li-sèlman tankou `C:\Program Files`.
+- Wòch la pa kouri pandan fenèt la fèmen; relouvri retounen dènye tan ki pase nan eta a sispann.
 
 ## Lisans & Kredi
 
