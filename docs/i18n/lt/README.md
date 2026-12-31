@@ -1,39 +1,39 @@
 [简体中文](../../../README.md) · [English](../en/README.md) · [한국어](../ko/README.md) · [日本語](../ja/README.md) · [Русский](../ru/README.md) · [Español](../es/README.md) · [Français](../fr/README.md) · [Deutsch](../de/README.md) · [Português](../pt/README.md) · [Italiano](../it/README.md) · [全部 149 种语言 →](../LANGUAGES.md)
 
-# Tikslus laikmatis
+# PreciseTimer
 
-Vieno failo, nešiojamas, nulinės priklausomybės milisekundės laikrodis Windows. 11 KB exe veikia dvigubu paspaudimu ir tik reikia įdiegtos.NET Framework 4.x.
+Vienu faile, pernešamą, be priklausomybės milisekundžių skaičiuojamasis laikas Windows. 11 KB ekseksas veikia per dviejų spustelėjimų ir reikalauja įtraukto.NET Framework 4.x.
 
 ## Įvairūs požymiai
 
-- Milisekundės rodyklė (HH:MM:SS.mmm) su stabdžių laikrodžiu / QueryPerformanceCounter, atnaujinama kas 8 ms
-- Pradžia / Pauzė / atnaujinimas be sukaupto laiko praradimo
-- Apskrities įrašas, rodantis tiek skirtingą laiką, tiek bendrą laiką, naujausias apkrovas viršuje
-- Iš naujo nustatyti, kai pauzė; automatiškai saugo į timer-data.json veiksmų ir išėjimo
+- Milisekundžių rodymas (HH:MM:SS.mmm), pagrįstas Stopwatch / QueryPerformanceCounter, atnaujinamas kiekvieną 8 ms
+- Pradėti / pašalinti / tęsti be praradimo akumuliavimo laiko
+- Lap įrašymas, rodant abu skaidinio ir viso laiko, naujausia lapas viršuje
+- Atstatyti, kai pašalintas; automatiškai išsaugojama į timer-data.json veiksmuose ir išeitui
 
 ## Greitas pradžia
 
-Atsisiųskite `PreciseTimer.exe` iš [Releases](https://github.com/ZTOLH/precise-timer/releases) ir dukart spustelėkite jį.
-Sukurti iš šaltinio naudojant įmontuotą "Windows C#" kompiliatorių (nereikia SDK):
+Atsisiųskite `PreciseTimer.exe` iš [Išleidimai](https://github.com/ZTOLH/precise-timer/releases) ir atspausdinkite jį.
+Kūrimas iš šaltinio naudojant įtrauktą Windows C# kūrimo programą (nereikia SDK):
 ```powershell
 git clone https://github.com/ZTOLH/precise-timer.git
 cd precise-timer
 powershell -ExecutionPolicy Bypass -File .\build.ps1
 ```
-Atlikti elgesio patikrinimus: `powershell -ExecutionPolicy Bypass -File.\validate.ps1` (išrašomas `ALL_CHECKS_PASSED`).
+Atliekama veiksmų tikrinimas: `powershell -ExecutionPolicy Bypass -File.\validate.ps1` (spausdina `ALL_CHECKS_PASSED`).
 
 ## Reikalavimas
 
-Windows 10 / 11 (32/64-bitų) su.NET Framework 4.x (įtraukiamas nuo Windows 10 1803).
+Windows 10 / 11 (32/64 bit) su.NET Framework 4.x (įtraukta nuo Windows 10 1803).
 
 ## Pastabos
 
-- Lap duomenys yra saugomi `timer-data.json` šalia exe; vengti tik skaitymo aplankus, pvz., `C:\Program Files`.
-- Laikrodis neužsidaro, kai langas yra uždarytas; vėl jį atidarant atkurtas paskutinis pertraukos laikas.
+- Lap duomenys saugomi `timer-data.json` ekseko šalia; išvengkite nesaugų katalogų, pvz., `C:\Program Files`.
+- Valdymas nepažymi, kai langas yra uždarytas; atidarymas vėl atgauna paskutinį praleistą laiką pašalintame būkle.
 
 ## Licencijos ir kreditai
 
-[MIT] (LICENSE) © ZTOLH
+[MIT](../../../LICENSE) © ZTOLH
 
 ---
 

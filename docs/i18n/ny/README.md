@@ -1,39 +1,39 @@
 [简体中文](../../../README.md) · [English](../en/README.md) · [한국어](../ko/README.md) · [日本語](../ja/README.md) · [Русский](../ru/README.md) · [Español](../es/README.md) · [Français](../fr/README.md) · [Deutsch](../de/README.md) · [Português](../pt/README.md) · [Italiano](../it/README.md) · [全部 149 种语言 →](../LANGUAGES.md)
 
-# Nthawi Yoona
+# ZolondolaTimer
 
-Wotsitsa wa fayilo imodzi, wotumizidwa, wokhala ndi miliseconds zero-dependence kwa Windows. 11 KB exe imayenda ndikudina kawiri ndipo imangotengera.NET Framework 4.x yomangidwa.
+A limodzi wapamwamba, kunyamula, zero-kudalira millisecond stopwatch kwa Mawindo. The 11 KB exe amayenda pa iwiri pitani ndipo yekha amafuna anamanga-mu.NET M'chilamulo 4.x.
 
 ## Zinthu Zake
 
-- Kuwonetsera kwa millisecond (HH:MM:SS.mmm) kothandizidwa ndi Stopwatch / QueryPerformanceCounter, kumasinthidwa pa 8 ms iliyonse
-- Yambani / Pumulani / Yambitsaninso popanda kutaya nthawi
-- Kujambula kwa lap kuwonetsa nthawi yogawidwa ndi nthawi yonse, lap yatsopano pamwamba
-- Bwezerani pamene paused; Auto-saves kuti timer-data.json pa zochita ndi kutuluka
+- Chiwonetsero cha millisecond (HH: MM: SS.mmm) choyendetsedwa ndi Stopwatch / QueryPerformanceCounter, chatsopano 8 ms iliyonse
+- Yambani / Imani / Pitirizani popanda kutaya nthawi yochuluka
+- Kujambulidwa kwa liwiro losonyeza nthawi yogawidwa ndi nthawi yonse, liwiro laposachedwa pamwamba
+- Kubwezeretsanso pamene paused; auto-amasunga kuti timer-data.json pa zochita ndi kuchoka
 
 ## Yambani Mwamsanga
 
-Tsitsani `PreciseTimer.exe` kuchokera ku [Kumasulidwa](https://github.com/ZTOLH/precise-timer/releases) ndi dinani kawiri.
-Pangani kuchokera ku gwero pogwiritsa ntchito wopanga C # wa Windows (palibe SDK yofunikira):
+Tsitsani `PreciseTimer.exe` kuchokera ku [Releases] ((https://github.com/ZTOLH/precise-timer/releases) ndipo dinani kawiri.
+Kumanga kuchokera gwero ntchito anamanga-mu Mawindo C # kompayila (palibe SDK chofunika):
 ```powershell
 git clone https://github.com/ZTOLH/precise-timer.git
 cd precise-timer
 powershell -ExecutionPolicy Bypass -File .\build.ps1
 ```
-Yendetsani zofufuza za khalidwe: `powershell -ExecutionPolicy Bypass -File.\validate.ps1` (kusindikiza `ALL_CHECKS_PASSED`).
+Kuthamanga khalidwe macheke: `powershell -ExecutionPolicy Bypass -File.\validate.ps1` (kusindikiza `ALL_CHECKS_PASSED`).
 
 ## Zofunika
 
-Windows 10 / 11 (32/64-bit) yokhala ndi.NET Framework 4.x (yinaphatikizidwa kuyambira Windows 10 1803).
+Mawindo 10 / 11 (32/64-bit) ndi.NET Framework 4.x (kuphatikizapo kuyambira Windows 10 1803).
 
 ## Zosonyeza
 
-- Lap deta amasungidwa mu `timer-data.json` pafupi exe; kupewa kuwerenga-okha zikwatu monga `C:\Program Files`.
-- Nthawi imene wotchiyo ikuyenda ndi yotseguka, nthawi imene inatha.
+- Lap deta kusungidwa mu `timer-data.json` pafupi ndi exe; kupewa kuwerenga kokha zikwatu monga `C:\Program Files`.
+- Wotchiyo siigwira ntchito pamene zenera latsekedwa; kutsegulanso kumabwezeretsa nthaŵi yomalizira yomwe yatha mu mkhalidwe wa kuimitsidwa.
 
 ## Chilolezo & Zopatsidwa
 
-[MIT](../../../LICENSE) © ZTOLH
+[MIT] ((LICENSE) © ZTOLH
 
 ---
 

@@ -1,39 +1,39 @@
 [简体中文](../../../README.md) · [English](../en/README.md) · [한국어](../ko/README.md) · [日本語](../ja/README.md) · [Русский](../ru/README.md) · [Español](../es/README.md) · [Français](../fr/README.md) · [Deutsch](../de/README.md) · [Português](../pt/README.md) · [Italiano](../it/README.md) · [全部 149 种语言 →](../LANGUAGES.md)
 
-# Nako e Nepahetseng
+# Nako e nepahetseng
 
-E na le faele e le 'ngoe, e nkehang habonolo, ea ho emisa nako ea milliseconds bakeng sa Windows. 11 KB exe e matha ka ho penya habeli mme e hloka feela.NET Framework 4.x e kenyelelitsoeng.
+A le 'ngoe-faele, nkehang habobebe, lefela-ho itšetleha milliseconds stopwatch bakeng sa Windows. The 11 KB exe matha ka habeli tobetsa' me feela hloka a haha-ka.NET Framework 4.x.
 
 ## Likarolo
 
-- Pontšo ea millisecond (HH:MM:SS.mmm) e tsamaisoa ke Stopwatch / QueryPerformanceCounter, e nchafatsoa ka metsotsoana e meng le e meng e 8
-- Qala / Khaotsa / Qala hape ntle le ho lahleheloa ke nako e bokelletsoeng
-- Ho rekota ha potoloho ho bonts'a nako e arotsoeng le nako eohle, potoloho ea morao-rao ka holimo
-- Reset ha e ntse e emisoa; Auto-saves ho timer-data.json ka liketso le ho tsoa
+- Millisecond bontshiweng (HH: MM: SS.mmm) tsamaisoa ke Stopwatch / QueryPerformanceCounter, khatholloa mong le e mong 8 ms
+- Qala / Ema hanyane / Tsoela pele ntle le ho lahleheloa ke nako e bokelletsoeng
+- Ho rekota ha potoloho ho bonts'a nako e arohaneng le nako eohle, potoloho ea morao-rao holimo
+- Reset while paused; auto-saves to timer-data.json ka liketso le ho tsoa
 
 ## Qala ka Potlako
 
-Khoasolla `PreciseTimer.exe` ho [Liphatlalatso](https://github.com/ZTOLH/precise-timer/releases) ebe u tobetsa habeli.
-Haha ho tloha mohloling o sebelisa e hahiloeng-in Windows C # sebapadi (ha ho SDK hlokahala):
+Khoasolla `PreciseTimer.exe` ho [Releases](https://github.com/ZTOLH/precise-timer/releases) ebe u e tobetsa habeli.
+Haha ho tloha mohloling sebelisa a haha-ka Windows C # mokelli (ha ho SDK hlokahala):
 ```powershell
 git clone https://github.com/ZTOLH/precise-timer.git
 cd precise-timer
 powershell -ExecutionPolicy Bypass -File .\build.ps1
 ```
-Etsa liteko tsa boitšoaro: `powershell -ExecutionPolicy Bypass -File.\validate.ps1` (e hatisa `ALL_CHECKS_PASSED`).
+Etsa liteko tsa boitšoaro: `powershell -ExecutionPolicy Bypass -File.\validate.ps1` (hatisa `ALL_CHECKS_PASSED`).
 
 ## Litlhoko
 
-Windows 10 / 11 (32/64-bit) e nang le.NET Framework 4.x (e kenyelelitsoe ho tloha ka Windows 10 1803).
+Windows 10 / 11 (32/64-bit) e nang le.NET Framework 4.x (e kenyelelitsoe ho tloha Windows 10 1803).
 
 ## Litokomane
 
-- Lintlha tsa Lap li bolokiloe ho `timer-data.json` haufi le exe; qoba lifaele tse balang feela tse kang `C:\Program Files`.
-- Oache ha e sebetse ha fensetere e koetsoe; ho bula hape ho khutlisa nako ea ho qetela e fetileng ka boemo bo emeng.
+- Lap data e bolokiloe ho `timer-data.json` haufi le exe; qoba li-folders tse baloang feela joalo ka `C:\Program Files`.
+- Oache ha e sebetse ha fensetere e koetsoe; ho buloa hape ho khutlisetsa nako ea ho qetela e fetile boemong ba ho emisa.
 
 ## Laesense & Likoloto
 
-[MIT](../../../LICENSE) © ZTOLH
+[MIT]{LICENSE} © ZTOLH
 
 ---
 
